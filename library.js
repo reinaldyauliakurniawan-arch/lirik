@@ -21,8 +21,18 @@
     return normalize([song && song.title, song && song.artist, song && song.text].join(' '));
   }
 
-  function updated(song) {
-    return Number(song && song.updatedAt) || 0;
+  function titleOf(song) {
+    if (!song || song.title == null) return '';
+    return String(song.title).trim();
+  }
+
+  // Title A–Z in Indonesian collation; numbers compare by value ("2" < "10")
+  // and case/diacritics are ignored. Untitled songs sink to the bottom.
+  function byTitle(a, b) {
+    var left = titleOf(a);
+    var right = titleOf(b);
+    if (!left || !right) return left ? -1 : right ? 1 : 0;
+    return left.localeCompare(right, 'id', { numeric: true, sensitivity: 'base' });
   }
 
   // Lower is better: exact title, title prefix, title contains, artist, lyrics.
@@ -38,15 +48,16 @@
 
   /**
    * Filter songs by a free-text query across title, artist and lyrics.
-   * Every whitespace-separated term must appear somewhere. Without a query,
-   * songs are returned most-recently-updated first.
+   * Every whitespace-separated term must appear somewhere. Songs always come
+   * back alphabetically by title; a query only reorders them by relevance,
+   * with the title as the tie-breaker so the list stays stable.
    */
   function search(songs, query) {
     var list = Array.isArray(songs) ? songs.slice() : [];
     var q = normalize(query);
 
     if (!q) {
-      return list.sort(function (a, b) { return updated(b) - updated(a); });
+      return list.sort(byTitle);
     }
 
     var terms = q.split(' ').filter(Boolean);
@@ -60,7 +71,7 @@
         return true;
       })
       .sort(function (a, b) {
-        return rank(a, q) - rank(b, q) || updated(b) - updated(a);
+        return rank(a, q) - rank(b, q) || byTitle(a, b);
       });
   }
 

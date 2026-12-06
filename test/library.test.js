@@ -15,9 +15,38 @@ test('normalises case, spacing and diacritics', () => {
   assert.equal(LIB.normalize('caf\u00e9'), 'cafe');
 });
 
-test('returns every song, newest first, when the query is empty', () => {
-  assert.deepEqual(ids(LIB.search(songs, '')), ['a', 'b', 'c']);
-  assert.deepEqual(ids(LIB.search(songs, '   ')), ['a', 'b', 'c']);
+test('returns every song in title order when the query is empty', () => {
+  assert.deepEqual(ids(LIB.search(songs, '')), ['a', 'c', 'b']);
+  assert.deepEqual(ids(LIB.search(songs, '   ')), ['a', 'c', 'b']);
+});
+
+test('sorts titles A-Z ignoring case, numbers and accents', () => {
+  const alpha = [
+    { id: 'z', title: ' zebra', artist: 'X', text: '', updatedAt: 9 },
+    { id: 'b', title: 'Bulan', artist: 'X', text: '', updatedAt: 1 },
+    { id: 'blank', title: '   ', artist: 'X', text: '', updatedAt: 5 },
+    { id: 'ten', title: 'Lagu 10', artist: 'X', text: '', updatedAt: 3 },
+    { id: 'two', title: 'Lagu 2', artist: 'X', text: '', updatedAt: 4 },
+    { id: 'accent', title: '\u00c9toile', artist: 'X', text: '', updatedAt: 2 },
+    { id: 'e', title: 'Ember', artist: 'X', text: '', updatedAt: 8 },
+  ];
+
+  assert.deepEqual(ids(LIB.search(alpha, '')), ['b', 'e', 'accent', 'two', 'ten', 'z', 'blank']);
+});
+
+test('breaks relevance ties by title instead of update time', () => {
+  const ranked = [
+    { id: 'b', title: 'Senja Biru', artist: 'X', text: '', updatedAt: 9 },
+    { id: 'a', title: 'Senja Awal', artist: 'X', text: 'senja', updatedAt: 1 },
+    { id: 'c', title: 'Lagu Lain', artist: 'X', text: 'senja juga', updatedAt: 5 },
+  ];
+
+  assert.deepEqual(ids(LIB.search(ranked, 'senja')), ['a', 'b', 'c']);
+});
+
+test('sorts a searched list alphabetically inside each rank', () => {
+  assert.deepEqual(ids(LIB.search(songs, 'demo')), ['a', 'c']);
+  assert.deepEqual(ids(LIB.search(songs, 'a')), ['a', 'c', 'b']);
 });
 
 test('matches titles case-insensitively', () => {
@@ -116,3 +145,4 @@ test('tolerates missing fields', () => {
   assert.deepEqual(LIB.search([{ id: 'x' }], 'apa'), []);
   assert.deepEqual(ids(LIB.search([{ id: 'x' }], '')), ['x']);
 });
+
