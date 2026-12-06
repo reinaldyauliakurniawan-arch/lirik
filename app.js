@@ -45,7 +45,7 @@
     tpUp: document.getElementById('transpose-up')
   };
 
-  var SEED_VERSION = 3;
+  var SEED_VERSION = 4;
   var PER_PAGE = 20;
 
   /* Gulir: satu level = 7 px/s, 20 level (0-140 px/s). Nilai yang disimpan tetap
@@ -68,82 +68,12 @@
   var carry = 0;
   var saveTimer = 0;
   var deleteTimer = 0;
+  /* Demo songs shipped by older versions — drop them from any saved library. */
+  var DEMO_SONG_IDS = { 'pagi-di-kota': true, 'senja-di-pantai': true, 'ruang-tunggu': true };
 
-  /* ---------- seed data ---------- */
-
-  function demo(title, artist, text) {
-    return { id: title.toLowerCase().replace(/[^a-z0-9]+/g, '-'), title: title, artist: artist, text: text };
+  function isDemoSong(song) {
+    return !!song && (DEMO_SONG_IDS[song.id] || song.artist === 'Demo');
   }
-
-  function seedSongs() {
-    return [
-      demo('Pagi di Kota', 'Demo', [
-        '[Intro]',
-        'C   G   Am   F',
-        '',
-        '[Verse 1]',
-        'C             G',
-        'Pagi datang lewat jendela',
-        'Am            F',
-        'Kopi hangat di meja kayu',
-        'C                G',
-        'Kota masih sibuk bercerita',
-        'Am               F',
-        'Tentang mimpi yang belum lalu',
-        '',
-        '[Verse 2]',
-        '[Am]Hujan turun di kaca jendela',
-        '[F]Suara motor jauh menghilang',
-        '[C]Aku menulis satu kalimat',
-        '[G]Yang tak sempat aku sampaikan',
-        '',
-        '[Reff]',
-        'F       G         C',
-        'Kalau nanti kita berpisah',
-        'F       G           Am',
-        'Simpan saja lagu yang sama',
-        'F         G        Em   Am',
-        'Biar waktu yang menjawab semua',
-        'F         G        C',
-        'Kita pernah di sini bersama'
-      ].join('\n')),
-      demo('Senja di Pantai', 'Demo', [
-        '[Intro]',
-        'G   D   Em   C',
-        '',
-        '[Verse]',
-        'G                 D',
-        'Ombak menepi pelan-pelan',
-        'Em                C',
-        'Membawa pulang cerita kemarin',
-        'G                   D',
-        'Pasir masih hangat di kaki',
-        'Em              C',
-        'Seperti sore yang tak ingin pergi',
-        '',
-        '[Reff]',
-        'C        D        G',
-        'Kalau senja boleh berhenti',
-        'C        D          Em',
-        'Aku pilih di sini bersamamu'
-      ].join('\n')),
-      demo('Ruang Tunggu', 'Demo', [
-        '[Verse]',
-        '[Am]Jam di dinding berdetak lambat',
-        '[F]Kursi besi terasa dingin',
-        '[C]Aku menunggu kabar yang tak datang',
-        '[G]Sambil menulis lagu ini',
-        '',
-        '[Reff]',
-        '[F]Ruang tunggu yang sama',
-        '[C]Menyimpan banyak nama',
-        '[G]Nanti kalau sudah selesai',
-        '[Am]Kita pulang bawa cerita'
-      ].join('\n'))
-    ];
-  }
-
-  /* ---------- storage ---------- */
 
   function saveNow() {
     clearTimeout(saveTimer);
@@ -197,7 +127,7 @@
         var saved = JSON.parse(raw);
         if (saved && Array.isArray(saved.songs)) {
           store.songs = saved.songs.filter(function (song) {
-            return song && typeof song.id === 'string' && typeof song.text === 'string';
+            return song && typeof song.id === 'string' && typeof song.text === 'string' && !isDemoSong(song);
           });
           if (saved.settings) {
             store.settings.speed = clampSpeed(saved.settings.speed);
@@ -215,7 +145,7 @@
     }
 
     var bundled = bundledSongs();
-    var seeded = bundled.length ? bundled : seedSongs();
+    var seeded = bundled.length ? bundled : [];
     var now = Date.now();
     store.songs = seeded.map(function (song, index) {
       return {
