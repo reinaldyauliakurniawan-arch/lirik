@@ -359,5 +359,245 @@ window.LirikSeed = [
     "title": "All Out of Love",
     "artist": "Air Supply",
     "text": "[Intro]\nC  G/B  F/A  F  G\n\n[Verse 1]\n[C]I'm lying alone with my [G]head on the phone\n[C]Thinking of you 'til it [G]hurts\nI [C]know you hurt too, but what [Bm]else can we do\nTor[C]mented and torn a[Am7]part [D]\n\n[Verse 2]\n[C]I wish I could carry your [G]smile in my heart\nFor [C]times when my life seems so [G]low\nIt would [C]make me believe what to[Bm]morrow could bring\nWhen to[C]day doesn't really [Am7]know, doesn't really [D]know\n\n[Chorus]\n[G]I'm all out of love, I'm so [D]lost without you\n[Am7]I know you were right, be[C]lieving for so [D]long\n[G]I'm all out of love, what am [D]I without you\nI [Am7]can't be too late, I [C]know I was so [D]wrong\n\n[Bridge]\n[Am]Ooh, what are you thinking [Em]of\n[F]What are you thinking [Em]of\n[Dm]What are you thinking [Am]of\n[Em]What are you thinking [F]of\n\n[Chorus]\n[G]I'm all out of love, I'm so [D]lost without you\n[Am7]I know you were right, be[C]lieving for so [D]long\n[G]I'm all out of love, what am [D]I without you\nI [Am7]can't be too late, I [C]know I was so [D]wrong [G]"
+  },
+  {
+    "id": "seed-making-love-out-of-nothing-at-all-air-supply",
+    "title": "Making Love Out of Nothing at All",
+    "artist": "Air Supply",
+    "text": "[Intro]\nG  D/F#  Em  C\n\n[Verse 1]\n[G]I know just how to whisper\n[D/F#]And I know just how to cry\n[Em]I know just where to find the answers\n[C]And I know just how to lie\n[G]I know just how to fake it\n[D/F#]And I know just how to scheme\n[Em]I know just when to face the truth\n[C]And then I know just when to dream\n\n[Chorus]\nAnd I [G]know just where to touch you\nAnd I [D/F#]know just what to prove\nI know [Em]when to pull you closer\nAnd I [C]know when to let you loose\nAnd I [G]know the night is fading\nAnd I [D/F#]know the times are changing\nAnd I'm [Em]never gonna tell you everything I gotta tell you\nBut I [C]know I've got to give it a try\nAnd I [Am]know the [C]roads to [D]paradise\n\n[Chorus]\n[G]Making love out of nothing at all\n[D/F#]Making love out of nothing at all\n[Em]Making love out of nothing at all\n[C]Every time I see you all the [D]rays of the sun\nAre [G]streaming through the waves in your hair\nAnd [D/F#]every star in the sky is taking aim at your eyes\nLike a [Em]spotlight, baby, you're a [C]sight"
+  },
+  {
+    "id": "seed-stuck-on-you-lionel-richie",
+    "title": "Stuck on You",
+    "artist": "Lionel Richie",
+    "text": "[Intro]\nA  E  F#m  D\n\n[Verse 1]\n[A]Stuck on you\n[E]I've got this feeling down deep in my [F#m]soul that I just can't lose\n[D]Guess I'm on my [A]way\n[A]Needed a friend\n[E]And the way I feel now, I guess I'll [F#m]be with you till the end\n[D]Guess I'm on my [A]way\n[E]Mighty glad you [A]stayed\n\n[Chorus]\n[D]Stuck on you\n[A]I've got this feeling down deep in my [E]soul that I just can't lose\n[D]Guess I'm on my [A]way\n[D]I'm so stuck on you\n[A]Now the way I feel now, I guess I'll [E]be with you till the end\n[D]Guess I'm on my [A]way\n\n[Verse 2]\n[A]When I'm with you\n[E]Something inside of me keeps [F#m]saying \"boy, you're stuck on her\"\n[D]Guess I'm on my [A]way\n[A]Something's on my mind\n[E]And I just can't keep it to my[F#m]self, I've got to tell you\n[D]Guess I'm on my [A]way\n[E]Mighty glad you [A]stayed\n\n[Chorus]\n[D]Stuck on you\n[A]I've got this feeling down deep in my [E]soul that I just can't lose\n[D]Guess I'm on my [A]way\n[D]I'm so stuck on you\n[A]Now the way I feel now, I guess I'll [E]be with you till the end\n[D]Guess I'm on my [A]way"
+  },
+  {
+    "id": "seed-tears-in-heaven-eric-clapton",
+    "title": "Tears in Heaven",
+    "artist": "Eric Clapton",
+    "text": "[Verse 1]\n[A]Would you know my [E]name\n[F#m]If I saw you in [D]heaven\n[A]Would it be the [E]same\n[F#m]If I saw you in [D]heaven\n\n[Chorus]\n[F#m]Time can bring you [C#m]down\n[F#m]Time can bend your [C#m]knees\n[F#m]Time can turn your [C#m]door\n[Bm]Begging please [E]\n\n[Verse 2]\n[A]Would you know my [E]name\n[F#m]If I saw you in [D]heaven\n[A]Would it be the [E]same\n[F#m]If I saw you in [D]heaven\n\n[Chorus]\n[D]Beyond the [A]door\n[E]There's peace, I'm [F#m]sure\n[D]And I know there'll [A]be no more\n[E]Tears in [A]heaven\n\n[Verse 3]\n[A]Would you hold my [E]hand\n[F#m]If I saw you in [D]heaven\n[A]Would you help me [E]stand\n[F#m]If I saw you in [D]heaven"
+  },
+  {
+    "id": "seed-don-t-know-why-norah-jones",
+    "title": "Don't Know Why",
+    "artist": "Norah Jones",
+    "text": "[Intro]\nBb7  Eb  Ab  Gm7  C7  F7\n\n[Verse 1]\n[Bb7]I waited 'til I saw the [Eb]sun\n[Ab]I don't know why I didn't [Bb7]come\n[Bb7]I left you by the house of [Eb]fun\n[Ab]I don't know why I didn't [Bb7]come\n\n[Chorus]\n[Gm7]When I saw the break of [C7]day\n[F7]I wished that I could fly a[Bb7]way\n[Gm7]Instead of kneeling in the [C7]sand\n[F7]Catching tear drops in my [Bb7]hand\n\n[Verse 2]\n[Bb7]My heart is drenched in [Eb]wine\n[Ab]You'll be on my [Bb7]mind\n[Bb7]Forever, forever\n\n[Bridge]\n[Eb]Out across the endless [Ab]sea\n[Eb]I would die in ecsta[Ab]sy\n[Eb]But I'll be a bag of [Ab]bones\n[Eb]Driving down the road a[Ab]lone [F7]\n\n[Verse 3]\n[Bb7]Something has to make you [Eb]run\n[Ab]I don't know why I didn't [Bb7]come\n[Bb7]I feel as if I'm in a [Eb]trance\n[Ab]I don't know why I [Bb7]didn't come"
+  },
+  {
+    "id": "seed-gravity-john-mayer",
+    "title": "Gravity",
+    "artist": "John Mayer",
+    "text": "[Intro]\nG  C  G\n\n[Verse 1]\n[G]Gravity [C]is working a[G]gainst me\n[Em]And gravity [C]wants to bring me [G]down\n\n[Verse 2]\n[G]Twice as much [C]ain't twice as [G]good\n[Em]And it's been telling [C]me, \"Everybody [G]gone\"\n\n[Chorus]\n[G]Oh, [C]I'll never [G]know\n[G]What makes this [C]man [G]go\n\n[Verse 3]\n[G]Keep me [C]where the light [G]is\n[Em]Keep me [C]where the light is [G]\n\n[Chorus]\n[G]Gravity [C]is working a[G]gainst me\n[Em]And gravity [C]wants to bring me [G]down\n[G]Gravity [C]is working a[G]gainst me\n[Em]All the time [C]you're here, all the time [G]you're gone"
+  },
+  {
+    "id": "seed-i-will-survive-gloria-gaynor",
+    "title": "I Will Survive",
+    "artist": "Gloria Gaynor",
+    "text": "[Intro]\nAm  Dm  G  C  F  Bm7b5  E7\n\n[Verse 1]\n[Am]At first I was afraid, I was petrified\n[Dm]Kept thinking I could never live without you by my side\n[G]But then I spent so many nights thinking how you did me wrong\n[C]And I grew strong and I learned how to get along\n[F]And now you're back, from outer [Bm7b5]space\n[E7]I just walked in to find you here with that sad look upon your face\n[Am]I should have changed that stupid lock\nI should have made you leave your key\n[Dm]If I'd have known for just one second you'd be [G]back to bother me\n\n[Chorus]\n[Am]Go on now, go, walk out the door\n[Dm]Just turn around now, 'cause you're not welcome anymore\n[G]Weren't you the one who tried to hurt me with goodbye\n[C]Did you think I'd crumble, did you think I'd lay down and die\n[F]Oh no, not I, I will sur[Bm7b5]vive\n[E7]Oh, as long as I know how to love, I know I'll stay alive\n[Am]I've got all my life to live\n[Dm]I've got all my love to give and I'll sur[E7]vive\nI will sur[Am]vive"
+  },
+  {
+    "id": "seed-can-t-smile-without-you-barry-manilow",
+    "title": "Can't Smile Without You",
+    "artist": "Barry Manilow",
+    "text": "[Intro]\nC  Em  F  G\n\n[Verse 1]\n[C]You know I can't smile with[Em]out you\n[F]I can't smile with[G]out you\n[C]You know I can't laugh and I [Em]can't sing\n[F]I'm finding it hard to do [G]anything\n\n[Chorus]\nAnd the [F]saddest part is I [G]need you so\nBut when [Em]I try I just [Am]can't let go\n[Dm]I can't smile without you [G]\n\n[Verse 2]\n[C]You came along just like a [Em]song\n[F]And you started me [G]singing\n[C]And the sound of your name is a [Em]melody\n[F]And the words always [G]linger\n\n[Chorus]\nAnd the [F]saddest part is I [G]need you so\nBut when [Em]I try I just [Am]can't let go\n[Dm]I can't smile without you [G]\nI can't [C]smile without [Em]you\nI can't [F]smile without [G]you"
+  },
+  {
+    "id": "seed-so-sick-ne-yo",
+    "title": "So Sick",
+    "artist": "Ne-Yo",
+    "text": "[Intro]\nEbm  B  Abm7  Db\n\n[Verse 1]\n[Ebm]Gotta change my answering machine\n[B]Now that I'm alone\n[Db]'Cause right now it says that [B]we can't come to the phone\n[Ebm]And I know it makes no sense\n[B]'Cause you walked out the door\n[Db]But it's the only way I [B]hear your voice anymore\n\n[Pre-Chorus]\n[Ebm]It's been months and for some reason [B]I just can't get over us\n[Db]And I'm stronger than [B]this\n[Ebm]No more walking around with my [B]head down\n[Db]I'm so over being blue, crying over [B]you\n\n[Chorus]\nAnd I'm so [B]sick of love songs, so [Db]tired of tears\nSo [Ebm]done with wishing you were still [B]here\nSaid I'm so [B]sick of love songs, so [Db]sad and slow\nSo why [Ebm]can't I turn off the [B]radio\n\n[Verse 2]\n[Ebm]Gotta fix that calendar I have\nThat's marked [B]July fifteenth\n[Db]'Cause since there's no more you\nThere's no more [B]anniversary\n[Ebm]I'm so fed up with my thoughts of you\nAnd [B]your memory\n[Db]And now every song reminds me of [B]what used to be\n\n[Chorus]\nAnd I'm so [B]sick of love songs, so [Db]tired of tears\nSo [Ebm]done with wishing you were still [B]here\nSaid I'm so [B]sick of love songs, so [Db]sad and slow\nSo why [Ebm]can't I turn off the [B]radio"
+  },
+  {
+    "id": "seed-the-girl-from-ipanema-stan-getz-joao-gilberto",
+    "title": "The Girl from Ipanema",
+    "artist": "Stan Getz & João Gilberto",
+    "text": "[Intro]\nFmaj7  G7  Gm7  F#7\n\n[Verse 1]\n[Fmaj7]Tall and tan and young and [G7]lovely\nThe girl from Ipane[Gm7]ma goes walking\nAnd [F#7]when she passes, each one she passes goes [Fmaj7]\"aah\"\n\n[Verse 2]\n[Fmaj7]When she walks, she's like a [G7]samba\nThat swings so cool and sways so [Gm7]gently\nThat [F#7]when she passes, each one she passes goes [Fmaj7]\"aah\"\n\n[Bridge]\n[F#m7]Oh, but I watch her so [B7]sadly\n[F#m7]How can I tell her I [B7]love her\n[F#m7]Yes, I would give my heart [B7]gladly\n[Am7]But each day when she walks to the [D7]sea\nShe [Gm7]looks straight ahead, not at [C7]me\n\n[Verse 3]\n[Fmaj7]Tall and tan and young and [G7]lovely\nThe girl from Ipane[Gm7]ma goes walking\nAnd [F#7]when she passes, I smile, but she doesn't see [Fmaj7]me"
+  },
+  {
+    "id": "seed-autumn-leaves-nat-king-cole",
+    "title": "Autumn Leaves",
+    "artist": "Nat King Cole",
+    "text": "[Intro]\nAm7b5  D7  Gm7  Cm7  F7  Bbmaj7  Ebmaj7\n\n[Verse 1]\n[Am7b5]The falling leaves [D7]drift by the [Gm7]window\n[Cm7]The autumn [F7]leaves of red and [Bbmaj7]gold\n[Ebmaj7]I see your lips, the [Am7b5]summer [D7]kisses\n[Gm7]The sunburned [C7]hands I used to [Fm7]hold [Bb7]\n\n[Verse 2]\n[Ebmaj7]Since you went a[Am7b5]way the [D7]days grow [Gm7]long\n[Cm7]And soon I'll [F7]hear old winter's [Bbmaj7]song\n[Ebmaj7]But I miss you [Am7b5]most of [D7]all, my [Gm7]darling\n[Cm7]When autumn [F7]leaves start to [Bb7]fall\n\n[Bridge]\n[Ebmaj7]Since you went a[Am7b5]way the [D7]days grow [Gm7]long\n[Cm7]And soon I'll [F7]hear old winter's [Bbmaj7]song\n[Ebmaj7]But I miss you [Am7b5]most of [D7]all, my [Gm7]darling\n[Cm7]When autumn [F7]leaves start to [Bbmaj7]fall"
+  },
+  {
+    "id": "seed-sway-dean-martin",
+    "title": "Sway",
+    "artist": "Dean Martin",
+    "text": "[Intro]\nAm  E7  Am  E7\n\n[Verse 1]\n[Am]When marimba rhythms start to play\n[Dm]Dance with me, make me [Am]sway\n[E7]Like a lazy ocean hugs the shore\n[Am]Hold me close, sway me more\n\n[Verse 2]\n[Am]Like a flower bending in the breeze\n[Dm]Bend with me, sway with [Am]ease\n[E7]When we dance you have a way with me\n[Am]Stay with me, sway with me\n\n[Bridge]\n[Dm]Other dancers may be on the [Am]floor\n[Dm]Dear, but my eyes will see [Am]only you\n[E7]Only you have that magic [Am]technique\n[B7]When we sway I go [E7]weak\n\n[Verse 3]\n[Am]I can hear the sounds of violins\n[Dm]Long before it be[Am]gins\n[E7]Make me thrill as only you know how\n[Am]Sway me smooth, sway me now"
+  },
+  {
+    "id": "seed-home-michael-buble",
+    "title": "Home",
+    "artist": "Michael Bublé",
+    "text": "[Intro]\nG  D/F#  Em  C\n\n[Verse 1]\n[G]Another summer day\nHas come and [D/F#]gone away\nIn [Em]Paris and Rome\nBut I [C]wanna go [G]home\n\n[Verse 2]\n[G]Maybe surrounded by\nA million [D/F#]people I\nStill feel [Em]all alone\nAnd I [C]just wanna go [G]home\n\n[Chorus]\n[D]Let me go [Em]home\n[C]I'm just too far from [G]where you are\n[D]I wanna come [Em]home\nAnd I [C]feel just like I'm [G]living someone else's [D]life\nIt's like I [Em]turned into a [C]stranger in my [G]own life\n\n[Bridge]\n[Am]And I'll be [C]fine, yeah I'll be [G]fine\n[D]I'll be [Em]fine 'cause I [C]will be [D]home"
+  },
+  {
+    "id": "seed-haven-t-met-you-yet-michael-buble",
+    "title": "Haven't Met You Yet",
+    "artist": "Michael Bublé",
+    "text": "[Intro]\nC  G  Am  F\n\n[Verse 1]\n[C]I'm not surprised, not every[G]thing lasts\nI've broken my [Am]heart so many times, I stopped [F]keeping track\n[C]Talk myself in, I [G]talk myself out\nI [Am]get all worked up, then I [F]let myself down\n[C]I tried so very [G]hard not to lose it\n[Am]I came up with a [F]million excuses\n[Dm]I thought, I thought of [G]every possibility\n\n[Verse 2]\nAnd [C]I know someday that it'll [G]all turn out\nYou'll [Am]make me work so we can [F]work to work it out\n[C]And I promise you kid, [G]I'll give so much more than I [Am]get\nI [F]just haven't met you [C]yet\n\n[Chorus]\n[C]I just haven't met you [G]yet\n[Am]I just haven't met you [F]yet\n[C]I just haven't met you [G]yet\n[Am]I just haven't met you [F]yet"
+  },
+  {
+    "id": "seed-here-comes-the-sun-the-beatles",
+    "title": "Here Comes the Sun",
+    "artist": "The Beatles",
+    "text": "[Intro]\nA  D  E\n\n[Verse 1]\n[A]Here comes the sun, [D]here comes the [E]sun\nAnd I [A]say it's all [D]right\n[D]Little [Bm]darling, it's been a [A]long cold lonely [E]winter\n[D]Little [Bm]darling, it feels like [A]years since it's been [E]here\n\n[Verse 2]\n[A]Here comes the sun, [D]here comes the [E]sun\nAnd I [A]say it's all [D]right\n\n[Verse 3]\n[D]Little [Bm]darling, the smiles re[A]turning to their [E]faces\n[D]Little [Bm]darling, it seems like [A]years since it's been [E]here\n\n[Bridge]\n[D]Sun, sun, sun, [G]here it [C]comes\n[D]Sun, sun, sun, [G]here it [C]comes\n[D]Sun, sun, sun, [G]here it [C]comes\n\n[Verse 4]\n[A]Here comes the sun, [D]here comes the [E]sun\nAnd I [A]say it's all [D]right"
+  },
+  {
+    "id": "seed-let-it-be-the-beatles",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "text": "[Intro]\nC  G  Am  F\n\n[Verse 1]\nWhen I [C]find myself in [G]times of trouble\n[Am]Mother Mary [F]comes to me\n[C]Speaking words of [G]wisdom, let it [F]be [C]\nAnd [C]in my hour of [G]darkness\nShe is [Am]standing right in [F]front of me\n[C]Speaking words of [G]wisdom, let it [F]be [C]\n\n[Chorus]\n[Am]Let it be, [G]let it be\n[F]Let it be, let it [C]be\n[F]Whisper words of [G]wisdom, let it [F]be [C]\n\n[Verse 2]\nAnd [C]when the broken-[G]hearted people\n[Am]Living in the [F]world agree\n[C]There will be an [G]answer, let it [F]be [C]\nFor [C]though they may be [G]parted\nThere is [Am]still a chance that [F]they will see\n[C]There will be an [G]answer, let it [F]be [C]\n\n[Chorus]\n[Am]Let it be, [G]let it be\n[F]Let it be, let it [C]be\n[F]Whisper words of [G]wisdom, let it [F]be [C]"
+  },
+  {
+    "id": "seed-hey-jude-the-beatles",
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "text": "[Intro]\nF  C  C7  Bb\n\n[Verse 1]\n[F]Hey Jude, don't make it [C]bad\nTake a [C7]sad song and make it [F]better\nRemember to let her into your [Bb]heart\nThen you can [F]start to make it [C]better [C7]\n\n[Verse 2]\n[F]Hey Jude, don't be a[C]fraid\nYou were [C7]made to go out and [F]get her\nThe minute you let her under your [Bb]skin\nThen you be[F]gin to make it [C]better [C7]\n\n[Bridge]\n[Bb]And any time you feel the [F]pain, hey Jude, re[Gm]frain\nDon't carry the [Eb]world upon your shoulders [F]\n[Bb]For well you know that it's a [F]fool who plays it [Gm]cool\nBy making his [Eb]world a little colder [F]\n\n[Verse 3]\n[F]Hey Jude, don't let me [C]down\nYou have [C7]found her, now go and [F]get her\nRemember to let her into your [Bb]heart\nThen you can [F]start to make it [C]better [C7]\n\n[Outro]\n[F]Na na na, na na na na, [C]na na na na, hey [C7]Jude\n[F]Na na na, na na na na, [Bb]na na na na, hey [F]Jude"
+  },
+  {
+    "id": "seed-imagine-john-lennon",
+    "title": "Imagine",
+    "artist": "John Lennon",
+    "text": "[Intro]\nC  Cmaj7  F\n\n[Verse 1]\n[C]Imagine there's no [Cmaj7]heaven\nIt's [F]easy if you [C]try\n[C]No hell below [Cmaj7]us\n[F]Above us only [C]sky\n\n[Chorus]\n[F]Imagine all the [Am]people\n[Dm7]Living for to[G]day [G7]\n\n[Verse 2]\n[C]Imagine there's no [Cmaj7]countries\nIt [F]isn't hard to [C]do\n[C]Nothing to kill or [Cmaj7]die for\nAnd [F]no religion [C]too\n\n[Chorus]\n[F]Imagine all the [Am]people\n[Dm7]Living life in [G]peace [G7]\n\n[Bridge]\nYou [F]may say that I'm a [G]dreamer\n[C]But I'm not the only [E7]one\nI [F]hope someday you'll [G]join us\n[C]And the world will [G]live as one"
+  },
+  {
+    "id": "seed-top-of-the-world-carpenters",
+    "title": "Top of the World",
+    "artist": "Carpenters",
+    "text": "[Intro]\nC  F  C  Dm  G\n\n[Verse 1]\n[C]Such a feeling's coming [F]over me\n[C]There is wonder in most [G]everything I see\n[F]Not a cloud in the sky, got the [C]sun in my eyes\n[Dm]And I won't be surprised if it's a [G]dream\n\n[Verse 2]\n[C]Everything I want the [F]world to be\n[C]Is now coming true espe[G]cially for me\n[F]And the reason is clear, it's be[C]cause you are here\n[Dm]You're the nearest thing to heaven that I've [G]seen\n\n[Chorus]\n[C]I'm on the [F]top of the world looking [C]down on creation\nAnd the [Dm]only explanation I can [G]find\nIs the [C]love that I've found [F]ever since you've been around\nYour [C]love's put me at the [G]top of the [C]world"
+  },
+  {
+    "id": "seed-paint-my-love-michael-learns-to-rock",
+    "title": "Paint My Love",
+    "artist": "Michael Learns to Rock",
+    "text": "[Intro]\nD  Em  A  D\n\n[Verse 1]\n[D]From my youngest [Em]years\nTill this [A]moment [D]here\n[G]I've never [A]seen\nSuch a lovely [D]queen\n[D]From the skies a[Em]bove\nTo the [A]deepest [D]love\n[G]I've never [A]felt\nCrazy like this be[D]fore\n\n[Chorus]\n[D]Paint my love, [G]you should [A]paint my [D]love\n[Bm]It's the picture of a [E]thousand [A]sunsets\nIt's the [D]freedom of a [G]thousand [A]doves\n[Em]Baby, you should [A]paint my [D]love\n\n[Verse 2]\n[D]Been around the [Em]world\nThen I [A]met you [D]girl\n[G]It's like coming [A]home\nTo a place I've [D]known\n[D]From the skies a[Em]bove\nTo the [A]deepest [D]love\n[G]I've never [A]felt\nCrazy like this be[D]fore\n\n[Chorus]\n[D]Paint my love, [G]you should [A]paint my [D]love\n[Bm]It's the picture of a [E]thousand [A]sunsets\nIt's the [D]freedom of a [G]thousand [A]doves\n[Em]Baby, you should [A]paint my [D]love"
+  },
+  {
+    "id": "seed-sleeping-child-michael-learns-to-rock",
+    "title": "Sleeping Child",
+    "artist": "Michael Learns to Rock",
+    "text": "[Intro]\nD  G  Em  A7\n\n[Verse 1]\n[D]The milky way upon the [G]heavens\nIs [A]twinkling just for [D]you\nAnd Mr. [G]Moon he came [A]by\nTo say good[D]night to you\n[D]I'll sing for [G]you\nI'll [A]sing for [D]mother\nWe're [G]praying for the [A]world\nAnd for the [G]people every[A]where\nGonna [Em]show them all we [A7]care\n\n[Chorus]\nOh my [D]sleeping [Bm]child\nThe [G]world's so [A]wild\nBut you've [D]built your [Bm]own para[G]dise [A]\nThat's one [D]reason [Bm]why\nI'll [G]cover you [A]sleeping [D]child\n\n[Verse 2]\n[D]If all the people a[G]round the world\nThey [A]had a mind like [D]yours\nWe'd [G]have no fighting [A]and no wars\nThere would [D]be lasting peace on earth\n[D]If all the kings and [G]all the leaders\nCould [A]see you here this [D]way\nThey would [G]hold the dream in[A]side their hearts\nAnd they would [Em]keep it there al[A7]ways\n\n[Chorus]\nOh my [D]sleeping [Bm]child\nThe [G]world's so [A]wild\nBut you've [D]built your [Bm]own para[G]dise [A]\nThat's one [D]reason [Bm]why\nI'll [G]cover you [A]sleeping [D]child"
+  },
+  {
+    "id": "seed-goodbye-air-supply",
+    "title": "Goodbye",
+    "artist": "Air Supply",
+    "text": "[Intro]\nG  D  Em  C\n\n[Verse 1]\n[G]I can see the pain living in your [D]eyes\nAnd I know how [Em]hard you try\nYou deserve to [C]have so much more\n[G]I can feel your hurt and I sympa[D]thize\nAnd I'll never [Em]criticize\nAll you've ever [C]meant to my life\n\n[Chorus]\n[G]I don't want to let you [D]down\nI don't want to lead you [Em]on\nI don't want to hold you [C]back\nFrom where you might be[G]long\nYou would never ask me [D]why\nMy heart is so dis[Em]guised\nI just can't live a [C]lie anymore\nI would [G]rather hurt myself than to [D]ever make you cry\nThere's [Em]nothing left to say but good[C]bye [G]\n\n[Verse 2]\n[G]I know it's gonna be a long, long [D]road\nBut I'll walk it [Em]all alone\nIf that's what [C]you need me to [G]do"
+  },
+  {
+    "id": "seed-my-love-westlife",
+    "title": "My Love",
+    "artist": "Westlife",
+    "text": "[Intro]\nC  G  Am  F\n\n[Verse 1]\n[C]An empty street, an empty [G]house\nA hole inside my [Am]heart\nI'm all alone, the rooms are [F]getting smaller\n[C]I wonder how, I wonder [G]why\nI wonder where they [Am]are\nThe days we had, the songs we [F]sang together, oh yeah\nAnd [C]all my love, I'm holding [G]on forever\n[Am]Reaching for the love that seems so [F]far\n\n[Chorus]\nSo I say a little [C]prayer\nAnd hope my dreams will [G]take me there\nWhere the skies are [Am]blue\nTo see you once a[F]gain, my love\nOver seas from coast to [C]coast\nTo find the place I [G]love the most\nWhere the fields are [Am]green\nTo see you once a[F]gain, my [C]love\n\n[Verse 2]\n[C]I try to read, I go to [G]work\nI'm laughing with my [Am]friends\nBut I can't stop to keep my[F]self from thinking, oh no\n[C]I wonder how, I wonder [G]why\nI wonder where they [Am]are\nThe days we had, the songs we [F]sang together, oh yeah\n\n[Chorus]\nSo I say a little [C]prayer\nAnd hope my dreams will [G]take me there\nWhere the skies are [Am]blue\nTo see you once a[F]gain, my love\nOver seas from coast to [C]coast\nTo find the place I [G]love the most\nWhere the fields are [Am]green\nTo see you once a[F]gain, my [C]love"
+  },
+  {
+    "id": "seed-if-i-let-you-go-westlife",
+    "title": "If I Let You Go",
+    "artist": "Westlife",
+    "text": "[Intro]\nD  A  Bm  G\n\n[Verse 1]\n[D]Day after day, time passed a[A]way\nAnd I just [Bm]can't get you off my [G]mind\n[D]Nobody knows, I hide it in[A]side\nI keep on [Bm]searching but I can't [G]find\nThe courage to [D]show, to letting you [A]know\nI've never [Bm]felt so much love be[G]fore\nAnd once again [D]I'm thinking a[A]bout\nTaking the [Bm]easy way [G]out\n\n[Chorus]\nBut if I [D]let you go, I will [A]never know\nWhat my [Bm]life would be, holding [G]you close to me\nWill I [D]ever see you smiling [A]back at me\nHow will I [Bm]know, if I let you [G]go\n\n[Verse 2]\n[D]I've been in love and I've been a[A]lone\nAnd I've been [Bm]searching for the one to [G]hold\n[D]Someone to love and someone to [A]know\nSomeone who [Bm]touches me deep in my [G]soul\n\n[Chorus]\nBut if I [D]let you go, I will [A]never know\nWhat my [Bm]life would be, holding [G]you close to me\nWill I [D]ever see you smiling [A]back at me\nHow will I [Bm]know, if I let you [G]go"
+  },
+  {
+    "id": "seed-flying-without-wings-westlife",
+    "title": "Flying Without Wings",
+    "artist": "Westlife",
+    "text": "[Intro]\nG  C  D  G\n\n[Verse 1]\n[G]Everybody's looking for that [C]something\n[D]One thing that makes it all com[G]plete\n[G]You'll find it in the strangest [C]places\n[D]Places you never knew it could [G]be\n[G]Some find it in the face of their [C]children\n[D]Some find it in their lover's [G]eyes\n[Em]Who can deny the joy it [C]brings\n[D]When you've found that special [G]thing\nYou're flying without [C]wings [D] [G]\n\n[Chorus]\n[G]And when somebody knows you [C]well\n[D]There's no secret you'd not [G]tell\nAnd when somebody needs you\n[C]It's no wonder you can [D]share it all\n[G]And you'd walk that extra [C]mile\n[D]Just to see one precious [G]smile\n\n[Verse 2]\n[G]Some find it sharing every [C]morning\n[D]Some in their solitary [G]lives\n[G]You'll find it in the lives of [C]others\n[D]A simple line can make you [G]laugh or cry\n[Em]You'll find it in the deepest [C]friendship\n[D]The kind you cherish till the [G]end\nAnd when you've found that special [C]thing\nYou're flying without [G]wings\n\n[Chorus]\n[G]And when somebody knows you [C]well\n[D]There's no secret you'd not [G]tell\nAnd when somebody needs you\n[C]It's no wonder you can [D]share it all"
+  },
+  {
+    "id": "seed-payphone-maroon-5",
+    "title": "Payphone",
+    "artist": "Maroon 5",
+    "text": "[Intro]\nC  G  Am  F\n\n[Verse 1]\n[C]I'm at a payphone trying to call [G]home\nAll of my change I spent on [Am]you\nWhere have the times gone, baby it's [F]all wrong\nWhere are the plans we made for [C]two\n\n[Chorus]\n[C]Yeah, I, I know it's hard to re[G]member\nThe people we used to [Am]be\nIt's even harder to [F]picture\nThat you're not here next to [C]me\n[C]You say it's too late to make it [G]\nBut is it too late to [Am]try\nAnd I know that you don't [F]care\nBut I just wanna see you [C]again\n\n[Verse 2]\n[C]I've wasted my nights, you turned [G]out the lights\nNow I'm paralyzed, still stuck in that [Am]time\nWhen we called it love but [F]even the sun\nGoes down with the [C]pain\n\n[Chorus]\n[C]I'm at a payphone trying to call [G]home\nAll of my change I spent on [Am]you\nWhere have the times gone, baby it's [F]all wrong\nWhere are the plans we made for [C]two"
+  },
+  {
+    "id": "seed-when-i-was-your-man-bruno-mars",
+    "title": "When I Was Your Man",
+    "artist": "Bruno Mars",
+    "text": "[Intro]\nC  Dm  G  C\n\n[Verse 1]\n[C]Same bed but it feels just a little bit [Dm]bigger now\n[G]Our song on the radio but it don't [C]sound the same\n[C]When our friends talk about you all it does is [Dm]just tear me down\n[G]'Cause my heart breaks a little when I [C]hear your name\n\n[Pre-Chorus]\n[Am]It all just sounds [Em]like, uh\n[Bb]Mmm, too young, too [Dm]dumb to [G]realize\nThat [Am]I should have bought you [Em]flowers\nAnd held your [F]hand\n[C]Should have gave you all my [Dm]hours\n[G]When I had the [C]chance\nTake you to every [Dm]party\n'Cause all you wanted to [G]do was [C]dance\nNow my baby's [Dm]dancing\nBut she's dancing with a[G]nother [C]man\n\n[Verse 2]\n[C]My pride, my ego, my needs and my [Dm]selfish ways\nCaused a good strong woman like you to [G]walk out of my [C]life\nNow I never, never get to clean up the [Dm]mess I made\nAnd it [G]haunts me every time I close my [C]eyes"
+  },
+  {
+    "id": "seed-talking-to-the-moon-bruno-mars",
+    "title": "Talking to the Moon",
+    "artist": "Bruno Mars",
+    "text": "[Intro]\nC  Em  Am  F\n\n[Verse 1]\n[C]I know you're somewhere out there\nSome[Em]where far away\nI want you [Am]back, I want you [F]back\n[C]My neighbors think I'm crazy\nBut they [Em]don't understand\nAt night when the [Am]stars light up my room\nI sit by my[F]self\n\n[Chorus]\n[C]Talking to the moon\n[Em]Trying to get to you\nIn [Am]hopes you're on the other side\n[F]Talking to me too\n[C]Oh, am I a fool\n[Em]Who sits alone\n[Am]Talking to the moon\n\n[Verse 2]\n[C]Do you ever hear me calling\n[Em]'Cause every night\nI'm [Am]talking to the moon [F]\n[C]Still trying to get to you\n[Em]In hopes you're on the other side\n[Am]Talking to me too\n[F]Or am I a fool\nWho sits alone\n[Dm]Talking to the [G]moon\n\n[Chorus]\n[C]Talking to the moon\n[Em]Trying to get to you\nIn [Am]hopes you're on the other side\n[F]Talking to me too"
+  },
+  {
+    "id": "seed-what-a-wonderful-world-louis-armstrong",
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "text": "[Intro]\nF  Am  Bb  F\n\n[Verse 1]\n[F]I see trees of [Am]green, red roses [Bb]too\nI see them [F]bloom for me and [Am]you\nAnd I think to my[Gm7]self, what a wonderful [F]world [Am] [Bb] [F]\n\n[Verse 2]\n[F]I see skies of [Am]blue and clouds of [Bb]white\nThe bright blessed [F]day, the dark sacred [Am]night\nAnd I think to my[Gm7]self, what a wonderful [F]world [Bb] [F]\n\n[Bridge]\nThe [C7]colors of the rainbow, so [F]pretty in the sky\nAre [C7]also on the faces of [F]people going by\nI see [Dm]friends shaking hands, saying [Gm7]\"How do you do?\"\nThey're really [Dm]saying, \"I love [Gm7]you\" [C7]\n\n[Verse 3]\n[F]I hear babies [Am]cry, I watch them [Bb]grow\nThey'll learn much [F]more than I'll ever [Am]know\nAnd I think to my[Gm7]self, what a wonderful [F]world [Bb] [F]"
+  },
+  {
+    "id": "seed-all-of-me-john-legend",
+    "title": "All of Me",
+    "artist": "John Legend",
+    "text": "Capo di fret 1 (bunyi aslinya Ab)\n\n[Intro]\nG  Em  C  D\n\n[Verse 1]\n[G]What would I do without your smart mouth\n[Em]Drawing me in, and you kicking me out\n[C]You've got my head spinning, no kidding\n[D]I can't pin you down\n[G]What's going on in that beautiful mind\n[Em]I'm on your magical mystery ride\n[C]And I'm so dizzy, don't know what hit me\n[D]But I'll be alright\n\n[Verse 2]\n[Am]My head's under[Em]water\nBut I'm [D]breathing fine\n[Am]You're crazy and I'm [Em]out of my [D]mind\n\n[Chorus]\n'Cause all of [G]me loves all of [Em]you\nLove your curves and all your [C]edges\nAll your perfect imper[D]fections\nGive your [G]all to me, I'll give my [Em]all to you\nYou're my end and my be[C]ginning\nEven when I lose I'm [D]winning\n'Cause I give you [G]all of [Em]me\nAnd you give me [C]all of [D]you, oh [G]oh\n\n[Verse 3]\n[G]Cards on the table, we're both showing hearts\n[Em]Risking it all, though it's hard\n[C]'Cause all of me loves all of [D]you\nLove your curves and all your [G]edges"
+  },
+  {
+    "id": "seed-a-thousand-years-christina-perri",
+    "title": "A Thousand Years",
+    "artist": "Christina Perri",
+    "text": "Capo di fret 3 (bunyi aslinya Bb)\n\n[Intro]\nC  G  Am  F\n\n[Verse 1]\n[C]Heart beats fast, colors and [G]promises\nHow to be brave, how can I [Am]love when I'm afraid to fall\nBut [F]watching you stand alone\n[C]All of my doubt suddenly [G]goes away somehow\n[Am]One step [F]closer\n\n[Chorus]\n[C]I have died every [G]day waiting for you\n[Am]Darling, don't be a[F]fraid\nI have loved you for a [C]thousand years\n[G]I'll love you for a [Am]thousand [F]more\n\n[Verse 2]\n[C]Time stands still, beauty in [G]all she is\nI will be brave, I will not [Am]let anything take away\nWhat I'm [F]standing for\n[C]Every breath, every [G]hour has come to this\n[Am]One step [F]closer\n\n[Chorus]\n[C]I have died every [G]day waiting for you\n[Am]Darling, don't be a[F]fraid\nI have loved you for a [C]thousand years\n[G]I'll love you for a [Am]thousand [F]more"
+  },
+  {
+    "id": "seed-someone-like-you-adele",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "text": "[Intro]\nA  E  F#m  D\n\n[Verse 1]\n[A]I heard that you're [E]settled down\n[F#m]That you found a girl and you're [D]married now\n[A]I heard that your [E]dreams came true\n[F#m]Guess she gave you things I [D]didn't give to you\n\n[Verse 2]\n[A]Old friend, why are you so [E]shy\n[F#m]Ain't like you to hold back or [D]hide from the light\n[A]I hate to turn up out of the [E]blue uninvited\n[F#m]But I couldn't stay away, I [D]couldn't fight it\n[F#m]I had hoped you'd see my face\nAnd [D]that you'd be reminded that for [E]me it isn't over\n\n[Chorus]\n[A]Never mind, I'll find [E]someone like you\nI wish [F#m]nothing but the best for [D]you too\n[A]Don't forget me, I [E]beg, I remember you [F#m]said\nSometimes it lasts in love but [D]sometimes it hurts in[A]stead\n[E]Sometimes it lasts in love but [F#m]sometimes it hurts [D]instead, yeah\n\n[Verse 3]\n[A]You know how the [E]time flies\n[F#m]Only yesterday was the [D]time of our lives\n[A]We were born and [E]raised in a summer haze\n[F#m]Bound by the surprise of our [D]glory days\n\n[Chorus]\n[A]Never mind, I'll find [E]someone like you\nI wish [F#m]nothing but the best for [D]you too\n[A]Don't forget me, I [E]beg, I remember you [F#m]said\nSometimes it lasts in love but [D]sometimes it hurts in[A]stead"
+  },
+  {
+    "id": "seed-you-are-the-reason-calum-scott",
+    "title": "You Are the Reason",
+    "artist": "Calum Scott",
+    "text": "Capo di fret 3 (bunyi aslinya Bb)\n\n[Intro]\nG  Em  C  D\n\n[Verse 1]\n[G]There goes my heart [Em]beating\n[C]'Cause you are the [D]reason\n[G]I'm losing my [Em]sleep\n[C]Please come back [D]now\n\n[Verse 2]\n[G]There goes my [Em]hands shaking\n[C]There goes my [D]hopes breaking\n[G]I need you to [Em]see\n[C]That you are the [D]reason\n\n[Chorus]\n[G]I'd climb every mountain\n[Em]And swim every ocean\n[C]Just to be with you\n[D]And fix what I've broken\n[C]Oh, 'cause I need you to [D]see\nThat you are the [G]reason\n\n[Verse 3]\n[G]There goes my [Em]life dreaming\n[C]There goes the [D]good old days\n[G]And you are the [Em]reason\n[C]That I'm [D]still going\n\n[Chorus]\n[G]I'd climb every mountain\n[Em]And swim every ocean\n[C]Just to be with you\n[D]And fix what I've broken\n[C]Oh, 'cause I need you to [D]see\nThat you are the [G]reason"
+  },
+  {
+    "id": "seed-i-m-not-the-only-one-sam-smith",
+    "title": "I'm Not the Only One",
+    "artist": "Sam Smith",
+    "text": "[Intro]\nF  Dm  Bb  C\n\n[Verse 1]\n[F]You and me, we made a [Dm]vow\nFor better or for [Bb]worse\nI can't believe you let me [C]down\nBut the proof's in the way it [F]hurts\n[F]For months on end I've had my [Dm]doubts\nDenying every [Bb]tear\nMy head is telling me I [C]should be\nFar away from [F]here\n\n[Chorus]\nBut when you call me [F]baby\nI know I'm not the only [Dm]one\nBut when you call me [Bb]baby\nI know I'm not the only [C]one\n\n[Verse 2]\n[F]Now I always see your [Dm]face\nHanging in the [Bb]clouds\nI wish that I could turn back [C]time\n'Cause that story's all used [F]up\n\n[Chorus]\nBut when you call me [F]baby\nI know I'm not the only [Dm]one\nBut when you call me [Bb]baby\nI know I'm not the only [C]one"
+  },
+  {
+    "id": "seed-let-her-go-passenger",
+    "title": "Let Her Go",
+    "artist": "Passenger",
+    "text": "Capo di fret 7\n\n[Intro]\nEm  C  G  D\n\n[Verse 1]\n[Em]Well, you only need the light when it's [C]burning low\n[G]Only miss the sun when it starts to [D]snow\n[Em]Only know you love her when you let her [C]go, [G]and you let her [D]go\n\n[Verse 2]\n[Em]Only know you've been high when you're [C]feeling low\n[G]Only hate the road when you're missing [D]home\n[Em]Only know you love her when you let her [C]go, [G]and you let her [D]go\n\n[Verse 3]\n[Em]Staring at the bottom of your [C]glass\nHoping one day you'll make a dream [D]last\nBut dreams come slow and they go so [Em]fast\n[Em]You see her when you close your [C]eyes\nMaybe one day you'll understand [D]why\nEverything you touch surely [Em]dies\n\n[Chorus]\n[Em]Well, you only need the light when it's [C]burning low\n[G]Only miss the sun when it starts to [D]snow\n[Em]Only know you love her when you let her [C]go, [G]and you let her [D]go"
+  },
+  {
+    "id": "seed-love-of-my-life-queen",
+    "title": "Love of My Life",
+    "artist": "Queen",
+    "text": "[Intro]\nF  Dm  Bb  C\n\n[Verse 1]\n[F]Love of my life, you've [Dm]hurt me\n[F]You've broken my heart and now you [Dm]leave me\n[F]Love of my life, can't you [Bb]see [C]\n[F]Bring it back, bring it [Dm]back\nDon't take it away from [Bb]me\nBecause you [Dm]don't know what it [Gm]means to me\n[C]To me\n\n[Verse 2]\n[F]Love of my life, don't [Dm]leave me\n[F]You've stolen my love and now [Dm]desert me\n[F]Love of my life, can't you [Bb]see [C]\n[F]Bring it back, bring it [Dm]back\nDon't take it away from [Bb]me\nBecause you [Dm]don't know what it [Gm]means to me\n[C]To me\n\n[Bridge]\n[Bb]I will always love [C]you [Dm]\nI will always love [Eb]you [Bb]"
+  },
+  {
+    "id": "seed-sweet-child-o-mine-guns-n-roses",
+    "title": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "text": "[Intro]\nD  C  G\n\n[Verse 1]\n[D]She's got a smile that it seems to [C]me\nReminds me of childhood [G]memories\nWhere everything was as fresh as the [D]bright blue sky\n[D]Now and then when I see her [C]face\nShe takes me away to that [G]special place\nAnd if I stare too long, I'd probably [D]break down and cry\n\n[Chorus]\n[Am]Oh, oh, oh, [G]sweet child o' [F]mine\n[Am]Oh, oh, oh, [G]oh, sweet love of [F]mine [G]\n\n[Verse 2]\n[D]She's got eyes of the bluest [C]skies\nAnd if they thought of [G]rain\nI'd hate to look into those eyes and [D]see an ounce of pain\n[D]Her hair reminds me of a warm [C]safe place\nWhere as a child I'd [G]hide\nAnd pray for the thunder and the rain to [D]quietly pass me by\n\n[Chorus]\n[Am]Oh, oh, oh, [G]sweet child o' [F]mine\n[Am]Oh, oh, oh, [G]oh, sweet love of [F]mine [G]"
+  },
+  {
+    "id": "seed-seasons-in-the-sun-westlife",
+    "title": "Seasons in the Sun",
+    "artist": "Westlife",
+    "text": "[Intro]\nG  C  D  G\n\n[Verse 1]\n[G]Goodbye to you, my trusted [C]friend\nWe've known each other since we [G]were nine or ten\nTogether we climbed hills and [C]trees\nLearned of love and A-B-[G]C's\nSkinned our hearts and skinned our [D]knees\n\n[Verse 2]\n[G]Goodbye, my friend, it's hard to [C]die\nWhen all the birds are singing [G]in the sky\nNow that the spring is in the [C]air\nLittle children every[G]where\nThink of me and I'll be [D]there\n\n[Chorus]\nWe had [G]joy, we had [C]fun\nWe had [D]seasons in the [G]sun\nBut the [C]hills that we climbed\nWere just [D]seasons out of [G]time\nWe had [G]joy, we had [C]fun\nWe had [D]seasons in the [G]sun\nBut the [C]wine that we [D]tasted\nWas just [G]seasons out of time\n\n[Verse 3]\n[G]Goodbye, Papa, please pray [C]for me\nI was the black sheep of the [G]family\nYou tried to teach me right from [C]wrong\nToo much wine and too much [G]song\nWonder how I got a[D]long\n\n[Chorus]\nWe had [G]joy, we had [C]fun\nWe had [D]seasons in the [G]sun\nBut the [C]hills that we climbed\nWere just [D]seasons out of [G]time"
+  },
+  {
+    "id": "seed-i-lay-my-love-on-you-westlife",
+    "title": "I Lay My Love on You",
+    "artist": "Westlife",
+    "text": "[Intro]\nA  E  F#m  D\n\n[Verse 1]\n[A]Just a smile and the rain is [E]gone\nCan hardly be[F#m]lieve it, yeah\nThere's an angel standing [D]next to me\nReaching for my [A]heart\n[A]Just a smile and there's no way [E]back\nCan hardly be[F#m]lieve it, yeah\nBut there's an angel calling [D]me\nReaching for my [E]heart\n\n[Chorus]\nI lay my love on [A]you\nIt's all I wanna [E]do\nEvery time I breathe I feel brand [F#m]new\nYou open up my [D]heart\nShow me all your love and walk right [A]through\nAs I lay my love on [E]you [F#m] [D]\n\n[Verse 2]\n[A]I was lost in a lonely [E]place\nNever thought I'd [F#m]find it, yeah\nNow I hold it all, I [D]can't believe it\nI can't believe it's [A]true\n[A]Now I know what it's all [E]about\nI can't live with[F#m]out it, yeah\nI was building walls, I [D]had to break them\nNobody but [E]you\n\n[Chorus]\nI lay my love on [A]you\nIt's all I wanna [E]do\nEvery time I breathe I feel brand [F#m]new\nYou open up my [D]heart\nShow me all your love and walk right [A]through\nAs I lay my love on [E]you"
+  },
+  {
+    "id": "seed-wonderwall-oasis",
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "text": "Capo di fret 2\n\n[Intro]\nEm7  G  Dsus4  A7sus4\n\n[Verse 1]\n[Em7]Today is gonna be the day\nThat they're gonna [G]throw it back to you\n[Dsus4]By now you should've somehow\n[A7sus4]Realized what you gotta do\n[Em7]I don't believe that anybody\n[G]Feels the way I [Dsus4]do about you [A7sus4]now\n\n[Verse 2]\n[Em7]Backbeat, the word was on the street\nThat the [G]fire in your heart is out\n[Dsus4]I'm sure you've heard it all before\nBut you [A7sus4]never really had a doubt\n[Em7]I don't believe that anybody\n[G]Feels the way I [Dsus4]do about you [A7sus4]now\n\n[Bridge]\n[C]And all the roads we [D]have to walk are [Em]winding\n[C]And all the lights that [D]lead us there are [Em]blinding\n[C]There are many things that [D]I would like to\n[Em]Say to you, but I [G]don't know [A7sus4]how\n\n[Chorus]\nBecause [C]maybe [Em] [G]\nYou're gonna be the one that [Em]saves me\nAnd [C]after [Em]all [G]\nYou're my [Em]wonder[D]wall"
+  },
+  {
+    "id": "seed-take-me-home-country-roads-john-denver",
+    "title": "Take Me Home, Country Roads",
+    "artist": "John Denver",
+    "text": "[Intro]\nA  F#m  E  D  A\n\n[Verse 1]\n[A]Almost heaven, [F#m]West Virginia\n[E]Blue Ridge Mountains, [D]Shenandoah [A]River\n[A]Life is old there, [F#m]older than the trees\n[E]Younger than the mountains, [D]blowing like a [A]breeze\n\n[Chorus]\n[A]Country roads, take me [E]home\nTo the [F#m]place I be[D]long\nWest [A]Virginia, mountain [E]mama\nTake me [D]home, country [A]roads\n\n[Verse 2]\n[A]All my memories [F#m]gather 'round her\n[E]Miner's lady, [D]stranger to blue [A]water\n[A]Dark and dusty, [F#m]painted on the sky\n[E]Misty taste of moonshine, [D]teardrop in my [A]eye\n\n[Chorus]\n[A]Country roads, take me [E]home\nTo the [F#m]place I be[D]long\nWest [A]Virginia, mountain [E]mama\nTake me [D]home, country [A]roads\n\n[Bridge]\n[F#m]I hear her voice in the [E]morning hour, she [A]calls me\nThe [D]radio reminds me of my [A]home far away\n[F#m]And driving down the road, I get a [E]feeling that I\n[D]Should have been home yester[A]day, yester[E]day\n\n[Chorus]\n[A]Country roads, take me [E]home\nTo the [F#m]place I be[D]long\nWest [A]Virginia, mountain [E]mama\nTake me [D]home, country [A]roads"
   }
 ];

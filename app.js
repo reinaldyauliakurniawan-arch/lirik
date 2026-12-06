@@ -43,7 +43,7 @@
     tpUp: document.getElementById('transpose-up')
   };
 
-  var SEED_VERSION = 2;
+  var SEED_VERSION = 3;
   var store = { version: 2, seedVersion: 0, songs: [], settings: { speed: 36, theme: null } };
   var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '' };
 
