@@ -23,11 +23,11 @@ Tanpa build step, tanpa dependensi.
 - **Lagu bawaan** — `seed.js` berisi 100 lagu (lirik + akor) yang sudah siap dibaca. Pustaka baru langsung terisi; pustaka yang sudah ada ikut mendapatkannya sekali tanpa kehilangan lagu sendiri. `impor-lagu.txt` memuat teks yang sama untuk ditempel lewat Impor.
 - **Next / previous** — dua tombol panah di dock mengambang (bersama play, gulir, dan transpose) untuk pindah ke lagu sebelumnya/berikutnya, dengan posisi `3/100` dan judul lagu sebagai tooltip. Urutannya sama dengan daftar di home, jadi ikut hasil pencarian; di ujung daftar tombolnya hilang.
 - **Mode terang / gelap** — tombol di header mengganti tema secara manual (tersimpan), dengan mode sistem sebagai default awal.
-- **Gulir otomatis** — kecepatan 0–140 px/s, play/jeda, berhenti sendiri di akhir (tekan lagi untuk mulai dari atas).
+- **Gulir otomatis** — kecepatan 21 level (0–20, 7 px/s per level, maksimal 140 px/s) lewat stepper `−` / angka / `+` di dock. Tahan tombol untuk mengulang cepat (mulai 400 ms, lalu tiap 100 ms), ketuk angkanya untuk reset ke level 5 (35 px/s), dan perubahan langsung terasa saat sedang berjalan. Play/jeda tersedia, gulir berhenti sendiri di akhir (tekan lagi untuk mulai dari atas).
 - **Akor di atas lirik** — penanda `[Am]` menempelkan akor tepat di atas suku kata sesudahnya, bukan menyatu di dalam baris: tiap potongan jadi kolom akor + lirik, jadi tetap sejajar saat baris dilipat di layar sempit.
 - **Transpose** — naik/turun hingga 11 semitone, klik angka untuk reset. Tersimpan per lagu. Akor di baris sendiri, akor inline (`[Am]Halo`), slash chord (`C/G`), dan bar line (`| C | G |`) semuanya ikut; nada dasar mol tetap ditulis mol.
 - **Tersimpan otomatis** — seluruh pustaka dan pengaturan disimpan di `localStorage`, termasuk flush saat tab ditutup.
-- **Keyboard** — `Spasi` mulai/jeda, `+` / `-` transpose, `Esc` kembali ke mode baca.
+- **Keyboard** — `Spasi` mulai/jeda, `+` / `-` transpose, `[` / `]` memperlambat / mempercepat gulir satu level, `Esc` kembali ke mode baca.
 - **Desain** — mengikuti skill Apple Design: chrome translusen dengan `backdrop-filter`, tepi material yang menangkap cahaya, tipografi system dengan tracking per ukuran, feedback tekan instan, kontrol tersegmentasi dengan thumb yang meluncur. Mendukung `prefers-reduced-motion`, `prefers-reduced-transparency`, dan `prefers-contrast`.
 
 ## Akor yang dikenali

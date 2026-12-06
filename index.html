@@ -98,10 +98,11 @@
       <svg class="icon icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="5" width="3.6" height="14" rx="1.6"/><rect x="13.4" y="5" width="3.6" height="14" rx="1.6"/></svg>
     </button>
 
-    <div class="control">
-      <label class="control-label" for="speed">Gulir</label>
-      <input id="speed" type="range" min="0" max="140" step="2" value="36" aria-label="Kecepatan gulir">
-      <span class="speed-value" id="speed-value" aria-hidden="true">36</span>
+    <div class="control speed" role="group" aria-label="Kecepatan gulir">
+      <span class="control-label" aria-hidden="true">Gulir</span>
+      <button id="speed-down" class="step-btn" aria-label="Perlambat gulir" title="Tahan untuk terus melambat" disabled>&minus;</button>
+      <button id="speed-value" class="transpose-value" aria-label="Kecepatan gulir level 5, ketuk untuk reset" title="Ketuk untuk reset">5</button>
+      <button id="speed-up" class="step-btn" aria-label="Percepat gulir" title="Tahan untuk terus mempercepat">+</button>
     </div>
 
     <div class="divider" aria-hidden="true"></div>

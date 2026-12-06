@@ -37,8 +37,9 @@
     editor: document.getElementById('editor'),
     deleteSong: document.getElementById('delete-song'),
     play: document.getElementById('scroll-toggle'),
-    speed: document.getElementById('speed'),
-    speedValue: document.getElementById('speed-value'),
+    spDown: document.getElementById('speed-down'),
+    spValue: document.getElementById('speed-value'),
+    spUp: document.getElementById('speed-up'),
     tpDown: document.getElementById('transpose-down'),
     tpValue: document.getElementById('transpose-value'),
     tpUp: document.getElementById('transpose-up')
@@ -46,7 +47,19 @@
 
   var SEED_VERSION = 3;
   var PER_PAGE = 20;
-  var store = { version: 2, seedVersion: 0, songs: [], settings: { speed: 36, theme: null } };
+
+  /* Gulir: satu level = 7 px/s, 20 level (0-140 px/s). Nilai yang disimpan tetap
+     px/s supaya loop gulir tidak perlu tahu soal level. */
+  var SPEED_STEP = 7;
+  var SPEED_LEVELS = 20;
+  var SPEED_DEFAULT = 5;
+
+  var store = {
+    version: 2,
+    seedVersion: 0,
+    songs: [],
+    settings: { speed: SPEED_DEFAULT * SPEED_STEP, theme: null }
+  };
   var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '', page: 1 };
 
   var playing = false;
@@ -232,7 +245,14 @@
   }
 
   function clampSpeed(value) {
-    return Math.max(0, Math.min(140, Math.round(Number(value) || 0)));
+    var level = Math.round((Number(value) || 0) / SPEED_STEP);
+    if (!isFinite(level)) level = 0;
+    level = Math.max(0, Math.min(SPEED_LEVELS, level));
+    return level * SPEED_STEP;
+  }
+
+  function speedLevel() {
+    return store.settings.speed / SPEED_STEP;
   }
 
   function clampSemitones(value) {
@@ -694,10 +714,57 @@
 
   function setSpeed(value) {
     store.settings.speed = clampSpeed(value);
-    refs.speed.value = String(store.settings.speed);
-    refs.speedValue.textContent = String(store.settings.speed);
-    refs.speed.style.setProperty('--fill', (store.settings.speed / 140) * 100 + '%');
+    var level = speedLevel();
+    refs.spValue.textContent = String(level);
+    refs.spValue.setAttribute('aria-label',
+      'Kecepatan gulir level ' + level + ', ketuk untuk reset ke ' + SPEED_DEFAULT);
+    refs.spDown.disabled = level <= 0;
+    refs.spUp.disabled = level >= SPEED_LEVELS;
     persist();
+  }
+
+  function nudgeSpeed(delta) {
+    setSpeed(store.settings.speed + delta * SPEED_STEP);
+  }
+
+  /* Satu ketuk = satu level; tahan = ulang otomatis (400 ms, lalu tiap 100 ms).
+     Klik dari keyboard (detail 0) tetap dilayani lewat event click. */
+  function bindSpeedButton(button, delta) {
+    var holdTimer = 0;
+    var repeatTimer = 0;
+    var held = false;
+
+    function tick() {
+      var before = store.settings.speed;
+      nudgeSpeed(delta);
+      if (store.settings.speed === before) stop();
+    }
+
+    function stop() {
+      held = false;
+      clearTimeout(holdTimer);
+      clearInterval(repeatTimer);
+      holdTimer = 0;
+      repeatTimer = 0;
+    }
+
+    button.addEventListener('pointerdown', function (event) {
+      if (event.pointerType === 'mouse' && event.button !== 0) return;
+      stop();
+      held = true;
+      tick();
+      if (!held) return;
+      holdTimer = setTimeout(function () {
+        repeatTimer = setInterval(tick, 100);
+      }, 400);
+    });
+    button.addEventListener('pointerup', stop);
+    button.addEventListener('pointercancel', stop);
+    button.addEventListener('pointerleave', stop);
+    window.addEventListener('pointerup', stop);
+    button.addEventListener('click', function (event) {
+      if (event.detail === 0) nudgeSpeed(delta);
+    });
   }
 
   function clearSearch() {
@@ -973,7 +1040,9 @@
 
   refs.play.addEventListener('click', function () { setPlaying(!playing); });
 
-  refs.speed.addEventListener('input', function () { setSpeed(refs.speed.value); });
+  bindSpeedButton(refs.spDown, -1);
+  bindSpeedButton(refs.spUp, 1);
+  refs.spValue.addEventListener('click', function () { setSpeed(SPEED_DEFAULT * SPEED_STEP); });
 
   refs.tpDown.addEventListener('click', function () { setSemitones(ui.semitones - 1); });
   refs.tpUp.addEventListener('click', function () { setSemitones(ui.semitones + 1); });
@@ -1013,6 +1082,16 @@
     if (event.key === '-') {
       event.preventDefault();
       setSemitones(ui.semitones - 1);
+      return;
+    }
+    if (event.key === '[') {
+      event.preventDefault();
+      nudgeSpeed(-1);
+      return;
+    }
+    if (event.key === ']') {
+      event.preventDefault();
+      nudgeSpeed(1);
     }
   });
 
