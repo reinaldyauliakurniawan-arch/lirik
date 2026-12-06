@@ -1,0 +1,18 @@
+# ECC upstream clone (installer source, not app code)
+.ecc-src/
+
+# ECC installed runtime deps
+.agents/node_modules/
+
+# Node / Python noise
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
+
+# Local credentials — never commit
+kredensial.txt
+
+# ECC agent harness install (managed, not app code)
+.agents/

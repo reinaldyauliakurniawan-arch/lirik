@@ -1,0 +1,926 @@
+/* Lirik — library, reading surface, autoscroll and transposition. */
+(function () {
+  'use strict';
+
+  var CH = window.LirikChords;
+  var LIB = window.LirikLibrary;
+  var STORAGE_KEY = 'lirik:v2';
+
+  var refs = {
+    back: document.getElementById('back'),
+    theme: document.getElementById('theme'),
+    segmented: document.getElementById('segmented'),
+    tabRead: document.getElementById('tab-read'),
+    tabEdit: document.getElementById('tab-edit'),
+    home: document.getElementById('home'),
+    song: document.getElementById('song'),
+    library: document.getElementById('library'),
+    libraryEmpty: document.getElementById('library-empty'),
+    libraryCount: document.getElementById('library-count'),
+    search: document.getElementById('search'),
+    searchClear: document.getElementById('search-clear'),
+    newSong: document.getElementById('new-song'),
+    importSongs: document.getElementById('import-songs'),
+    importDialog: document.getElementById('import-dialog'),
+    importText: document.getElementById('import-text'),
+    importHint: document.getElementById('import-hint'),
+    importRun: document.getElementById('import-run'),
+    importCancel: document.getElementById('import-cancel'),
+    nav: document.getElementById('song-nav'),
+    navPrev: document.getElementById('nav-prev'),
+    navNext: document.getElementById('nav-next'),
+    navCount: document.getElementById('nav-count'),
+    title: document.getElementById('title'),
+    artist: document.getElementById('artist'),
+    reader: document.getElementById('reader'),
+    editor: document.getElementById('editor'),
+    deleteSong: document.getElementById('delete-song'),
+    play: document.getElementById('scroll-toggle'),
+    speed: document.getElementById('speed'),
+    speedValue: document.getElementById('speed-value'),
+    tpDown: document.getElementById('transpose-down'),
+    tpValue: document.getElementById('transpose-value'),
+    tpUp: document.getElementById('transpose-up')
+  };
+
+  var SEED_VERSION = 1;
+  var store = { version: 2, seedVersion: 0, songs: [], settings: { speed: 36, theme: null } };
+  var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '' };
+
+  var playing = false;
+  var rafId = 0;
+  var lastTs = 0;
+  var carry = 0;
+  var saveTimer = 0;
+  var deleteTimer = 0;
+
+  /* ---------- seed data ---------- */
+
+  function demo(title, artist, text) {
+    return { id: title.toLowerCase().replace(/[^a-z0-9]+/g, '-'), title: title, artist: artist, text: text };
+  }
+
+  function seedSongs() {
+    return [
+      demo('Pagi di Kota', 'Demo', [
+        '[Intro]',
+        'C   G   Am   F',
+        '',
+        '[Verse 1]',
+        'C             G',
+        'Pagi datang lewat jendela',
+        'Am            F',
+        'Kopi hangat di meja kayu',
+        'C                G',
+        'Kota masih sibuk bercerita',
+        'Am               F',
+        'Tentang mimpi yang belum lalu',
+        '',
+        '[Verse 2]',
+        '[Am]Hujan turun di kaca jendela',
+        '[F]Suara motor jauh menghilang',
+        '[C]Aku menulis satu kalimat',
+        '[G]Yang tak sempat aku sampaikan',
+        '',
+        '[Reff]',
+        'F       G         C',
+        'Kalau nanti kita berpisah',
+        'F       G           Am',
+        'Simpan saja lagu yang sama',
+        'F         G        Em   Am',
+        'Biar waktu yang menjawab semua',
+        'F         G        C',
+        'Kita pernah di sini bersama'
+      ].join('\n')),
+      demo('Senja di Pantai', 'Demo', [
+        '[Intro]',
+        'G   D   Em   C',
+        '',
+        '[Verse]',
+        'G                 D',
+        'Ombak menepi pelan-pelan',
+        'Em                C',
+        'Membawa pulang cerita kemarin',
+        'G                   D',
+        'Pasir masih hangat di kaki',
+        'Em              C',
+        'Seperti sore yang tak ingin pergi',
+        '',
+        '[Reff]',
+        'C        D        G',
+        'Kalau senja boleh berhenti',
+        'C        D          Em',
+        'Aku pilih di sini bersamamu'
+      ].join('\n')),
+      demo('Ruang Tunggu', 'Demo', [
+        '[Verse]',
+        '[Am]Jam di dinding berdetak lambat',
+        '[F]Kursi besi terasa dingin',
+        '[C]Aku menunggu kabar yang tak datang',
+        '[G]Sambil menulis lagu ini',
+        '',
+        '[Reff]',
+        '[F]Ruang tunggu yang sama',
+        '[C]Menyimpan banyak nama',
+        '[G]Nanti kalau sudah selesai',
+        '[Am]Kita pulang bawa cerita'
+      ].join('\n'))
+    ];
+  }
+
+  /* ---------- storage ---------- */
+
+  function saveNow() {
+    clearTimeout(saveTimer);
+    saveTimer = 0;
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
+    } catch (err) {
+      /* storage full or blocked — the app still works in memory */
+    }
+  }
+
+  function persist() {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(saveNow, 220);
+  }
+
+  /* Songs shipped with the app (seed.js). Merged once per SEED_VERSION, so a
+     library saved before they existed still picks them up without losing
+     anything the reader wrote, and a deleted one is not resurrected. */
+  function bundledSongs() {
+    return Array.isArray(window.LirikSeed) ? window.LirikSeed : [];
+  }
+
+  function withBundled(songs, version) {
+    if (version === SEED_VERSION) return songs;
+    var known = {};
+    songs.forEach(function (song) { known[song.id] = true; });
+    var now = Date.now();
+    var added = bundledSongs()
+      .filter(function (song) {
+        return song && typeof song.id === 'string' && song.text && !known[song.id];
+      })
+      .map(function (song, index) {
+        return {
+          id: song.id,
+          title: song.title || '',
+          artist: song.artist || '',
+          text: song.text,
+          semitones: 0,
+          createdAt: now,
+          updatedAt: now - index
+        };
+      });
+    return added.concat(songs);
+  }
+
+  function loadStore() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        var saved = JSON.parse(raw);
+        if (saved && Array.isArray(saved.songs)) {
+          store.songs = saved.songs.filter(function (song) {
+            return song && typeof song.id === 'string' && typeof song.text === 'string';
+          });
+          if (saved.settings) {
+            store.settings.speed = clampSpeed(saved.settings.speed);
+            store.settings.theme = saved.settings.theme === 'light' || saved.settings.theme === 'dark'
+              ? saved.settings.theme : null;
+          }
+          store.songs = withBundled(store.songs, Number(saved.seedVersion) || 0);
+          store.seedVersion = SEED_VERSION;
+          saveNow();
+          return;
+        }
+      }
+    } catch (err) {
+      /* fall through to seed */
+    }
+
+    var bundled = bundledSongs();
+    var seeded = bundled.length ? bundled : seedSongs();
+    var now = Date.now();
+    store.songs = seeded.map(function (song, index) {
+      return {
+        id: song.id,
+        title: song.title || '',
+        artist: song.artist || '',
+        text: song.text || '',
+        semitones: 0,
+        createdAt: now,
+        updatedAt: now - index
+      };
+    });
+    store.seedVersion = SEED_VERSION;
+    saveNow();
+  }
+
+  /* ---------- helpers ---------- */
+
+  function make(tag, className) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    return node;
+  }
+
+  function uid() {
+    return 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  }
+
+  function clampSpeed(value) {
+    return Math.max(0, Math.min(140, Math.round(Number(value) || 0)));
+  }
+
+  function clampSemitones(value) {
+    return Math.max(-11, Math.min(11, Math.round(Number(value) || 0)));
+  }
+
+  function formatSemitones(n) {
+    if (!n) return '0';
+    return (n > 0 ? '+' : '\u2212') + Math.abs(n);
+  }
+
+  function findSong(id) {
+    for (var i = 0; i < store.songs.length; i++) {
+      if (store.songs[i].id === id) return store.songs[i];
+    }
+    return null;
+  }
+
+  function currentSong() {
+    return ui.songId ? findSong(ui.songId) : null;
+  }
+
+  function snippet(text) {
+    var lines = String(text || '').split('\n');
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i].trim();
+      if (!line) continue;
+      if (/^\[[^\[\]]+\]$/.test(line)) continue;
+      if (CH.isChordLine(line)) continue;
+      line = line.replace(/\[[^\[\]]*\]/g, '').trim();
+      if (line) return line;
+    }
+    return '';
+  }
+
+  function scroller() {
+    return document.scrollingElement || document.documentElement;
+  }
+
+  function atEnd() {
+    var s = scroller();
+    return s.scrollTop + window.innerHeight >= s.scrollHeight - 2;
+  }
+
+  /* ---------- theme ---------- */
+
+  function systemPrefersDark() {
+    return !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  }
+
+  function effectiveDark() {
+    if (store.settings.theme === 'dark') return true;
+    if (store.settings.theme === 'light') return false;
+    return systemPrefersDark();
+  }
+
+  function applyTheme() {
+    var theme = store.settings.theme;
+    if (theme === 'light' || theme === 'dark') {
+      document.documentElement.dataset.theme = theme;
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+    }
+
+    var dark = effectiveDark();
+    refs.theme.classList.toggle('is-dark', dark);
+    refs.theme.setAttribute('aria-label', dark ? 'Aktifkan mode terang' : 'Aktifkan mode gelap');
+    refs.theme.setAttribute('title', dark ? 'Mode terang' : 'Mode gelap');
+  }
+
+  function toggleTheme() {
+    store.settings.theme = effectiveDark() ? 'light' : 'dark';
+    applyTheme();
+    saveNow();
+  }
+
+  /* ---------- library view ---------- */
+
+  function renderLibrary() {
+    var results = LIB.search(store.songs, ui.query);
+    var total = store.songs.length;
+
+    refs.libraryCount.textContent = ui.query
+      ? results.length + ' dari ' + total + ' lagu'
+      : total + ' lagu';
+
+    var frag = document.createDocumentFragment();
+    for (var i = 0; i < results.length; i++) frag.appendChild(songRow(results[i]));
+    refs.library.replaceChildren(frag);
+    refs.library.hidden = results.length === 0;
+
+    var empty = refs.libraryEmpty;
+    empty.replaceChildren();
+    empty.hidden = results.length > 0;
+
+    if (results.length === 0) {
+      if (total === 0) {
+        var heading = make('p');
+        heading.textContent = 'Belum ada lagu di pustaka.';
+        var tip = make('p');
+        tip.textContent = 'Tambahkan lirik pertama, lalu cari dengan judul, penyanyi, atau potongan lirik.';
+        var add = make('button');
+        add.type = 'button';
+        add.textContent = 'Tambah lirik';
+        add.addEventListener('click', createSong);
+        empty.append(heading, tip, add);
+      } else {
+        var none = make('p');
+        none.append(document.createTextNode('Tidak ada lagu yang cocok dengan '));
+        var strong = make('strong');
+        strong.textContent = '\u201c' + refs.search.value.trim() + '\u201d';
+        none.append(strong, document.createTextNode('.'));
+        var hint = make('p');
+        hint.textContent = 'Coba kata lain, atau hapus pencarian untuk melihat semua lagu.';
+        empty.append(none, hint);
+      }
+    }
+  }
+
+  function songRow(song) {
+    var row = make('a', 'song-row');
+    row.href = '#/song/' + encodeURIComponent(song.id);
+
+    var main = make('div', 'song-main');
+    var title = make('div', 'song-row-title');
+    title.textContent = String(song.title || '').trim() || 'Tanpa judul';
+    main.appendChild(title);
+
+    var meta = [String(song.artist || '').trim(), snippet(song.text)].filter(Boolean).join(' \u00b7 ');
+    if (meta) {
+      var sub = make('div', 'song-row-sub');
+      sub.textContent = meta;
+      main.appendChild(sub);
+    }
+
+    var chev = make('span', 'chev');
+    chev.setAttribute('aria-hidden', 'true');
+
+    row.append(main, chev);
+    return row;
+  }
+
+  /* ---------- song view ---------- */
+
+  function buildReader(animate) {
+    var song = currentSong();
+    var source = song ? song.text : '';
+    var transposed = CH.transpose(source, ui.semitones);
+    var frag = document.createDocumentFragment();
+
+    if (!transposed.trim()) {
+      var empty = make('div', 'empty');
+      var heading = make('h2');
+      heading.textContent = 'Lirik ini masih kosong';
+      var copy = make('p');
+      copy.textContent = 'Tulis atau tempel lirik beserta akornya di Editor. Akor bisa di baris sendiri atau di dalam kurung siku, seperti [Am]Halo.';
+      var write = make('button');
+      write.type = 'button';
+      write.textContent = 'Tulis di Editor';
+      write.addEventListener('click', function () { setMode('edit', { focus: true }); });
+      empty.append(heading, copy, write);
+      frag.appendChild(empty);
+    } else {
+      var lines = transposed.split('\n');
+
+      for (var i = 0; i < lines.length; i++) {
+        var line = lines[i].replace(/\r$/, '');
+
+        if (!line.trim()) {
+          frag.appendChild(make('div', 'gap'));
+          continue;
+        }
+
+        var section = /^\s*\[([^\[\]]+)\]\s*$/.exec(line);
+        if (section && !CH.isChordToken(section[1])) {
+          var label = make('div', 'section');
+          label.textContent = section[1];
+          frag.appendChild(label);
+          continue;
+        }
+
+        if (CH.isChordLine(line)) {
+          var row = make('div', 'chord-row');
+          row.textContent = line.replace(/\[([^\[\]]*)\]/g, '$1');
+          frag.appendChild(row);
+          continue;
+        }
+
+        /* Chords sit above the syllable they belong to: every [Chord] marker
+           opens a column whose top row is the chord and whose bottom row is
+           the lyric that follows it, so the chord never runs inline. */
+        var textLine = make('div', 'line');
+        var lyric = null;
+
+        var openColumn = function (chordText) {
+          var box = make('div', 'phrase');
+          var chord = make('div', 'chord');
+          chord.textContent = chordText || '';
+          lyric = make('div', 'phrase-lyric');
+          box.append(chord, lyric);
+          textLine.appendChild(box);
+        };
+
+        /* pre-wrap drops a space that lands at the end of a line, which would
+           weld the next column's word onto this one. A no-break space keeps
+           the gap and its exact width. */
+        var glueEdgeSpaces = function (text) {
+          return text.replace(/^ /, '\u00a0').replace(/ $/, '\u00a0');
+        };
+
+        var put = function (node) {
+          if (!lyric) openColumn('');
+          lyric.appendChild(node);
+        };
+
+        var parts = line.split(/(\[[^\[\]]*\])/g);
+        for (var p = 0; p < parts.length; p++) {
+          var part = parts[p];
+          if (!part) continue;
+          if (/^\[[^\[\]]*\]$/.test(part)) {
+            var inner = part.slice(1, -1).trim();
+            if (CH.isChordToken(inner)) {
+              openColumn(inner);
+            } else if (inner) {
+              var marker = make('span', 'marker');
+              marker.textContent = inner;
+              put(marker);
+            }
+          } else {
+            put(document.createTextNode(glueEdgeSpaces(part)));
+          }
+        }
+        frag.appendChild(textLine);
+      }
+
+      var hint = make('div', 'hint');
+      hint.textContent = 'Spasi untuk mulai atau jeda \u00b7 klik angka transposisi untuk reset';
+      frag.appendChild(hint);
+    }
+
+    refs.reader.replaceChildren(frag);
+
+    if (animate) {
+      refs.reader.classList.remove('is-entering');
+      void refs.reader.offsetWidth;
+      refs.reader.classList.add('is-entering');
+    }
+  }
+
+  function syncTranspose() {
+    var text = formatSemitones(ui.semitones);
+    refs.tpValue.textContent = text;
+    refs.tpValue.setAttribute(
+      'aria-label',
+      'Transposisi ' + (ui.semitones === 0 ? 'nol' : text) + ' semitone. Klik untuk reset.'
+    );
+  }
+
+  /* ---------- next / previous ---------- */
+
+  // Same order the reader sees on the home page, so paging matches the list.
+  function navOrder() {
+    var ordered = LIB.search(store.songs, ui.query);
+    var current = currentSong();
+    if (current && !ordered.some(function (song) { return song.id === current.id; })) {
+      ordered = LIB.search(store.songs, '');
+    }
+    return ordered;
+  }
+
+  function renderSongNav() {
+    var song = currentSong();
+    var order = song ? navOrder() : [];
+    var index = -1;
+
+    for (var i = 0; i < order.length; i++) {
+      if (order[i].id === song.id) { index = i; break; }
+    }
+
+    var multi = index !== -1 && order.length > 1;
+    refs.nav.hidden = !multi;
+    if (!multi) return;
+
+    var prev = order[index - 1];
+    var next = order[index + 1];
+    var songLabel = function (item) {
+      return String(item.title || '').trim() || 'Tanpa judul';
+    };
+
+    refs.navPrev.hidden = !prev;
+    refs.navNext.hidden = !next;
+
+    if (prev) {
+      refs.navPrev.href = '#/song/' + encodeURIComponent(prev.id);
+      refs.navPrev.setAttribute('aria-label', 'Lagu sebelumnya: ' + songLabel(prev));
+      refs.navPrev.title = songLabel(prev);
+    }
+    if (next) {
+      refs.navNext.href = '#/song/' + encodeURIComponent(next.id);
+      refs.navNext.setAttribute('aria-label', 'Lagu berikutnya: ' + songLabel(next));
+      refs.navNext.title = songLabel(next);
+    }
+
+    refs.navCount.textContent = (index + 1) + '/' + order.length;
+  }
+
+  function setSemitones(next) {
+    var clamped = clampSemitones(next);
+    if (clamped === ui.semitones) return;
+
+    ui.semitones = clamped;
+    var song = currentSong();
+    if (song) song.semitones = clamped;
+
+    syncTranspose();
+    if (ui.mode === 'read') buildReader(false);
+    persist();
+  }
+
+  function setMode(mode, options) {
+    var opts = options || {};
+    var readMode = mode === 'read';
+    var song = currentSong();
+    if (!song) return;
+
+    ui.mode = mode;
+    document.body.dataset.mode = mode;
+    refs.segmented.dataset.mode = mode;
+    refs.tabRead.setAttribute('aria-selected', String(readMode));
+    refs.tabEdit.setAttribute('aria-selected', String(!readMode));
+    refs.tabRead.tabIndex = readMode ? 0 : -1;
+    refs.tabEdit.tabIndex = readMode ? -1 : 0;
+    refs.reader.hidden = !readMode;
+    refs.editor.hidden = readMode;
+    refs.deleteSong.hidden = readMode;
+    resetDelete();
+
+    if (readMode) {
+      buildReader(opts.animate !== false);
+    } else {
+      refs.editor.value = song.text;
+      if (opts.focus) refs.editor.focus({ preventScroll: true });
+    }
+
+    setPlaying(false);
+  }
+
+  function setSpeed(value) {
+    store.settings.speed = clampSpeed(value);
+    refs.speed.value = String(store.settings.speed);
+    refs.speedValue.textContent = String(store.settings.speed);
+    refs.speed.style.setProperty('--fill', (store.settings.speed / 140) * 100 + '%');
+    persist();
+  }
+
+  function clearSearch() {
+    ui.query = '';
+    refs.search.value = '';
+    refs.searchClear.hidden = true;
+  }
+
+  function createSong() {
+    clearSearch();
+    var song = {
+      id: uid(),
+      title: '',
+      artist: '',
+      text: '',
+      semitones: 0,
+      createdAt: Date.now(),
+      updatedAt: Date.now()
+    };
+    store.songs.unshift(song);
+    saveNow();
+
+    if (location.hash === '#/song/' + encodeURIComponent(song.id)) {
+      openSong(song.id);
+    } else {
+      location.hash = '#/song/' + encodeURIComponent(song.id);
+    }
+  }
+
+  function openSong(id) {
+    var song = findSong(id);
+    if (!song) {
+      location.hash = '#/';
+      return;
+    }
+
+    ui.songId = id;
+    ui.semitones = clampSemitones(song.semitones);
+    ui.mode = String(song.text || '').trim() ? 'read' : 'edit';
+
+    refs.title.value = song.title || '';
+    refs.artist.value = song.artist || '';
+    refs.editor.value = song.text || '';
+    syncTranspose();
+    renderSongNav();
+
+    showView('song');
+    setMode(ui.mode, { animate: false, focus: ui.mode === 'edit' });
+  }
+
+  function showView(name) {
+    ui.view = name;
+    document.body.dataset.view = name;
+    refs.home.hidden = name !== 'home';
+    refs.song.hidden = name !== 'song';
+    refs.back.hidden = name === 'home';
+
+    if (name !== 'song') setPlaying(false);
+    window.scrollTo(0, 0);
+
+    var section = name === 'home' ? refs.home : refs.song;
+    section.classList.remove('is-entering');
+    void section.offsetWidth;
+    section.classList.add('is-entering');
+  }
+
+  function pruneEmptySong() {
+    var song = currentSong();
+    if (!song) return;
+    ui.songId = null;
+    if (!String(song.title || '').trim() && !String(song.text || '').trim()) {
+      store.songs = store.songs.filter(function (item) { return item.id !== song.id; });
+      saveNow();
+    }
+  }
+
+  function route() {
+    var hash = location.hash || '#/';
+    var match = /^#\/song\/([^/?#]+)$/.exec(hash);
+
+    if (match) {
+      var id = decodeURIComponent(match[1]);
+      if (id !== ui.songId) pruneEmptySong();
+      if (findSong(id)) {
+        openSong(id);
+      } else {
+        location.hash = '#/';
+      }
+      return;
+    }
+
+    pruneEmptySong();
+    ui.songId = null;
+    renderLibrary();
+    showView('home');
+  }
+
+  /* ---------- autoscroll ---------- */
+
+  function setPlaying(next) {
+    var song = currentSong();
+    if (next && ui.view !== 'song') return;
+    if (next && (!song || !String(song.text || '').trim())) return;
+    if (next && atEnd()) scroller().scrollTop = 0;
+
+    playing = next;
+    refs.play.setAttribute('aria-pressed', String(next));
+    refs.play.setAttribute('aria-label', next ? 'Jeda gulir otomatis' : 'Mulai gulir otomatis');
+
+    cancelAnimationFrame(rafId);
+    lastTs = 0;
+    carry = 0;
+
+    if (next) {
+      document.body.classList.add('is-scrolling');
+      rafId = requestAnimationFrame(tick);
+    } else {
+      document.body.classList.remove('is-scrolling');
+    }
+  }
+
+  function tick(ts) {
+    if (!playing) return;
+    if (!lastTs) lastTs = ts;
+
+    var dt = Math.min(0.05, (ts - lastTs) / 1000);
+    lastTs = ts;
+
+    if (store.settings.speed > 0) {
+      carry += store.settings.speed * dt;
+      var step = Math.floor(carry);
+      if (step > 0) {
+        carry -= step;
+        var s = scroller();
+        s.scrollTop = s.scrollTop + step;
+        if (atEnd()) {
+          setPlaying(false);
+          return;
+        }
+      }
+    }
+
+    rafId = requestAnimationFrame(tick);
+  }
+
+  /* ---------- delete ---------- */
+
+  function resetDelete() {
+    clearTimeout(deleteTimer);
+    deleteTimer = 0;
+    refs.deleteSong.dataset.armed = 'false';
+    refs.deleteSong.textContent = 'Hapus lagu';
+  }
+
+  /* ---------- events ---------- */
+
+  refs.search.addEventListener('input', function () {
+    ui.query = refs.search.value;
+    refs.searchClear.hidden = !ui.query;
+    renderLibrary();
+  });
+
+  refs.searchClear.addEventListener('click', function () {
+    clearSearch();
+    renderLibrary();
+    refs.search.focus();
+  });
+
+  refs.newSong.addEventListener('click', createSong);
+
+  /* ---------- import ---------- */
+
+  function openImport() {
+    refs.importText.value = '';
+    refs.importHint.textContent = '';
+    refs.importHint.classList.remove('is-error');
+    refs.importDialog.showModal();
+    refs.importText.focus();
+  }
+
+  function importSongs() {
+    var parsed = LIB.parseBulk(refs.importText.value);
+    if (!parsed.length) {
+      refs.importHint.textContent = 'Belum ada teks untuk diimpor. Awali tiap lagu dengan ## Judul.';
+      refs.importHint.classList.add('is-error');
+      return;
+    }
+
+    var now = Date.now();
+    var added = parsed.map(function (item, index) {
+      return {
+        id: uid(),
+        title: item.title,
+        artist: item.artist,
+        text: item.text,
+        semitones: 0,
+        createdAt: now,
+        updatedAt: now - index
+      };
+    });
+
+    store.songs = added.concat(store.songs);
+    clearSearch();
+    saveNow();
+    refs.importDialog.close();
+    renderLibrary();
+
+    refs.libraryCount.textContent = added.length + ' lagu diimpor \u00b7 ' + store.songs.length + ' lagu';
+  }
+
+  refs.importSongs.addEventListener('click', openImport);
+  refs.importCancel.addEventListener('click', function () { refs.importDialog.close(); });
+  refs.importRun.addEventListener('click', importSongs);
+  refs.importDialog.addEventListener('click', function (event) {
+    if (event.target === refs.importDialog) refs.importDialog.close();
+  });
+
+  refs.back.addEventListener('click', function () { location.hash = '#/'; });
+
+  refs.theme.addEventListener('click', toggleTheme);
+
+  refs.tabRead.addEventListener('click', function () { setMode('read'); });
+  refs.tabEdit.addEventListener('click', function () {
+    setMode('edit', { focus: true });
+  });
+
+  refs.title.addEventListener('input', function () {
+    var song = currentSong();
+    if (!song) return;
+    song.title = refs.title.value;
+    song.updatedAt = Date.now();
+    renderSongNav();
+    persist();
+  });
+
+  refs.artist.addEventListener('input', function () {
+    var song = currentSong();
+    if (!song) return;
+    song.artist = refs.artist.value;
+    song.updatedAt = Date.now();
+    persist();
+  });
+
+  refs.editor.addEventListener('input', function () {
+    var song = currentSong();
+    if (!song) return;
+    song.text = refs.editor.value;
+    song.updatedAt = Date.now();
+    persist();
+  });
+
+  refs.deleteSong.addEventListener('click', function () {
+    var song = currentSong();
+    if (!song) return;
+
+    if (refs.deleteSong.dataset.armed === 'true') {
+      store.songs = store.songs.filter(function (item) { return item.id !== song.id; });
+      ui.songId = null;
+      clearSearch();
+      saveNow();
+      resetDelete();
+      location.hash = '#/';
+      return;
+    }
+
+    refs.deleteSong.dataset.armed = 'true';
+    refs.deleteSong.textContent = 'Ketuk lagi untuk menghapus';
+    deleteTimer = setTimeout(resetDelete, 4000);
+  });
+
+  refs.play.addEventListener('click', function () { setPlaying(!playing); });
+
+  refs.speed.addEventListener('input', function () { setSpeed(refs.speed.value); });
+
+  refs.tpDown.addEventListener('click', function () { setSemitones(ui.semitones - 1); });
+  refs.tpUp.addEventListener('click', function () { setSemitones(ui.semitones + 1); });
+  refs.tpValue.addEventListener('click', function () {
+    if (ui.semitones === 0) return;
+    var song = currentSong();
+    ui.semitones = 0;
+    if (song) song.semitones = 0;
+    syncTranspose();
+    if (ui.mode === 'read') buildReader(false);
+    persist();
+  });
+
+  document.addEventListener('keydown', function (event) {
+    var target = event.target;
+    if (target && target.closest && target.closest('input, textarea, select, [contenteditable="true"]')) return;
+    if (event.metaKey || event.ctrlKey || event.altKey) return;
+    if (ui.view !== 'song') return;
+
+    if (ui.mode === 'edit' && event.key === 'Escape') {
+      event.preventDefault();
+      setMode('read');
+      return;
+    }
+    if (ui.mode !== 'read') return;
+
+    if (event.code === 'Space') {
+      event.preventDefault();
+      setPlaying(!playing);
+      return;
+    }
+    if (event.key === '+' || event.key === '=') {
+      event.preventDefault();
+      setSemitones(ui.semitones + 1);
+      return;
+    }
+    if (event.key === '-') {
+      event.preventDefault();
+      setSemitones(ui.semitones - 1);
+    }
+  });
+
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) return;
+    if (playing) setPlaying(false);
+    saveNow();
+  });
+
+  window.addEventListener('pagehide', saveNow);
+  window.addEventListener('hashchange', route);
+
+  if (window.matchMedia) {
+    var scheme = window.matchMedia('(prefers-color-scheme: dark)');
+    var onSchemeChange = function () {
+      if (!store.settings.theme) applyTheme();
+    };
+    if (scheme.addEventListener) scheme.addEventListener('change', onSchemeChange);
+    else if (scheme.addListener) scheme.addListener(onSchemeChange);
+  }
+
+  /* ---------- init ---------- */
+
+  loadStore();
+  applyTheme();
+  setSpeed(store.settings.speed);
+  route();
+})();

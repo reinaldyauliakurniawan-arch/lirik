@@ -1,0 +1,123 @@
+/* Lirik — song library helpers: search, ranking and ordering.
+   Works as a classic script (window.LirikLibrary) and as CommonJS for tests. */
+(function (root, factory) {
+  'use strict';
+  var api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  root.LirikLibrary = api;
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+
+  function normalize(value) {
+    return String(value == null ? '' : value)
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function haystack(song) {
+    return normalize([song && song.title, song && song.artist, song && song.text].join(' '));
+  }
+
+  function updated(song) {
+    return Number(song && song.updatedAt) || 0;
+  }
+
+  // Lower is better: exact title, title prefix, title contains, artist, lyrics.
+  function rank(song, query) {
+    var title = normalize(song && song.title);
+    if (!title) return 4;
+    if (title === query) return 0;
+    if (title.indexOf(query) === 0) return 1;
+    if (title.indexOf(query) !== -1) return 2;
+    if (normalize(song.artist).indexOf(query) !== -1) return 3;
+    return 4;
+  }
+
+  /**
+   * Filter songs by a free-text query across title, artist and lyrics.
+   * Every whitespace-separated term must appear somewhere. Without a query,
+   * songs are returned most-recently-updated first.
+   */
+  function search(songs, query) {
+    var list = Array.isArray(songs) ? songs.slice() : [];
+    var q = normalize(query);
+
+    if (!q) {
+      return list.sort(function (a, b) { return updated(b) - updated(a); });
+    }
+
+    var terms = q.split(' ').filter(Boolean);
+
+    return list
+      .filter(function (song) {
+        var hay = haystack(song);
+        for (var i = 0; i < terms.length; i++) {
+          if (hay.indexOf(terms[i]) === -1) return false;
+        }
+        return true;
+      })
+      .sort(function (a, b) {
+        return rank(a, q) - rank(b, q) || updated(b) - updated(a);
+      });
+  }
+
+  /**
+   * Split "Judul - Penyanyi" into its two halves. Only the first dash counts,
+   * so band names that contain one still survive on the artist side.
+   */
+  function splitHeading(value) {
+    var raw = String(value == null ? '' : value).trim();
+    var match = /^(.*?)\s+[\-\u2013\u2014]\s+(.+)$/.exec(raw);
+    if (match) return { title: match[1].trim(), artist: match[2].trim() };
+    return { title: raw, artist: '' };
+  }
+
+  /**
+   * Turn one pasted document into songs. Each song starts with a `##` line;
+   * without any heading the whole text becomes a single untitled song.
+   */
+  function parseBulk(source) {
+    var text = String(source == null ? '' : source).replace(/\r\n?/g, '\n');
+    var lines = text.split('\n');
+
+    if (!/^\s*#{2,}\s*\S/m.test(text)) {
+      var body = text.replace(/^\s+|\s+$/g, '');
+      if (!body) return [];
+      return [{ title: '', artist: '', text: body }];
+    }
+
+    var songs = [];
+    var heading = null;
+    var buffer = [];
+
+    function flush() {
+      if (!heading) return;
+      songs.push({
+        title: heading.title,
+        artist: heading.artist,
+        text: buffer.join('\n').replace(/^\n+/, '').replace(/\s+$/, '')
+      });
+    }
+
+    for (var i = 0; i < lines.length; i++) {
+      var match = /^\s*#{2,}\s*(.+?)\s*$/.exec(lines[i]);
+      if (match) {
+        flush();
+        heading = splitHeading(match[1]);
+        buffer = [];
+        continue;
+      }
+      if (heading) buffer.push(lines[i]);
+    }
+    flush();
+
+    return songs.filter(function (song) {
+      return song.title || song.text.trim();
+    });
+  }
+
+  return { normalize: normalize, search: search, parseBulk: parseBulk, splitHeading: splitHeading };
+});
