@@ -17,11 +17,11 @@ Tanpa build step, tanpa dependensi.
 
 - **Home + pencarian** — daftar lagu (judul, penyanyi, cuplikan lirik) dengan pencarian yang mencocokkan judul, penyanyi, dan isi lirik. Judul yang cocok muncul lebih dulu; daftar tetap rapi untuk ratusan lagu.
 - **Urut abjad** — daftar diurutkan judul A–Z memakai kolasi Indonesia: `2` sebelum `10`, huruf besar/kecil dan tanda diakritik diabaikan, dan lagu tanpa judul turun ke paling bawah. Saat mencari, urutan tetap menurut relevansi, dengan judul sebagai penentu saat nilainya sama.
-- **Paginasi** — 20 lagu per halaman dengan nomor halaman (`1 … 4 5 6 … 12`), tombol sebelumnya/berikutnya, dan ringkasan `21–40 dari 100`. Mencari atau menghapus pencarian kembali ke halaman pertama, dan membuka lagu mengingat halamannya supaya tombol kembali mendarat di daftar yang sama. Paginasi hilang saat hasilnya cuma satu halaman.
+- **Paginasi** — 20 lagu per halaman dengan nomor halaman (`1 … 4 5 6 … 12`), tombol sebelumnya/berikutnya, dan ringkasan `21–40 dari 118`. Mencari atau menghapus pencarian kembali ke halaman pertama, dan membuka lagu mengingat halamannya supaya tombol kembali mendarat di daftar yang sama. Paginasi hilang saat hasilnya cuma satu halaman.
 - **Tambah / hapus lagu** — tombol `+` membuat lirik baru, tombol hapus pakai konfirmasi dua ketuk.
 - **Impor banyak lagu** — tombol unduh di samping `+` membuka satu lembar tempel. Awali tiap lagu dengan `## Judul - Penyanyi`, lalu tempel lirik dan akornya. Ratusan lagu masuk sekaligus.
-- **Lagu bawaan** — `seed.js` berisi 100 lagu (lirik + akor) yang sudah siap dibaca. Pustaka baru langsung terisi; pustaka yang sudah ada ikut mendapatkannya sekali tanpa kehilangan lagu sendiri. `impor-lagu.txt` memuat teks yang sama untuk ditempel lewat Impor.
-- **Next / previous** — dua tombol panah di dock mengambang (bersama play, gulir, dan transpose) untuk pindah ke lagu sebelumnya/berikutnya, dengan posisi `3/100` dan judul lagu sebagai tooltip. Urutannya sama dengan daftar di home, jadi ikut hasil pencarian; di ujung daftar tombolnya hilang.
+- **Lagu bawaan** — `seed.js` berisi 118 lagu (lirik + akor) yang sudah siap dibaca. Pustaka baru langsung terisi; pustaka yang sudah ada ikut mendapatkannya sekali tanpa kehilangan lagu sendiri. `impor-lagu.txt` memuat teks yang sama untuk ditempel lewat Impor.
+- **Next / previous** — dua tombol panah di dock mengambang (bersama play, gulir, dan transpose) untuk pindah ke lagu sebelumnya/berikutnya, dengan posisi `3/118` dan judul lagu sebagai tooltip. Urutannya sama dengan daftar di home, jadi ikut hasil pencarian; di ujung daftar tombolnya hilang.
 - **Mode terang / gelap** — tombol di header mengganti tema secara manual (tersimpan), dengan mode sistem sebagai default awal.
 - **Gulir otomatis** — kecepatan 21 level (0–20, 7 px/s per level, maksimal 140 px/s) lewat stepper `−` / angka / `+` di dock. Tahan tombol untuk mengulang cepat (mulai 400 ms, lalu tiap 100 ms), ketuk angkanya untuk reset ke level 5 (35 px/s), dan perubahan langsung terasa saat sedang berjalan. Play/jeda tersedia, gulir berhenti sendiri di akhir (tekan lagi untuk mulai dari atas).
 - **Akor di atas lirik** — penanda `[Am]` menempelkan akor tepat di atas suku kata sesudahnya, bukan menyatu di dalam baris: tiap potongan jadi kolom akor + lirik, jadi tetap sejajar saat baris dilipat di layar sempit.
@@ -44,8 +44,8 @@ Baris dianggap baris akor hanya jika seluruh isinya akor/penanda; kata di lirik 
 | `app.js` | Routing, render, pencarian, autoscroll, transpose, persistensi, shortcut |
 | `chords.js` | Parsing & transposisi akor (dipakai browser dan tes) |
 | `library.js` | Pencarian, pengurutan, paginasi, dan parser impor massal (dipakai browser dan tes) |
-| `seed.js` | 100 lagu bawaan (lirik + akor) yang dimuat saat aplikasi pertama dibuka |
-| `impor-lagu.txt` | Teks 100 lagu bawaan dalam format Impor, untuk ditempel manual |
+| `seed.js` | 118 lagu bawaan (lirik + akor) yang dimuat saat aplikasi pertama dibuka |
+| `impor-lagu.txt` | Teks 118 lagu bawaan dalam format Impor, untuk ditempel manual |
 | `test/*.test.js` | 38 tes unit untuk transposisi akor, pencarian, pengurutan, paginasi, dan impor |
 
 ## Tes
