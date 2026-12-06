@@ -5,6 +5,11 @@
 *::before,
 *::after { box-sizing: border-box; }
 
+/* The hidden attribute must win: a component that sets its own display
+   (grid, inline-grid, flex) would otherwise keep showing an element the app
+   has hidden — an empty-state card or the back button on the home page. */
+[hidden] { display: none !important; }
+
 :root {
   color-scheme: light dark;
 
