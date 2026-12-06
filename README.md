@@ -16,6 +16,8 @@ Tanpa build step, tanpa dependensi.
 ## Fitur
 
 - **Home + pencarian** — daftar lagu (judul, penyanyi, cuplikan lirik) dengan pencarian yang mencocokkan judul, penyanyi, dan isi lirik. Judul yang cocok muncul lebih dulu; daftar tetap rapi untuk ratusan lagu.
+- **Urut abjad** — daftar diurutkan judul A–Z memakai kolasi Indonesia: `2` sebelum `10`, huruf besar/kecil dan tanda diakritik diabaikan, dan lagu tanpa judul turun ke paling bawah. Saat mencari, urutan tetap menurut relevansi, dengan judul sebagai penentu saat nilainya sama.
+- **Paginasi** — 20 lagu per halaman dengan nomor halaman (`1 … 4 5 6 … 12`), tombol sebelumnya/berikutnya, dan ringkasan `21–40 dari 100`. Mencari atau menghapus pencarian kembali ke halaman pertama, dan membuka lagu mengingat halamannya supaya tombol kembali mendarat di daftar yang sama. Paginasi hilang saat hasilnya cuma satu halaman.
 - **Tambah / hapus lagu** — tombol `+` membuat lirik baru, tombol hapus pakai konfirmasi dua ketuk.
 - **Impor banyak lagu** — tombol unduh di samping `+` membuka satu lembar tempel. Awali tiap lagu dengan `## Judul - Penyanyi`, lalu tempel lirik dan akornya. Ratusan lagu masuk sekaligus.
 - **Lagu bawaan** — `seed.js` berisi 100 lagu (lirik + akor) yang sudah siap dibaca. Pustaka baru langsung terisi; pustaka yang sudah ada ikut mendapatkannya sekali tanpa kehilangan lagu sendiri. `impor-lagu.txt` memuat teks yang sama untuk ditempel lewat Impor.
@@ -41,10 +43,10 @@ Baris dianggap baris akor hanya jika seluruh isinya akor/penanda; kata di lirik 
 | `styles.css` | Desain, material, tema terang/gelap, gerak, dan media query aksesibilitas |
 | `app.js` | Routing, render, pencarian, autoscroll, transpose, persistensi, shortcut |
 | `chords.js` | Parsing & transposisi akor (dipakai browser dan tes) |
-| `library.js` | Pencarian, pengurutan, dan parser impor massal (dipakai browser dan tes) |
+| `library.js` | Pencarian, pengurutan, paginasi, dan parser impor massal (dipakai browser dan tes) |
 | `seed.js` | 100 lagu bawaan (lirik + akor) yang dimuat saat aplikasi pertama dibuka |
 | `impor-lagu.txt` | Teks 100 lagu bawaan dalam format Impor, untuk ditempel manual |
-| `test/*.test.js` | 29 tes unit untuk transposisi akor, pencarian, dan impor |
+| `test/*.test.js` | 38 tes unit untuk transposisi akor, pencarian, pengurutan, paginasi, dan impor |
 
 ## Tes
 

@@ -146,3 +146,50 @@ test('tolerates missing fields', () => {
   assert.deepEqual(ids(LIB.search([{ id: 'x' }], '')), ['x']);
 });
 
+const many = Array.from({ length: 45 }, (_, i) => ({ id: 's' + (i + 1) }));
+
+const frame = (page) => [page.page, page.pages, page.total, page.from, page.to];
+
+test('paginates the first page of a list', () => {
+  const first = LIB.paginate(many, 1, 20);
+  assert.equal(first.items.length, 20);
+  assert.equal(first.items[0].id, 's1');
+  assert.deepEqual(frame(first), [1, 3, 45, 1, 20]);
+});
+
+test('paginates a middle page', () => {
+  const middle = LIB.paginate(many, 2, 20);
+  assert.equal(middle.items.length, 20);
+  assert.equal(middle.items[0].id, 's21');
+  assert.equal(middle.items[19].id, 's40');
+  assert.deepEqual(frame(middle), [2, 3, 45, 21, 40]);
+});
+
+test('paginates the last, partial page', () => {
+  const last = LIB.paginate(many, 3, 20);
+  assert.equal(last.items.length, 5);
+  assert.equal(last.items[4].id, 's45');
+  assert.deepEqual(frame(last), [3, 3, 45, 41, 45]);
+});
+
+test('clamps a page outside the valid range', () => {
+  assert.equal(LIB.paginate(many, 0, 20).page, 1);
+  assert.equal(LIB.paginate(many, -7, 20).page, 1);
+  assert.equal(LIB.paginate(many, 99, 20).page, 3);
+  assert.equal(LIB.paginate(many, '2', 20).page, 2);
+  assert.equal(LIB.paginate(many, undefined, 20).page, 1);
+});
+
+test('reports an empty list as one empty page', () => {
+  const empty = LIB.paginate([], 3, 20);
+  assert.deepEqual(empty.items, []);
+  assert.deepEqual(frame(empty), [1, 1, 0, 0, 0]);
+  assert.deepEqual(LIB.paginate(null, 1, 20).items, []);
+});
+
+test('paginates a searched list in its ranked, alphabetical order', () => {
+  const hits = LIB.search(songs, 'a');
+  assert.deepEqual(frame(LIB.paginate(hits, 1, 2)), [1, 2, 3, 1, 2]);
+  assert.deepEqual(LIB.paginate(hits, 1, 2).items.map((song) => song.id), ['a', 'c']);
+  assert.deepEqual(LIB.paginate(hits, 2, 2).items.map((song) => song.id), ['b']);
+});

@@ -76,6 +76,30 @@
   }
 
   /**
+   * Cut a list into one page of `perPage` items. The requested page is clamped
+   * to the valid range, so a stale page number can never render an empty page
+   * (an empty list reports page 1 of 1 with from/to at 0).
+   */
+  function paginate(list, page, perPage) {
+    var all = Array.isArray(list) ? list : [];
+    var total = all.length;
+    var size = Math.max(1, Math.floor(Number(perPage)) || 1);
+    var pages = Math.max(1, Math.ceil(total / size));
+    var current = Math.min(Math.max(Math.floor(Number(page)) || 1, 1), pages);
+    var start = (current - 1) * size;
+    var items = all.slice(start, start + size);
+
+    return {
+      items: items,
+      page: current,
+      pages: pages,
+      total: total,
+      from: total ? start + 1 : 0,
+      to: total ? start + items.length : 0
+    };
+  }
+
+  /**
    * Split "Judul - Penyanyi" into its two halves. Only the first dash counts,
    * so band names that contain one still survive on the artist side.
    */
@@ -130,5 +154,11 @@
     });
   }
 
-  return { normalize: normalize, search: search, parseBulk: parseBulk, splitHeading: splitHeading };
+  return {
+    normalize: normalize,
+    search: search,
+    paginate: paginate,
+    parseBulk: parseBulk,
+    splitHeading: splitHeading
+  };
 });

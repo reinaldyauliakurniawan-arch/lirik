@@ -16,6 +16,7 @@
     song: document.getElementById('song'),
     library: document.getElementById('library'),
     libraryEmpty: document.getElementById('library-empty'),
+    pagination: document.getElementById('pagination'),
     libraryCount: document.getElementById('library-count'),
     search: document.getElementById('search'),
     searchClear: document.getElementById('search-clear'),
@@ -44,8 +45,9 @@
   };
 
   var SEED_VERSION = 3;
+  var PER_PAGE = 20;
   var store = { version: 2, seedVersion: 0, songs: [], settings: { speed: 36, theme: null } };
-  var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '' };
+  var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '', page: 1 };
 
   var playing = false;
   var rafId = 0;
@@ -312,15 +314,19 @@
   function renderLibrary() {
     var results = LIB.search(store.songs, ui.query);
     var total = store.songs.length;
+    var page = LIB.paginate(results, ui.page, PER_PAGE);
+    ui.page = page.page;
 
     refs.libraryCount.textContent = ui.query
       ? results.length + ' dari ' + total + ' lagu'
       : total + ' lagu';
 
     var frag = document.createDocumentFragment();
-    for (var i = 0; i < results.length; i++) frag.appendChild(songRow(results[i]));
+    for (var i = 0; i < page.items.length; i++) frag.appendChild(songRow(page.items[i]));
     refs.library.replaceChildren(frag);
-    refs.library.hidden = results.length === 0;
+    refs.library.hidden = page.items.length === 0;
+
+    renderPagination(page);
 
     var empty = refs.libraryEmpty;
     empty.replaceChildren();
@@ -371,6 +377,114 @@
 
     row.append(main, chev);
     return row;
+  }
+
+  /* ---------- pagination ---------- */
+
+  // First page, last page and a window around the current one; an ellipsis
+  // stands in for every gap so a 12-page library stays one row wide.
+  function pageSlots(current, pages) {
+    var slots = [];
+    for (var n = 1; n <= pages; n++) {
+      if (n === 1 || n === pages || Math.abs(n - current) <= 1) {
+        slots.push(n);
+      } else if (slots[slots.length - 1] !== '\u2026') {
+        slots.push('\u2026');
+      }
+    }
+    return slots;
+  }
+
+  function pageChevron(direction) {
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('aria-hidden', 'true');
+    var path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    path.setAttribute('d', direction === 'prev'
+      ? 'M14.7 5.3a1 1 0 0 1 0 1.4L9.4 12l5.3 5.3a1 1 0 1 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0Z'
+      : 'M9.3 5.3a1 1 0 0 0 0 1.4l5.3 5.3-5.3 5.3a1 1 0 1 0 1.4 1.4l6-6a1 1 0 0 0 0-1.4l-6-6a1 1 0 0 0-1.4 0Z');
+    svg.appendChild(path);
+    return svg;
+  }
+
+  function pageArrow(direction, target, disabled) {
+    var btn = make('button', 'page-arrow');
+    btn.type = 'button';
+    btn.setAttribute('aria-label', direction === 'prev' ? 'Halaman sebelumnya' : 'Halaman berikutnya');
+    btn.disabled = disabled;
+    btn.appendChild(pageChevron(direction));
+    btn.addEventListener('click', function () {
+      if (!disabled) goToPage(target);
+    });
+    return btn;
+  }
+
+  function renderPagination(page) {
+    var nav = refs.pagination;
+    nav.replaceChildren();
+
+    if (page.pages <= 1) {
+      nav.hidden = true;
+      return;
+    }
+    nav.hidden = false;
+
+    var frag = document.createDocumentFragment();
+    frag.appendChild(pageArrow('prev', page.page - 1, page.page <= 1));
+
+    pageSlots(page.page, page.pages).forEach(function (slot) {
+      if (slot === '\u2026') {
+        var gap = make('span', 'page-gap');
+        gap.textContent = '\u2026';
+        gap.setAttribute('aria-hidden', 'true');
+        frag.appendChild(gap);
+        return;
+      }
+
+      var btn = make('button', 'page-btn');
+      btn.type = 'button';
+      btn.textContent = String(slot);
+      btn.dataset.page = String(slot);
+      btn.setAttribute('aria-label', 'Halaman ' + slot);
+      if (slot === page.page) {
+        btn.classList.add('is-current');
+        btn.setAttribute('aria-current', 'page');
+      }
+      btn.addEventListener('click', function () { goToPage(slot); });
+      frag.appendChild(btn);
+    });
+
+    frag.appendChild(pageArrow('next', page.page + 1, page.page >= page.pages));
+
+    var summary = make('span', 'page-summary');
+    summary.textContent = page.from + '\u2013' + page.to + ' dari ' + page.total;
+    frag.appendChild(summary);
+
+    nav.appendChild(frag);
+  }
+
+  function goToPage(page) {
+    if (page === ui.page) return;
+    var keepFocus = refs.pagination.contains(document.activeElement);
+
+    ui.page = page;
+    renderLibrary();
+    window.scrollTo(0, 0);
+
+    if (keepFocus) {
+      var target = refs.pagination.querySelector('[data-page="' + ui.page + '"]');
+      if (target) target.focus({ preventScroll: true });
+    }
+  }
+
+  // The page a song sits on in the current ordering, so going back from a song
+  // returns to the list it was opened from instead of the first page.
+  function pageOfSong(id) {
+    var order = LIB.search(store.songs, ui.query);
+    for (var i = 0; i < order.length; i++) {
+      if (order[i].id === id) return Math.floor(i / PER_PAGE) + 1;
+    }
+    return 1;
   }
 
   /* ---------- song view ---------- */
@@ -588,6 +702,7 @@
 
   function clearSearch() {
     ui.query = '';
+    ui.page = 1;
     refs.search.value = '';
     refs.searchClear.hidden = true;
   }
@@ -623,6 +738,7 @@
     ui.songId = id;
     ui.semitones = clampSemitones(song.semitones);
     ui.mode = String(song.text || '').trim() ? 'read' : 'edit';
+    ui.page = pageOfSong(id);
 
     refs.title.value = song.title || '';
     refs.artist.value = song.artist || '';
@@ -742,6 +858,7 @@
 
   refs.search.addEventListener('input', function () {
     ui.query = refs.search.value;
+    ui.page = 1;
     refs.searchClear.hidden = !ui.query;
     renderLibrary();
   });

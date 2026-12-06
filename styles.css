@@ -516,6 +516,86 @@ body[data-view="home"] .dock { display: none; }
 }
 .library-empty button:active { transform: scale(0.97); }
 
+/* ---------- Pagination ---------- */
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 16px;
+}
+
+.page-arrow,
+.page-btn {
+  display: inline-grid;
+  place-items: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 620;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.005em;
+  cursor: pointer;
+  box-shadow: inset 0 0 0 1px var(--stroke), inset 0 1px 0 var(--edge);
+  transition: transform 120ms ease-out, background 200ms var(--ease), filter 200ms var(--ease);
+}
+
+.page-arrow { padding: 0; border-radius: 999px; }
+.page-arrow svg { width: 16px; height: 16px; fill: currentColor; }
+
+.page-arrow:hover:not(:disabled),
+.page-btn:hover { background: var(--surface-solid); }
+.page-arrow:active:not(:disabled),
+.page-btn:active { transform: scale(0.94); }
+.page-arrow:disabled { opacity: 0.38; cursor: default; }
+
+.page-btn.is-current {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 6px 16px -10px color-mix(in srgb, var(--accent) 90%, transparent);
+}
+.page-btn.is-current:hover { background: var(--accent); filter: brightness(1.04); }
+
+/* The dark palette's accent is a light blue, so white numerals on it would
+   wash out; dark ink reads clearly on the same chip. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .page-btn.is-current { color: #0b0c0e; }
+}
+:root[data-theme="dark"] .page-btn.is-current { color: #0b0c0e; }
+
+.page-gap {
+  display: inline-grid;
+  place-items: center;
+  min-width: 12px;
+  height: 36px;
+  color: var(--ink-soft);
+  font-size: 0.84rem;
+  letter-spacing: 0.02em;
+}
+
+.page-summary {
+  margin-left: auto;
+  padding-left: 4px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.page-arrow:focus-visible,
+.page-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 /* ---------- Song ---------- */
 
 .song-title {
@@ -1036,6 +1116,9 @@ input[type="range"]:focus-visible { outline: 2px solid var(--accent); outline-of
   .nav-btn { width: 30px; height: 30px; }
   .dock-nav-count { display: none; }
 
+  .pagination { gap: 5px; }
+  .page-summary { flex-basis: 100%; margin-left: 0; }
+
   .sheet-sample { display: none; }
   .sheet-inner { padding: 18px 16px 14px; }
 }
@@ -1056,7 +1139,9 @@ input[type="range"]:focus-visible { outline: 2px solid var(--accent); outline-of
   .dock,
   .editor,
   .search,
-  .library {
+  .library,
+  .page-arrow,
+  .page-btn {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
     background: var(--surface-solid);
@@ -1068,11 +1153,14 @@ input[type="range"]:focus-visible { outline: 2px solid var(--accent); outline-of
   .dock,
   .editor,
   .search,
-  .library {
+  .library,
+  .page-arrow,
+  .page-btn {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
     background: var(--surface-solid);
     box-shadow: inset 0 0 0 1.5px var(--ink);
   }
+  .page-btn.is-current { box-shadow: inset 0 0 0 1.5px var(--ink); }
   .segment[aria-selected="false"] { color: var(--ink); }
 }
