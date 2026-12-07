@@ -32,6 +32,7 @@
     nav: document.getElementById('song-nav'),
     navPrev: document.getElementById('nav-prev'),
     navNext: document.getElementById('nav-next'),
+    navRandom: document.getElementById('nav-random'),
     navCount: document.getElementById('nav-count'),
     title: document.getElementById('title'),
     artist: document.getElementById('artist'),
@@ -47,7 +48,7 @@
     tpUp: document.getElementById('transpose-up')
   };
 
-  var SEED_VERSION = 6;
+  var SEED_VERSION = 8;
   var PER_PAGE = 20;
 
   /* Gulir: satu level = 7 px/s, 20 level (0-140 px/s). Nilai yang disimpan tetap
@@ -662,6 +663,7 @@
 
     refs.navPrev.hidden = !prev;
     refs.navNext.hidden = !next;
+    refs.navRandom.hidden = !multi;
 
     if (prev) {
       refs.navPrev.href = '#/song/' + encodeURIComponent(prev.id);
@@ -997,6 +999,21 @@
   refs.back.addEventListener('click', function () { location.hash = '#/'; });
 
   refs.theme.addEventListener('click', toggleTheme);
+
+  refs.navRandom.addEventListener('click', function () {
+    var order = navOrder();
+    var song = currentSong();
+    if (!song || order.length < 2) return;
+    var index = -1;
+    for (var i = 0; i < order.length; i++) {
+      if (order[i].id === song.id) { index = i; break; }
+    }
+    var pick = index;
+    while (pick === index) {
+      pick = Math.floor(Math.random() * order.length);
+    }
+    location.hash = '#/song/' + encodeURIComponent(order[pick].id);
+  });
 
   refs.tabRead.addEventListener('click', function () { setMode('read'); });
   refs.tabReharm.addEventListener('click', function () { setMode('reharm'); });
