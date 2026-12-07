@@ -80,25 +80,32 @@
     var n = seq.length;
 
     /* Level 2–4: di mana ii–V disisipkan sebelum akor tujuan (I, IV, vi). */
-    var lead = [], lastLead = -9;
+    var lead = [], chain = [], dimIV = [], slash = [], lastLead = -9, ivCount = 0;
     for (var i = 1; i < n; i++) {
       var t = seq[i], p = seq[i - 1];
       if (!t || !p || i === n - 1 && rel(t) === 0) continue;
       var r = rel(t);
+      /* IV → I: bergantian rantai Eb7#11 - Dm7 - Db7#11, lalu F#dim7 + I/5. */
+      if (r === 0 && isMajor(t) && rel(p) === 5 && isMajor(p)) {
+        if (i - lastLead >= 2 && ivCount++ % 2 === 0) { lead[i] = chain[i] = true; lastLead = i; }
+        else { dimIV[i - 1] = true; slash[i] = true; }
+        continue;
+      }
       var target = (r === 9 && t.kind === 'min') || ((r === 0 || r === 5) && isMajor(t));
-      if (!target || t.root === p.root || i - lastLead < 2) continue;
+      if (!target || t.root === p.root || i - lastLead < 2 || slash[i - 1]) continue;
       if (p.root === mod(t.root + 2) || p.root === mod(t.root + 7)) continue;
       lead[i] = true;
       lastLead = i;
     }
 
-    var groups = [], slash = [], leadCount = 0, tritoneCount = 0, lastPass = -9;
+    var groups = [], leadCount = 0, tritoneCount = 0, lastPass = -9;
 
     for (i = 0; i < n; i++) {
       var c = seq[i];
       if (!c) { groups.push([{ chord: tokens[i], tag: null }]); continue; }
       var nx = seq[i + 1], items = [], r2 = rel(c);
       var add = function (root, suffix) { items.push({ chord: nm(root) + suffix, tag: 'add' }); };
+      var addSub = function (root, suffix) { items.push({ chord: FLAT[mod(root)] + suffix, tag: 'add' }); };
 
       var suffix = sevenSuffix(c, r2);
       var main = { chord: null, tag: null };
@@ -111,9 +118,10 @@
         }
       } else if (lead[i]) {
         if (r2 === 9) { add(c.root + 2, 'm7b5'); add(c.root + 7, '7'); }
+        else if (chain[i]) { addSub(c.root + 3, '7#11'); add(c.root + 2, 'm7'); addSub(c.root + 1, '7#11'); }
         else {
           add(c.root + 2, 'm7');
-          if (leadCount++ % 2 === 1) add(c.root + 1, '7#11'); else add(c.root + 7, '7');
+          if (leadCount++ % 2 === 1) addSub(c.root + 1, '7#11'); else add(c.root + 7, '7');
         }
       }
 
@@ -131,11 +139,13 @@
       items.push(main);
 
       /* Sesudah akor: passing chord. */
-      if (nx && !lead[i + 1] && i + 1 !== n - 1) {
+      if (nx && !lead[i + 1] && !(i + 1 === n - 1 && rel(nx) === 0)) {
         if (c.kind === 'min' && nx.kind === 'min' && nx.root === mod(c.root - 2) && i - lastPass >= 2) {
           add(c.root - 1, 'm7'); lastPass = i;
-        } else if (r2 === 5 && isMajor(c) && rel(nx) === 0 && isMajor(nx)) {
-          add(c.root + 1, 'dim7'); slash[i + 1] = true; lastPass = i;
+        } else if (dimIV[i]) {
+          add(c.root + 1, 'dim7'); lastPass = i;
+        } else if (slash[i] && nx.root === mod(key + 9)) {
+          add(key + 8, 'dim7'); lastPass = i;
         } else if ((r2 === 0 || r2 === 5 || r2 === 7) && nx.root === mod(c.root + 2) && !slash[i] && i - lastPass >= 2 && main.tag !== 'sub' && !(nx.kind === 'dom' || (nx.kind === 'triad' && rel(nx) === 7))) {
           add(c.root + 1, 'dim7'); lastPass = i;
         }

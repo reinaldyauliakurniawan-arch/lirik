@@ -75,3 +75,16 @@ test('unknown input and empty lists do not throw', () => {
   assert.deepEqual(RH.reharmonize([]).groups, []);
   assert.equal(RH.reharmonize(['Am']).groups.length, 1);
 });
+
+test('level 4: IV to I alternates the Eb7#11 - ii - Db7#11 chain with the passing dim', () => {
+  const r = RH.reharmonize(['C', 'Am', 'F', 'C', 'F', 'C', 'Am', 'G', 'C'], { key: 0 });
+  assert.deepEqual(added(r, 3), ['Eb7#11', 'Dm7', 'Db7#11']);
+  assert.deepEqual(added(r, 4), ['F#dim7']);
+  assert.equal(r.groups[5][0].chord, 'Cmaj7/G');
+});
+
+test('level 4: I over the fifth walks up to vi through a passing G#dim7', () => {
+  const r = RH.reharmonize(['C', 'Am', 'F', 'C', 'F', 'C', 'Am', 'G', 'C'], { key: 0 });
+  assert.deepEqual(added(r, 5), ['G#dim7']);
+  assert.deepEqual(added(r, 6), []);
+});

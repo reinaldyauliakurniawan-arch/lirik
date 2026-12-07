@@ -48,7 +48,7 @@ Baris dianggap baris akor hanya jika seluruh isinya akor/penanda; kata di lirik 
 | `library.js` | Pencarian, pengurutan, paginasi, dan parser impor massal (dipakai browser dan tes) |
 | `seed.js` | 130 lagu bawaan (lirik + akor) yang dimuat saat aplikasi pertama dibuka |
 | `impor-lagu.txt` | Teks 130 lagu bawaan dalam format Impor, untuk ditempel manual |
-| `test/*.test.js` | 51 tes unit untuk transposisi akor, pencarian, pengurutan, paginasi, dan impor |
+| `test/*.test.js` | 53 tes unit untuk transposisi akor, pencarian, pengurutan, paginasi, dan impor |
 
 ## Tes
 
