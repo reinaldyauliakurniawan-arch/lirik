@@ -4642,264 +4642,431 @@ E|------------------------|
 
 ## To Be with You - Mr. Big
 
-[Intro]
-C#m  E  A  E
+To Be with You Chords by Mr. Big
+
+Tuning: E A D G B E Key: E Capo: No capo
 
 [Verse 1]
-[C#m]Hold on little [E]girl
-Show me what he's [A]done to [E]you
-[C#m]Stand up little [E]girl
-A broken heart can't [A]be that [E]bad
+ C#m      E                 Asus2         E
+Hold on little girl.  Show me what he's done to you.
+ C#m       E               Asus2             E
+Stand up little girl.  A broken heart can't be that bad.
+ Asus2         E                   Asus2             E
+When it's through, it's through.  Fate will twist the both of you.
+ D                                           B
+So come on baby, come on over.  Let me be the one to show you.
+
+[Chorus]
+   E      E/F#  E/G#     E   Asus2       B         E
+I'm    the    one    who    wants to  be   with you.
+   Deep   inside        I      hope you'll feel it too.
+   Waited        on     a     line  of   greens and blues
+   just    to     be     the  next  to   be with   you.
 
 [Verse 2]
-When it's [A]through, it's [E]through
-Fate will twist the [A]both of [E]you
-So come on [D]baby, come on over
-Let me [B]be the one to show you
+ C#m               E                Asus2         E
+   Build up your confidence so you can be on top for once.
+ C#m               E               Asus2                 E
+Wake up! Who cares about little boys that talk too much?
+ Asus2             E                       Asus2                E
+I seen it all go down.  Your game of love was all rained out.
+ D                                            B
+So come on baby, come on over.  Let me be the one to hold you.
 
 [Chorus]
-[E]I'm the one who [E/F#]wants to [E/G#]be with [E]you
-[A]Deep inside I [B]hope you feel it [E]too
-[E]Waited on a [E/F#]line of [E/G#]greens and [E]blues
-[A]Just to be the [B]next to be with [E]you
+   E      E/F#  E/G#     E   Asus2       B         E
+I'm    the    one    who    wants to  be   with you.
+   Deep   inside        I      hope you'll feel it too.
+   Waited        on     a     line  of   greens and blues
+   just    to     be     the  next  to   be with   you.
+
+[Bridge]
+ Asus2                    C#m
+Why be alone when we can be together baby?
+ G
+You can make my life worthwhile.  I can make you start to smile.
 
 [Verse 3]
-[C#m]Build up your con[E]fidence
-So you can [A]be on your [E]own
-[C#m]There's a lot you [E]don't know
-But you can [A]make it on your [E]own
+  Asus2         E                             Asus2                  E
+When it's through, it's through.  Fate will twist the both of you.
+ D                                           B
+So come on baby, come on over.  Let me be the one to show you.
 
-[Verse 4]
-If you [A]want to [E]be with me
-[A]I can be your [E]everything
-You can [D]have it all
-But just [B]don't give it all away
+[Out-Chorus]
+   G     G/A    G/B     G    Cadd9       D         G
+I'm the one who wants to be with you.
+G    G/A G/B G Cadd9       D        G
+Deep inside  I hope you'll feel it too.
+G  G/A G/B G Cadd9   D           Em
+Waited on  a line of greens and blues
+G   G/A G/B G   Cadd9   D        G
+just to be  the next to be with you.
 
-[Chorus]
-[E]I'm the one who [E/F#]wants to [E/G#]be with [E]you
-[A]Deep inside I [B]hope you feel it [E]too
-[E]Waited on a [E/F#]line of [E/G#]greens and [E]blues
-[A]Just to be the [B]next to be with [E]you
+   E   E/F# E/G# E   Asus2    B        E
+I'm the  one  who wants to be with you.
+E  E/F# E/G# E Asus2       B        E
+Deep inside  I hope you'll feel it too.
+E  E/F# E/G# E Asus2   B           C#m
+Waited  on   a line of greens and blues
+E   E/F# E/G# E  Asus2   B        E
+just to  be  the next to be with you.
+E   E/F# E/G# E  Asus2   B        E
+Just to  be  the next to be with you.
 
 ## Don't Look Back in Anger - Oasis
 
+Don't Look Back in Anger Chords by Oasis
+
+Tuning: E A D G B E Key: C Capo: No capo
+
+Tune your guitar to 455 Hz to match the original pitch of the song.
+
 [Intro]
-C  G  Am  E7  F  G
+ C F C F
 
 [Verse 1]
-[C]Slip inside the [G]eye of your [Am]mind
-Don't you [E7]know you might [F]find a better place to [G]play
-[C]You said that you'd [G]never [Am]been
-But all the [E7]things that you've [F]seen slowly fade a[G]way
+ C               G            Am
+Slip inside the eye of your mind
+          E7             F    G
+Don't you know you might find
+                  C     Am G
+A better place to play
+ C             G           Am
+You said that you'd never been
+            E7                 F    G
+But all the things that you've seen
+             C    Am G
+Slowly fade away
+
+[Pre-Chorus]
+ F                 Fm6            C
+So I start a revolution from my bed
+         F                 Fm6            C
+'Cos you said the brains I had went to my head
+ F             Fm6             C
+Step outside, summertime's in bloom
+ G
+Stand up beside the fireplace
+ E7/G#
+Take that look from off your face
+ Am             G             F       G
+You ain't ever gonna burn my heart out
 
 [Chorus]
-So [C]Sally can [G]wait, she knows it's too [Am]late
-As we're [E7]walking on [F]by
-Her soul slides a[G]way
-But [C]don't look back in [G]anger, I heard you [Am]say [E7] [F] [G]
+    C  G         Am        E7             F
+And so Sally can wait, she knows it's too late
+         G          C   Am G
+as we're walking on by
+    C    G       Am   E7
+Her soul slides away,
+               F             G
+but don't look back in anger
+            C   G   Am   E7   F   G   C   Am G
+I heard you say
 
 [Verse 2]
-[C]Take me to the [G]place where you [Am]go
-Where no[E7]body [F]knows if it's night or [G]day
-[C]Please don't put your [G]life in the [Am]hands
-Of a [E7]rock 'n' roll [F]band who will throw it a[G]way
+ C              G               Am
+Take me to the place where you go
+      E7     F      G                C    Am G
+Where nobody knows, if it's night or day
+ C                     G           Am
+Please don't put your life in the hands
+     E7            F     G                    C    Am G
+of a rock and roll band, who'll throw it all away
+
+[Pre-Chorus]
+ F                      Fm6            C
+I'm gonna start a revolution from my bed
+         F                 Fm6            C
+'Cos you said the brains I had went to my head
+ F                 Fm6             C
+Step outside, the summertime's in bloom
+ G
+Stand up beside the fireplace
+ E7/G#
+Take that look from off your face
+     Am             G             F       G
+'Cos you ain't ever gonna burn my heart out
 
 [Chorus]
-So [C]Sally can [G]wait, she knows it's too [Am]late
-As we're [E7]walking on [F]by
-Her soul slides a[G]way
-But [C]don't look back in [G]anger, I heard you [Am]say [E7] [F] [G]
+ C  G         Am        E7             F
+So Sally can wait, she knows it's too late
+         G          C   Am G
+as she's walking on by
+   C    G       Am   E7
+My soul slides away,
+               F             G
+but don't look back in anger
+            C   Am G
+I heard you say
 
-[Bridge]
-[F]And so, Sally can [Fm]wait
-And [C]Sally can [G]wait
-And [Am]Sally can [E7]wait
-And [F]Sally can [G]wait
-
-[Verse 3]
-[C]I've lived my [G]life in the [Am]city
-But [E7]all I [F]see is the walls of my [G]room
-[C]I've taken [G]all of the [Am]blame
-But the [E7]way that I [F]feel is not what it [G]seems
+[Solo]
+F Fm6 C (x3)
+G E7/G#
+Am G F G
 
 [Chorus]
-So [C]Sally can [G]wait, she knows it's too [Am]late
-As we're [E7]walking on [F]by
-Her soul slides a[G]way
-But [C]don't look back in [G]anger, I heard you [Am]say [E7] [F] [G]
+C  G         Am        E7             F
+So Sally can wait, she knows it's too late
+         G          C   Am G
+as we're walking on by
+    C    G       Am   E7
+Her soul slides away,
+               F             G
+but don't look back in anger
+            C    Am G
+I heard you say
+C  G         Am        E7             F
+So Sally can wait, she knows it's too late
+         G          C   Am G
+as she's walking on by
+   C    G       Am
+My soul slides away
+               F
+But don't look back in anger
+           Fm6
+Don't look back in anger
+            C   G   Am   E7   F   Fm6              C
+I heard you say                     At least not today
 
 ## Creep - Radiohead
 
+Creep Chords by Radiohead
+
+Tuning: E A D G B E Key: G Capo: No capo
+
+G     3-5-5-4-3-3
+B     7-9-9-8-7-7
+C     8-10-10-9-8-8
+Cm    8-10-10-8-8-8
+
 [Intro]
-G  B  C  Cm
+ G B C Cm
 
 [Verse 1]
-[G]When you were here before
-[B]Couldn't look you in the eye
-[C]You're just like an angel
-[Cm]Your skin makes me cry
-[G]You float like a feather
-[B]In a beautiful world
-[C]I wish I was special
-[Cm]You're so special
+                     G                              B
+When you were here before, couldn't look you in the eyes
+                    C                         Cm
+You're just like an angel, your skin makes me cry
+                 G                      B
+You float like a feather in a beautiful world
+             C                          Cm
+I wish I was special, you're so fucking special
 
 [Chorus]
-But [G]I'm a creep, [B]I'm a weirdo
-[C]What the hell am I doing here
-[Cm]I don't belong here
+ Cm
+But I'm a creep, I'm a weirdo
+          G            B
+What the hell am I doing here? I don't belong here
 
 [Verse 2]
-[G]I don't care if it hurts
-[B]I wanna have control
-[C]I want a perfect body
-[Cm]I want a perfect soul
-[G]I want you to notice
-[B]When I'm not around
-[C]You're so special
-[Cm]I wish I was special
+                   G                      B
+I don't care if it hurts, I wanna have control
+                 C                      Cm
+I want a perfect body, I want a perfect soul
+              G                    B
+I want you to notice when I'm not around
+                  C                     Cm
+You're so fucking special, I wish I was special
 
 [Chorus]
-But [G]I'm a creep, [B]I'm a weirdo
-[C]What the hell am I doing here
-[Cm]I don't belong here
-[G]She's running [B]out again
-[C]She's running out
-[Cm]She runs, runs, runs, runs, runs
+ Cm
+But I'm a creep, I'm a weirdo
+          G            B
+What the hell am I doing here? I don't belong here
+
+[Bridge]
+            G                     B
+Oooh, oooh, she's running out the door...
+ C                      Cm
+She's running out, she run, run, run...
+ G     B
+Ruuuuuuuun...
+ C     Cm
+Ruuuuuuuuuuun...
 
 [Verse 3]
-[G]Whatever makes you happy
-[B]Whatever you want
-[C]You're so special
-[Cm]I wish I was special
+                   G                   B
+Whatever makes you happy, whatever you want
+                  C                     Cm
+You're so fucking special, I wish I was special
 
 [Chorus]
-But [G]I'm a creep, [B]I'm a weirdo
-[C]What the hell am I doing here
-[Cm]I don't belong here
-[Cm]I don't belong here
+          G            B
+But I'm a creep, I'm a weirdo
+                         C               Cm
+What the hell am I doing here? I don't belong here
+          G
+I don't belong here
 
 ## Linger - The Cranberries
 
-[Intro]
-D  A  C  G
+Linger Chords by The Cranberries
 
-[Verse 1]
-[D]If you, if you could return
-[A]Don't let it burn, don't let it fade
-[C]I'm sure I might be rude
-But it's just your attitude
-[G]It's tearing me apart, it's ruining everything
-[D]I swore, I swore I would be true
-[A]But honey so did you
-[C]So why were you holding her hand
-Is that the way we stand
-[G]Were you lying all the time
-Was it just a game to you
+Tuning: E A D G B E Key: D Capo: No capo
 
-[Chorus]
-But [D]I'm in so deep
-You know I'm such a [A]fool for you
-You got me wrapped around your [C]finger
-Do you have to, do you have to
-Do you have to let it [G]linger
-Do you have to, do you have to
-Do you have to let it [D]linger
+(Intro)
+ D     A     C     A    C     A     C     A   C  G
+ A     C     G
 
-[Verse 2]
-[D]Oh, I thought the world of you
-[A]I thought nothing could go wrong
-[C]But I was wrong, I was wrong
-[G]If you, if you could get by
-Trying not to lie
-[D]Things wouldn't be so confused
-[A]And I wouldn't feel so used
-[C]But you always really knew
-I just wanna be with [G]you
-
-[Chorus]
-And [D]I'm in so deep
-You know I'm such an [A]fool for you
-You got me wrapped around your [C]finger
-Do you have to, do you have to
-Do you have to let it [G]linger
-Do you have to, do you have to
-Do you have to let it [D]linger
+[Verse]
+    D                                      A
+If you, if you could return, don't let it burn, don't let it fade
+                       C
+I'm sure I'm not being rude,   But it's just your attitude
+                G
+It's tearing me apart    It's ruining everything
+      D                                                 A
+And I swore, I sw
 
 ## The Scientist - Coldplay
 
+The Scientist Chords by Coldplay
+
+Tuning: E A D G B E Key: Dm Capo: 3rd fret
+
 [Intro]
-Dm  Bb  F  C
+ Bm7   G   D   Dsus2  (x2)
 
-[Verse 1]
-[Dm]Come up to meet you, [Bb]tell you I'm sorry
-[F]You don't know how lovely you [C]are
-[Dm]I had to find you, [Bb]tell you I need you
-[F]Tell you I set you a[C]part
-[Dm]Tell me your secrets, [Bb]and ask me your questions
-[F]Oh, let's go back to the [C]start
-[Dm]Running in circles, [Bb]coming up tails
-[F]Heads on a science a[C]part
-
-[Chorus]
-[Dm]Nobody said it was [Bb]easy
-[F]It's such a shame for us to [C]part
-[Dm]Nobody said it was [Bb]easy
-[F]No one ever said it would be this [C]hard
-Oh, take me back to the [Dm]start
-
-[Verse 2]
-[Dm]I was just guessing at [Bb]numbers and figures
-[F]Pulling the puzzles a[C]part
-[Dm]Questions of science, [Bb]science and progress
-[F]Do not speak as loud as my [C]heart
-[Dm]Tell me you love me, [Bb]come back and haunt me
-[F]Oh, and I rush to the [C]start
-[Dm]Running in circles, [Bb]chasing our tails
-[F]Coming back as we [C]are
+[Verse]
+ Bm7             G                     D
+   Come up to meet you, tell you I'm sorry
+                    Dsus2
+You don't know how lovely you are
+ Bm7             G                    D
+   I had to find you, tell you I need you,
+              Dsus2
+Tell you I’ll set you apart
+ Bm7               G                          D
+   Tell me your secrets, and ask me your questions
+               Dsus2
+Oh, let’s go back to the start
+ Bm7             G                  D
+   Running in circles, coming up tails,
+               Dsus2
+Heads on a science apart
 
 [Chorus]
-[Dm]Nobody said it was [Bb]easy
-[F]It's such a shame for us to [C]part
-[Dm]Nobody said it was [Bb]easy
-[F]No one ever said it would be this [C]hard
-Oh, take me back to the [Dm]start
+ G
+  Nobody said it was easy
+ D             Dsus2
+  It's such a shame for us to part
+ G
+  Nobody said it was easy
+ D             A/D              D6/9    A/E Asus4 A
+  No one ever said it would be this hard.
+N.C.
+Oh take me back to the start...
+
+[Instrumental]
+ D     G   D   D Dmaj7
+ Bm7   G   D   Dsus2
+
+[Verse]
+ Bm7              G                      D
+   I was just guessing at numbers and figures
+                 Dsus2
+Pulling the puzzles apart
+ Bm7                G                    D
+   Questions of science, science and progress
+                   Dsus2
+Do not speak as loud as my heart
+ Bm7               G                        D
+   Tell me you love me, come back and haunt me
+               Dsus2
+Oh, and I rush to the start
+ Bm7             G                    D
+   Running in circles, chasing our tails
+                  Dsus2/C#
+Coming back as we are
+
+[Chorus]
+ G
+  Nobody said it was easy
+ D                 Dsus2
+  Oh, it’s such a shame for us to part
+ G
+  Nobody said it was easy
+ D             A/D              D6/9  A/E Asus4 A
+  No one ever said it would be so hard.
+N.C.
+I’m going back to the start.
+
+[Instrumental]
+ D   G   D   D
+
+[Ending]
+ Bm7   G   D   D   (x4)
+ Bm7   G   D
 
 ## Sunday Morning - Maroon 5
 
-[Intro]
-Dm7  G7  Cmaj7
+Sunday Morning Chords by Maroon 5
 
-[Verse 1]
-[Dm7]Sunday morning rain is [G7]falling [Cmaj7]
-[Dm7]Steal some covers, [G7]share some [Cmaj7]skin
-[Dm7]Clouds are shrouding us in [G7]moments unforget[Cmaj7]table
-[Dm7]You twist to fit the [G7]mold that I am [Cmaj7]in
+Tuning: E A D G B E Capo: No capo
+
+[Intro]
+ Dm7 G7 CM7
+
+[Verse]
+ Dm7                 G7       CM7
+    Sunday morning rain is falling
+ Dm7                 G7        CM7
+Steal some covers share some skin
+ Dm7             G7            CM7
+Clouds are shrouding us in moments unforgettable
+     Dm7             G7             CM7
+You twist to fit the mold that I am in
+     Dm7                G7          CM7
+But things just get so crazy living life gets hard to do
+              Dm7          G7            CM7
+And I would gladly hit the road get up and go if I knew
+         Dm7          G7             CM7
+That some day it would lead me back to you
+         Dm7          G7             CM7
+That some day it would lead me back to you
+
+[Chorus]
+         Dm7 G7 CM7                     Dm7 G7 CM7
+    That may be all I need In darkness she is all I see
+                        Dm7   G7 CM7
+    Come and rest your bones with me
+                            Dm7          G7           CM7
+    Driving slow on Sunday Morning and I never want to leave
 
 [Verse 2]
-But [Dm7]things just get so [G7]crazy, living [Cmaj7]life gets hard to do
-And I would [Dm7]gladly hit the [G7]road, get up and [Cmaj7]go if I knew
-That some[Dm7]day it would [G7]lead me back to [Cmaj7]you
-That some[Dm7]day it would [G7]lead me back to [Cmaj7]you
+ Dm7       G7              CM7     Dm7     G7             CM7
+Fingers trace your every outline Paint a picture with my hands
+ Dm7        G7                   C
+Back and forth we sway like branches in a storm
+            Dm7           G7               CM7
+Change of weather, still together when it ends
 
 [Chorus]
-That may be [Dm7]all I [G7]need [Cmaj7]
-In darkness [Dm7]she is all I [G7]see [Cmaj7]
-Come and rest your [Dm7]bones with [G7]me [Cmaj7]
-Driving slow on [Dm7]Sunday [G7]morning
-And I [Cmaj7]never want to leave
+         Dm7 G7 CM7                     Dm7 G7 CM7
+    That may be all I need In darkness she is all I see
+                        Dm7   G7 CM7
+    Come and rest your bones with me
+                            Dm7          G7           CM7
+    Driving slow on Sunday Morning and I never want to leave
 
 [Verse 3]
-[Dm7]Fingers trace your every [G7]outline [Cmaj7]
-[Dm7]Paint a picture [G7]with my [Cmaj7]hands
-[Dm7]Back and forth we sway like [G7]branches in a [Cmaj7]storm
-[Dm7]Change of weather, [G7]still together when it [Cmaj7]ends
+       Dm7                       G7             CM7
+But things just get so crazy, living life gets hard to do
+                 Dm7                 G7                 CM7
+Sunday morning, rain is falling and I'm calling out to you
+                Dm7                 G7        CM7
+Singing, someday it'll bring me back to you
+             Dm7                 G7          CM7
+Find a way to bring myself back home to you
 
 [Chorus]
-That may be [Dm7]all I [G7]need [Cmaj7]
-In darkness [Dm7]she is all I [G7]see [Cmaj7]
-Come and rest your [Dm7]bones with [G7]me [Cmaj7]
-Driving slow on [Dm7]Sunday [G7]morning
-And I [Cmaj7]never want to leave
+         Dm7 G7 CM7                     Dm7 G7 CM7
+    That may be all I need In darkness she is all I see
+                        Dm7   G7 CM7
+    Come and rest your bones with me
+                            Dm7          G7           CM7
+    Driving slow on Sunday Morning and I never want to leave
 
 ## She Will Be Loved - Maroon 5
 
