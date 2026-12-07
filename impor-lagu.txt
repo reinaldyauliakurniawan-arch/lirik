@@ -2056,358 +2056,642 @@ Dm7 Gm7 Bb Am7
 
 ## My Heart Will Go On - Celine Dion
 
+My Heart Will Go On - Celine Dion
+
+Tuning: E A D G B E
+Capo: 2nd fret
+
 [Intro]
-C#m  B  A  B
-C#m  B  A  B
+ Bm A G A
+ Bm A G A
 
 [Verse 1]
-[E]Every night in my [B]dreams
-I [A]see you, I [B]feel you
-[E]That is how I [B]know you go [A]on
-[E]Far across the [B]distance
-And [A]spaces be[B]tween us
-[E]You have come to [B]show you go [A]on
+ D              A             G           D   A
+Every night in my dreams, I see you, I feel you.
+ D              A          G   A
+That is how I know you go on.
+ D               A            G         A
+Far across the distance and spaces between us.
+ D                 A          G   A
+You have come to show you go on.
 
 [Chorus]
-[C#m]Near, [B]far, wher[A]ever you [B]are
-I be[C#m]lieve that the [B]heart does go [A]on [B]
-[C#m]Once [B]more you [A]open the [B]door
-And you're [C#m]here in my [G#m]heart
-And my [A]heart will go [B]on and [E]on
+ Bm      A       G         A
+Near, far, wherever you are
+     Bm              A           G     A
+I believe that the heart does go on.
+ Bm     A        G        A
+Once more, you open the door
+             Bm         F#m
+And you're here in my heart
+         G           A
+And my heart will go on and on.
 
-[Instrumental]
-C#m  B  A  B
+[Fill]
+ Bm A G A
 
 [Verse 2]
-[E]Love can touch us one [B]time
-And [A]last for a [B]lifetime
-[E]And never let [B]go till we're [A]gone
-[E]Love was when I [B]loved you
-One [A]true time I [B]hold to
-[E]In my life we'll [B]always go [A]on
+ D                  A            G          A
+Love can touch us one time and last for a lifetime
+ D                  A          G   A
+And never let go till we're gone
+ D                 A             G           A   A#dim7
+Love was when I loved you, one true time I hold to.
+ Bm                 F#m        G   A
+In my life we'll always go on.
 
 [Chorus]
-[C#m]Near, [B]far, wher[A]ever you [B]are
-I be[C#m]lieve that the [B]heart does go [A]on [B]
-[C#m]Once [B]more you [A]open the [B]door
-And you're [C#m]here in my [G#m]heart
-And my [A]heart will go [B]on and [E]on
+ Bm      A       G         A
+Near, far, wherever you are
+     Bm              A           G     A
+I believe that the heart does go on.
+ Bm     A        G        A
+Once more, you open the door
+             Bm         F#m
+And you're here in my heart
+         G           A
+And my heart will go on and on.
+
+[Fill]
+ Bm A G A
+ Bm A G F#sus2 F#
+
+(into key change)
 
 [Bridge]
-[Fm]You're [Eb]here, there's [Db]nothing I [Eb]fear
-And I [Fm]know that my [Eb]heart will go [Db]on [Eb]
-[Fm]We'll [Eb]stay for[Db]ever this [Eb]way
-You are [Fm]safe in my [Eb]heart
-And my [Db]heart will go [Eb]on and [Fm]on
+  D#m     C#           B      C#
+You're here, theres nothing I fear
+      D#m            C#          B    C#
+And I know that my heart will go on.
+ D#m    C#     B        C#
+We'll stay forever this way
+        D#m         A#m
+You are safe in my heart
+        B            C#     F#
+And my heart will go on and on
 
 [Outro]
-Eb  Db  Ab
-Eb  Db  Ab
-Fm
+ F# C# B C#
+ F# C# B
+ F#
 
 ## I Don't Want to Miss a Thing - Aerosmith
 
-[Intro]
-Bm7  A/C#  E
-Bm7  A/C#  E
+I Don't Want to Miss a Thing - Aerosmith
+
+Tuning: E A D G B E
+Key: D
+Capo: No capo
 
 [Verse 1]
-[D]I could stay awake just to [A/C#]hear you [Bm7]breathing
-[G]Watch you smile while you are [D/F#]sleeping
-While you're [Em7]far away and dreaming
-[D]I could spend my life in this [A/C#]sweet sur[Bm7]render
-[G]I could stay lost in this [D/F#]moment for[Em7]ever
-Every [F#m]moment spent with [G]you is a moment I [A]treasure
+        D          A                Bm
+I could stay awake just to hear you breathing
+           G                    D
+Watch you smile while you are sleeping
+             Em
+While you're far away and dreaming
+        D             A            Bm
+I could spend my life in this sweet surrender
+        G                 D         Em
+I could stay lost in this moment forever
+             F#m         G                A
+Every moment spent with you is a moment I treasure
 
 [Chorus]
-[D]Don't wanna close my [A/C#]eyes
-I don't wanna fall a[Em7]sleep
-'Cause I'd [G]miss you baby
-And I [A]don't wanna miss a [D]thing
-'Cause even when I [A/C#]dream of you
-The sweetest dream will [Em7]never do
-I'd still [G]miss you baby
-And I [A]don't wanna miss a [D]thing [A/C#] [Em7]
+ D             A            Em
+  Don't wanna close my eyes
+
+I don't wanna fall asleep
+           G
+'Cause I'd miss you, baby
+                  A        D
+And I don't wanna miss a thing
+                  A           Em
+Cause even when I dream of you
+
+The sweetest dream would never do
+          G
+I'd still miss you, baby
+                  A        D  A  Em
+And I don't wanna miss a thing
 
 [Verse 2]
-[D]Lying close to you feeling [A/C#]your heart [Bm7]beating
-[G]And I'm wondering what you're [D/F#]dreaming
-Wondering [Em7]if it's me you're seeing
-[D]Then I kiss your eyes and [A/C#]thank God we're to[Bm7]gether
-[G]And I just wanna stay with [D/F#]you in this moment [Em7]forever
-Forever and ever
+      D             A                 Bm
+Lying close to you, feeling your heart beating
+        G                     D
+And I'm wondering what you're dreaming
+          Em
+Wondering if it's me you are seeing
+       D                  A                Bm
+Then I kiss your eyes and thank God we're together
+                   G            D                  A
+And I just want to stay with you in this moment forever, forever and ever
 
 [Chorus]
-[D]Don't wanna close my [A/C#]eyes
-I don't wanna fall a[Em7]sleep
-'Cause I'd [G]miss you baby
-And I [A]don't wanna miss a [D]thing
-'Cause even when I [A/C#]dream of you
-The sweetest dream will [Em7]never do
-I'd still [G]miss you baby
-And I [A]don't wanna miss a [D]thing
+ D               A            Em
+  I don't wanna close my eyes
+
+I don't wanna fall asleep
+           G
+'Cause I'd miss you, baby
+                  A        D
+And I don't wanna miss a thing
+                  A           Em
+Cause even when I dream of you
+
+The sweetest dream would never do
+          G
+I'd still miss you, baby
+                  A        D
+And I don't wanna miss a thing
 
 [Bridge]
-[C]I don't wanna miss one smile
-[G]I don't wanna miss one kiss
-[Bb]I just wanna be with you
-[F]Right here with you, just like this
-[C]I just wanna hold you close
-[G]Feel your heart so close to mine
-[Bb]And just stay here in this moment
-[F]For all the rest of time [A]
+                  C
+And I don't wanna miss one smile
+              G
+I don't wanna miss one kiss
+               Bb
+I just want to be with you
+                     F
+Right here with you, just like this
+               C
+I just want to hold you close
+                     G
+I feel your heart so close to mine
+         Dm
+And just stay here in this moment
+            A
+For all the rest of time, yeah, yeah, yeah, yeah, yeeeaaah
 
 [Chorus]
-[D]Don't wanna close my [A/C#]eyes
-I don't wanna fall a[Em7]sleep
-'Cause I'd [G]miss you baby
-And I [A]don't wanna miss a [D]thing
-'Cause even when I [A/C#]dream of you
-The sweetest dream will [Em7]never do
-I'd still [G]miss you baby
-And I [A]don't wanna miss a [D]thing
+ D               A            Em
+  I don't wanna close my eyes
+
+I don't wanna fall asleep
+           G
+'Cause I'd miss you, baby
+                  A        D
+And I don't wanna miss a thing
+                  A           Em
+Cause even when I dream of you
+
+The sweetest dream would never do
+          G
+I'd still miss you, baby
+                  A        D
+And I don't wanna miss a thing
+
+D               A            Em
+  I don't wanna close my eyes
+
+I don't wanna fall asleep
+           G
+'Cause I'd miss you, baby
+                  A        Bm
+And I don't wanna miss a thing
+                  A           Em
+Cause even when I dream of you
+
+The sweetest dream would never do
+          G
+I'd still miss you, baby
+                  A        D
+And I don't wanna miss a thing
 
 [Outro]
-D  A/C#  Em7  G  A
-D
+D               A            Em
+  I don't wanna close my eyes
+
+I don't wanna fall asleep, yeah
+                  A        D
+And I don't wanna miss a thing
 
 ## (Everything I Do) I Do It for You - Bryan Adams
 
-Capo di fret 1 (bunyi aslinya Db)
+(Everything I Do) I Do It for You - Bryan Adams
+
+Tuning: E A D G B E
+Capo: 1st fret
 
 [Intro]
-C  G  F  G
-C  G  F  G
+ C G F G
 
-[Verse 1]
-[C]Look into my eyes, you will [G]see
-What you [F]mean to [G]me
-[C]Search your heart, search your [G]soul
-And when you [F]find me there you'll [C]search no [G]more
+[Verse]
+ C                   G
+Look into my eyes, you will see
+ F                G
+What you mean to me
+            C                  G
+Search your heart, search your soul
+              F                     C         G
+And when you find me there you'll search no more
+
+[Chorus]
+      Dm                     C      Dm
+Don't tell me it's not worth tryin' for
+                                 C     Dm
+You can't tell me it's not worth dyin' for
+              C
+You know it's true
+             G               C
+Everything I do, I do it for you
+
+[Verse]
+ C                     G
+Look into your heart, you will find
+        F                G
+There's nothin' there to hide
+             C           G
+Take me as I am, take my life
+        F                    C    G
+I would give it all, I would sacrifice
+
+[Chorus]
+      Dm                     C        Dm
+Don't tell me it's not worth fighting for
+                                C      Dm
+I can't help it there's nothing I want more
+              C
+You know it's true
+             G            C
+Everything I do, I do it for you
 
 [Bridge]
-[Dm]Don't tell me it's not worth [C]tryin' [Dm]for
-You can't [Dm]tell me it's not worth [C]dyin' [Dm]for
-You know it's [C]true
-[G]Everything I do, I do it for [C]you
+        Bb            Eb
+There's no love, like your love
+       Bb                F
+And no other, could give more love
+        C               G
+There's nowhere, unless you're there
+        D             G
+All the time, all the way
 
-[Verse 2]
-[C]Look into your heart, you will [G]find
-There's [F]nothin' there to [G]hide
-[C]Take me as I am, take my [G]life
-I would [F]give it all, I would [C]sacri[G]fice
-
-[Bridge]
-[Dm]Don't tell me it's not worth [C]fightin' [Dm]for
-I can't [Dm]help it, there's nothin' I [C]want [Dm]more
-You know it's [C]true
-[G]Everything I do, I do it for [C]you
-
-[Middle]
-[Bb]There's no love like your [Eb]love
-And no [Bb]other could give more [F]love
-[Bb]There's nowhere unless you're [Eb]there
-All the [Bb]time, all the [F]way, [G]yeah
-
-[Instrumental]
-C  G  F  G
-C  G  F  G
-
-[Verse 3]
-[C]Look into your heart, baby, [G]oh
-You can't [F]tell me it's not worth [G]tryin' for
-I can't [F]help it, there's nothin' I [G]want more
-And I would [C]fight for you, I'd lie for you
-[G]Walk the wire for you, yeah, I'd [F]die for you
-You know it's [C]true
-[G]Everything I do, oh, I do it for [C]you
+[Chorus]
+              Dm                            G
+Oh, you can't tell me it's not worth tryin' for
+        Dm                              G    F
+I can't help it, there's nothin' I want more
+              C                  G
+Yeah, I would fight for you, I'd lie for you
+         F                      Fm
+Walk the wire for you, yeah I'd die for you
 
 [Outro]
-C  G  F  G
-C
+              C
+You know it's true
+             G    F  Dm           C
+Everything I do, oh,     I do it for you...
 
 ## As Long As You Love Me - Backstreet Boys
 
+As Long As You Love Me - Backstreet Boys
+
+Tuning: E A D G B E
+Key: Am
+Capo: No capo
+
 [Intro]
-F  C  Am  G
-As long as you love me
-F  C  Am  G
+ F  C  Am     G
+          As long as you love me
+ F  C  Am   G
 
 [Verse 1]
-[Am]Although loneliness has always been a [F]friend of mine
-I'm [G]leavin' my life in your [C]hands [G/B]
-[Am]People say I'm crazy and that [F]I am blind
-[G]Risking it all in a [C]glance [G/B]
-And [Am]how you got me blind is still a [F]mystery
-I [G]can't get you out of my [C]head [G/B]
-[Am]Don't care what is written in your [F]history
-As [G]long as you're here with [C]me
+         Am                           F
+Although loneliness has always been a friend of mine
+    G                       C         G/B
+I'm leavin' my life in your hands
+ Am                            F
+People say I'm crazy and that I am blind
+ G                   C           G/B
+Risking it all in a glance
+    Am                              F
+And how you got me blind is still a mystery
+  G                       C        G/B
+I can't get you out of my head
+ Am                                 F
+Don't care what is written in your history
+     G            C
+As long as you're here with me
 
 [Chorus]
-[F]I don't care who you [C]are
-Where you're [Am]from
-What you [G]did
-As long as you love me
-[F]Who you [C]are
+             F
+I don't care who you are
+  C
 Where you're from
-[Am]Don't care what you did
-[G]As long as you love me
+  Am
+What you did
+      G
+As long as you love me
+  F
+Who you are
+  C
+Where you're from
+             Am
+Don't care what you did
+      G
+As long as you love me
 
 [Verse 2]
-[Am]Every little thing that you have [F]said and done
-[G]Feels like it's deep within [C]me [G/B]
-[Am]Doesn't really matter if you're [F]on the run
-It [G]seems like we're meant to [C]be
+ Am                                F
+Every little thing that you have said and done
+ G                           C         G/B
+Feels like it's deep within me
+ Am                              F
+Doesn't really matter if you're on the run
+   G                         C           G/B
+It seems like we're meant to be
 
 [Chorus]
-[F]I don't care who you [C]are
-Where you're [Am]from
-What you [G]did
-As long as you love me
-[F]Who you [C]are
-Where you're from
-[Am]Don't care what you did
-[G]As long as you love me
+               F
+I don't care who you are (who you are)
+  C
+Where you're from (where you're from)
+  Am
+What you did
+     G
+As long as you love me (I don't know)
+  F
+Who you are (who you are)
+  C
+Where you're from (where you're from)
+               Am/F     Am/E
+Don't care what you did
+     G/D         G/C    G/B
+As long as you love me (yeah)
+
+[Solo]
+ F  C  Am  G
+ F  C  Am  Am/E  E
 
 [Bridge]
-[Am]I've tried to hide it so that [C]no one knows
-[F]But I guess it [G]shows
-When you [Am]look into my eyes
-[C]What you did and where you're comin' from
-[F]I don't care, as [G]long as you love me, baby
-
-[Interlude]
-F  C  Am  G
+ Am                               C
+   I've tried to hide it so that no one knows
+      F
+But I guess it shows
+         F      G     Am
+When you look into my eyes
+                              C
+What you did and where you're comin from
+        F#m7b5   Fmaj7       G          F  C  Am  G
+I don't care, as long as you love me, baby
 
 [Chorus]
-[F]I don't care who you [C]are
-Where you're [Am]from
-What you [G]did
-As long as you love me
-[F]Who you [C]are
+             F
+I don't care who you are
+  C
 Where you're from
-[Am]Don't care what you did
-[G]As long as you love me
+  Am
+What you did
+      G
+As long as you love me
+  F
+Who you are
+  C
+Where you're from
+             Am
+Don't care what you did
+      G
+As long as you love me
+
+[Chorus]
+ F
+Who you are
+  C
+Where you're from
+           Am
+don't care what you did
+      G
+As long as you love me
+ F        C
+ Who you are
+             Am
+Where you're from
+         G
+what you did
+               F
+As long as you love me
+         C
+Who you are
+             Am
+Where you're from
+   G
+as long as you love me
 
 [Outro]
-F  C  Am  G
-As long as you love me
-F  C  Am  G
+ F         C
+Who you are
+   Am          G
+as long as you love me
+ F         C
+what you did
+   Am          G
+as long as you love me
 
 ## More Than Words - Extreme
 
+More Than Words - Extreme
+
+Tuning: Eb Ab Db Gb Bb Eb
+Key: F#
+Capo: No capo
+
 [Intro]
-G  Cadd9  Am7  C  D  G
-G  Cadd9  Am7  C  D  G
+ G Cadd9 Am7 C   D G
 
 [Verse 1]
-[G]Saying "I love [Cadd9]you"
-Is [Am7]not the words I [C]want to [D]hear from [G]you
-It's [G]not that I want [Cadd9]you
-Not to [Am7]say, but if you [C]only [D]knew
-How [Am7]easy it would [D]be to [G]show me [D/F#]how you [Em]feel
-[Am7]More than words is [D7]all you have to [G7]do to make it [C]real
-Then you [Cm]wouldn't have to [G]say that you [Em]love me
-'Cause [Am7]I'd al[D7]ready [G]know
+ G          Cadd9
+Saying I love you is
+ Am7             C       D         G
+not the words I want to hear from you
+ G                Cadd9
+It's not that I want you
+ Am7            C      D    Em
+not to say but if you only knew
+         Am7
+Ho-ow ea-sy
+ D              G      D/F#     Em
+It would be to show me how you feel
+          Am7      D7              G7
+More than words is all you have to do
+ G7         C
+To make it real
+ C         Cm              G
+Then you wouldn't have to say
+          Em7
+That you love me 'cos
+ Am7    D7   G
+I'd already know
 
 [Chorus]
-[G]What would you [D/F#]do if my [Em]heart was torn in [C]two?
-[Am]More than words to show you feel
-That your [D7]love for me is [G]real
-[G]What would you [D/F#]say if I [Em]took those words a[C]way?
-Then you [Am7]couldn't make things new
-Just by [D7]saying "I love you"
+ G              D/F#   Em          Bm      C
+What would you do if my heart was torn in two
+ C                    G/B    Am7            D7              G
+More than words to show you feel that your love for me is real
+ G              D/F#     Em7        Bm     C
+What would you say if I took those words away?
+ C                     G/B      Am7
+Then you couldn't make things new
+         D7           G
+Just by saying I love you
 
 [Interlude]
-G  Cadd9  Am7  C  D  G
-La di da, la di da, di di di di, more than words
-G  Cadd9  Am7  D7  G
+ G Cadd9 Am7 C  D G
+ G Cadd9 Am7    D
 
 [Verse 2]
-[G]Now that I've [Cadd9]tried to talk to [Am7]you
-And make you [C]under[D]stand
-[G]All you have to [Cadd9]do is close your [Am7]eyes
-And just [C]reach [D]out your [Em]hands
-And [Am7]touch me, [D]hold me close
-Don't [G]ever let me [D/F#]go [Em]
-[Am7]More than words is [D7]all I ever [G7]needed you to [C]show
-Then you [Cm]wouldn't have to [G]say that you [Em]love me
-'Cause [Am7]I'd al[D7]ready [G]know
+ G             Cadd9
+Now that I've tried to
+ Am7             C        D     G
+Talk to you and make you understand
+ G            Cadd9
+All that you have to do is
+ Am7            C               D          Em
+Close your eyes and just reach out your hands
+          Am7
+And touch me
+ D                   G    D/F#   Em
+Hold me close don't ever let me go
+          Am7
+More than words
+ D7           G7                 C
+Is all I ever needed you to show
+ C        Cm                   G
+Then you wouldn't have to say
+          Em7
+That you love me 'cos
+ Am7   D7 D7b9 G
+I'd already   know
 
 [Chorus]
-[G]What would you [D/F#]do if my [Em]heart was torn in [C]two?
-[Am]More than words to show you feel
-That your [D7]love for me is [G]real
-[G]What would you [D/F#]say if I [Em]took those words a[C]way?
-Then you [Am7]couldn't make things new
-Just by [D7]saying "I love you"
+ G              D/F#     Em        Bm      C
+What would you do if my heart was torn in two
+ C                   G/B     Am7             D7                G
+More than words to show you feel that your love for me is real
+ G              D/F#     Em7        Bm     C
+What would you say if I took those words away?
+ C                     G/B      Am7
+Then you couldn't make things new
+        D7           G  G/B
+Just by saying I love you
 
 [Outro]
-La di da, la di da, di di di di, more than words
-G  Cadd9  Am7  D7  G
-G
+ Cadd9            Am7           C   D         G  G/B
+  La-de-da-la-de-da de-dei-dei-dei More than words
+Cadd9            Am7           C   D         G  G/B
+  La-de-da-la-de-da de-dei-dei-dei More than words
+Cadd9            Am7           C   D         G   G/B
+  La-de-da-la-de-da de-dei-dei-dei More than words
+Cadd9            Am7   C     D         G   Dsus2/F#   Dsus2/F   Esus4   Am7
+  La-de-da-la-de-da    La-da More than wooooooooooooooooooooooooords
+ D
+          G   Cadd9  G/B  Gm/Bb  Am7   G
+More than words
 
 ## Marry You - Bruno Mars
 
+Marry You - Bruno Mars
+
+Tuning: E A D G B E
+Capo: 3rd fret
+
 [Intro]
-F  Gm  Bb  F
+ D  Em  G  D
 
 [Chorus]
-[F]It's a beautiful night
-We're looking for something [Gm]dumb to do
-Hey [Bb]baby, I think I wanna marry [F]you
-Is it the look in your [F]eyes
-Or is it this dancing [Gm]juice?
-Who [Bb]cares baby, I think I wanna marry [F]you
+       D
+It's a beautiful night,
+                            Em
+We're looking for something dumb to do.
+     G                              D
+Hey baby, I think I want to marry you.
+
+           D
+Is it that look in your eyes,
+              Em
+Or is it this dancing juice?
+     G                                  D
+Who cares baby, I think I wanna marry you.
 
 [Verse 1]
-Well I [F]know this little chapel on the boulevard we can [Gm]go
-No one will [Bb]know, oh come on [F]girl
-Who [F]cares if we're trashed, got a pocket full of cash we can [Gm]blow
-Shots of pa[Bb]tron and it's on [F]girl
+        D                                               Em
+Well, I know this little chapel on the boulevard we can go - oh-oh,
+            G
+No one will know - oh-oh,
+         D
+Oh, come on, girl.
+    D                                                        Em
+Who cares if we're trashed, got a pocket full of cash we can blow - oh-oh,
+           G              D
+Shots of Patron, and it's on girl.
 
-[Pre-Chorus]
-Don't say [F]no, no, no, no, no
-Just say [Gm]yeah, yeah, yeah, yeah, yeah
-And we'll [Bb]go, go, go, go, go
-If you're [F]ready, like I'm ready
+[Pre-chorus]
+          D
+Don't say no, no, no, no-no;
+         Em
+Just say yeah, yeah, yeah-yeah, yeah;
+          G
+And we'll go, go, go-go, go.
+          D
+If you're ready, like I'm ready.
 
 [Chorus]
-'Cause it's a [F]beautiful night
-We're looking for something [Gm]dumb to do
-Hey [Bb]baby, I think I wanna marry [F]you
-Is it the look in your [F]eyes
-Or is it this dancing [Gm]juice?
-Who [Bb]cares baby, I think I wanna marry [F]you
+             D
+Cause it's a beautiful night,
+                            Em
+We're looking for something dumb to do.
+     G                            D
+Hey baby, I think I wanna marry you.
+
+          D
+Is it the look in your eyes,
+              Em
+Or is it this dancing juice?
+     G                                  D
+Who cares baby, I think I wanna marry you.
 
 [Verse 2]
-I'll go get a [F]ring, let the choir bells sing like [Gm]ooh
-So whatcha wanna [Bb]do? Let's just run [F]girl
-If we wake up and you [F]wanna break up, that's [Gm]cool
-No, I won't blame [Bb]you, it was fun [F]girl
+ D                                                  Em
+I'll go get a ring, let the choir bells sing, like oooh-ooh-ooh,
+                 G
+So whatcha wanna do-ooh-ooh?
+           D
+Let's just run, girl.
+ D                                           Em
+If we wake up and you wanna break up that's coo-oo-ool.
+                  G                    D
+No, I won't blame you -ooh-ooh; it was fun, girl.
 
-[Pre-Chorus]
-Don't say [F]no, no, no, no, no
-Just say [Gm]yeah, yeah, yeah, yeah, yeah
-And we'll [Bb]go, go, go, go, go
-If you're [F]ready, like I'm ready
+[Pre-chorus]
+          D
+Don't say no, no, no, no-no;
+         Em
+Just say yeah, yeah, yeah-yeah, yeah;
+          G
+And we'll go, go, go-go, go.
+          D
+If you're ready, like I'm ready.
 
 [Chorus]
-'Cause it's a [F]beautiful night
-We're looking for something [Gm]dumb to do
-Hey [Bb]baby, I think I wanna marry [F]you
-Is it the look in your [F]eyes
-Or is it this dancing [Gm]juice?
-Who [Bb]cares baby, I think I wanna marry [F]you
+             D
+Cause it's a beautiful night,
+                            Em
+We're looking for something dumb to do.
+     G                            D
+Hey baby, I think I wanna marry you.
 
-[Outro]
-[F]Just say I do
-Tell me right now [Gm]baby
-I think I wanna marry [Bb]you
-[Bb]Just say I [F]do
-[F]Oh, it's a beautiful night
-We're looking for something [Gm]dumb to do
-Hey [Bb]baby, I think I wanna marry [F]you
+          D
+Is it the look in your eyes,
+              Em
+Or is it this dancing juice?
+     G                                  D
+Who cares baby, I think I wanna marry you.
+
+[Bridge]
+           D            Em
+Just say I do - ooh, oo-ooh.
+              G
+Tell me right now baby,
+     
 
 ## If I Ain't Got You - Alicia Keys
 
