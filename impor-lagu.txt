@@ -3786,292 +3786,859 @@ xx321x
 
 ## Blackbird - The Beatles
 
+Blackbird Chords by The Beatles
+
+Tuning: E A D G B E Key: G Capo: No capo
+
 [Intro]
- G Am7 G/B G *
+
+ G  Am7  G/B   G
+
 
 [Verse 1]
- G         Am7            G/B     G *
-Blackbird singing in the dead of night
- C          C#dim   D        D#(b5)   Em   Ebaug
-Take these broken wings and learn to fly
- D    Dbdim  C    Cm
-All your   life
- G/B            A7              C/D        G
-You were only waiting for this moment to arise
 
-[Instrumental]
- C G/B A7   C/D   G
+ G         Am7            G/B      G
+Blackbird singing in the dead of night
+ C          C#dim   D        D#dim     Em   Eb
+Take these broken wings and learn to fly
+ D   C#dim  C  Cm  G/B           A7               D7          G
+All your life,    you were only waiting for this moment to arise
+
+
+[Interlude]
+
+ C  G/B  A7    D7sus4  G
+
 
 [Verse 2]
- G         Am7            G/B     G *
+
+ G         Am7            G/B      G
 Blackbird singing in the dead of night
- C          C#dim   D       D#(b5)   Em   Ebaug
+ C          C#dim    D      D#dim     Em   Eb
 Take these sunken eyes and learn to see
- D    Dbdim  C    Cm
-All your   life
- G/B            A7              C/D          G
-You were only waiting for this moment to be free
+ D   C#dim  C  Cm  G/B           A7               D7             G
+All your life,    you were only waiting for this moment to be free
 
-[Chorus]
- F  Em  Dm  C  Gm/Bb  C
-Black-bird,  fly
- F  Em  Dm  C  Gm/Bb  A7
-Black-bird,  fly
-         C/D                    G Am7 G/B
-Into the light of the dark black night
 
-[Instrumental]
- G *      C C#dim D D#(b5) Em   Ebaug
- D Dbdim C   Cm   G/B   A7   C/D   G
+[Bridge]
 
-[Chorus]
- F  Em  Dm  C  Gm/Bb   C
-Black-bird,  fly
- F  Em  Dm  C  Gm/Bb   A7
-Black-bird,  fly
-         C/D                    G Am7 G/B
-Into the light of the dark black night
+ F   C/E   Dm  C    Bb6  C
+Black   bird    fly
+ F   C/E   Dm  C   Bb6  A7
+Black   bird    fly
+         D7sus4               G
+Into the light of a dark black night
 
-[Instrumental]
- G *      G *      G * ...
- G Am7 G/B C G/B A7 C/D
 
-[Verse 3]
- G         Am7            G/B     G *
+[Interlude]
+
+ G  Am7  G/B   G             C  C#dim  D  D#dim   Em   Eb
+
+ D  C#dim      C  Cm         G/B  A7  D7sus4  G
+
+
+[Bridge]
+
+ F   C/E   Dm  C    Bb6  C
+Black   bird    fly
+ F   C/E   Dm  C  Bb6  A7
+Black   bird    fly
+         D7sus4               G
+Into the light of a dark black night
+
+
+[Interlude]
+
+ G  Am7  G/B   G       G       G
+
+ G  Am7  G/B   C  G/B  A7    D7sus4
+
+
+[Verse]
+
+ G         Am7            G/B      G
 Blackbird singing in the dead of night
- C          C#dim   D        D#(b5)   Em   Ebaug
+ C          C#dim   D        D#dim     Em   Eb
 Take these broken wings and learn to fly
-D    Dbdim  C   Cm
-All your  life
-G/B            A7              C/D        G
+ D   C#dim  C  Cm  G/B           A7               D7          G
+All your life,    you were only waiting for this moment to arise
+
+
+[Outro]
+
+ C        G/B  A7               D7sus4     G
 You were only waiting for this moment to arise
-C        G/B  A7               C/D        G
-You were only waiting for this moment to arise
-C         G/B    A7            C/D        G
+ C        G/B  A7               D7sus4     G
 You were only waiting for this moment to arise
 
 ## Dancing Queen - ABBA
 
+Akalvarez - Dancing Queen (orig. ABBA)
+
+Tuning: E A D G B E Capo: No capo
+
 [Intro]
-A  D  A  E
+ C - F/C - C - F/C
+
+ G              E7
+You can dance, you can jive
+ Am          D/F#
+Having the time of your life.
+    F              Dm7
+Oh, see that girl, watch that scene,
+             C  F/C - C - F/C
+Diggin' the dancing queen.
 
 [Verse 1]
-[A]Friday night and the lights are [D]low
-[A]Looking out for a place to go
-[E]Where they play the right music
-Getting in the [F#m]swing
-You come in to look for a [A]king
+
+ C                          F/C
+Friday night and the lights are low.
+ C                         Am
+Looking out for a place to go.
+ G                         C/G
+Where they play the right music
+ G                C/G
+Getting in the swing.
+ G          Am     G - Am
+You've come to look for a king.
+
+ C                    F/C
+Anybody could be that guy.
+ C                     Am
+Night is young and the music's high.
+ G           C/G
+With a bit of rock music
+ F       C/G
+Everything is fine,
+       G    Am    G - Am
+You're in the mood for a dance.
+            Dm7          G7
+And when you get the chance...
+
+[Chorus]
+            C     F/C           C    F/C
+You are the dancing queen, young and sweet, only seventeen.
+ C     F/C           C   G/B Am7 C/G
+Dancing queen, feel the beat from the tambourine.
+ G              E7
+You can dance, you can jive
+ Am         D7/F#
+Having the time of your life.
+    F              Dm7
+Oh, see that girl, watch that scene,
+          C  F/C - C -  F/C
+Diggin' the dancing queen.
 
 [Verse 2]
-[A]Anybody could be that [D]guy
-[A]Night is young and the music's high
-[E]With a bit of rock music
-Everything is [F#m]fine
-You're in the mood for a [A]dance
+
+ C                  F/C
+You're a tease, you turn 'em on.
+ C                     Am
+Leave 'em burning and then you're gone
+ G     C/G  G C/G
+Looking out for another, anyone will do,
+          G    Am   G - Am
+You're in the mood for a dance.
+         Dm7      G7
 And when you get the chance
 
-[Chorus]
-[A]You are the dancing queen
-[D]Young and sweet, only seven[A]teen
-Dancing queen
-[E]Feel the beat from the tambou[A]rine, oh yeah
-[A]You can dance, you can jive
-[D]Having the time of your [A]life
-See that girl, watch that scene
-[A]Digging the [E]dancing [A]queen
-
-[Verse 3]
-[A]You're a teaser, you turn 'em [D]on
-[A]Leave 'em burning and then you're gone
-[E]Looking out for another
-Anyone will [F#m]do
-You're in the mood for a [A]dance
-And when you get the chance
 
 [Chorus]
-[A]You are the dancing queen
-[D]Young and sweet, only seven[A]teen
-Dancing queen
-[E]Feel the beat from the tambou[A]rine, oh yeah
-[A]You can dance, you can jive
-[D]Having the time of your [A]life
-See that girl, watch that scene
-[A]Digging the [E]dancing [A]queen
+fade out on C - F/C
 
 ## Lay All Your Love on Me - ABBA
 
-[Intro]
-Dm  A  Dm  A7  Bb  A
+Lay All Your Love On Me Chords by ABBA
 
-[Verse 1]
-[Dm]I wasn't jealous before we met
-[C]Now every woman I see is a potential threat
-[Dm]And I'm possessive, it isn't nice
-[C]You've heard me saying that smoking was my only vice
+Capo: No capo
 
-[Pre-Chorus]
-[Dm]But now it isn't true
-[A7]Now everything is new
-[Dm]And all I've learned has over[Gm]turned
-I [Dm]beg of [G7]you
+ORDER: I V1 PC1 C1 INT1 V2 PC2 C2 INT2 V3 PC3 FC O
 
-[Chorus]
-[Dm]Don't go [A7]wasting your e[Dm]motion
-[Bb]Lay all your love on [A]me
-[Dm]Don't go [A7]sharing your de[Dm]votion
-[Bb]Lay all your love on [A]me
+[INTRO]
+ Dm A/C#  | Dm A/C# Dm Dsus4 | Bb/D | A/C# |
+ Dm C/E F | Bb6     C  C7    | F    |      |
 
-[Verse 2]
-[Dm]It was like shooting a sitting duck
-[C]A little small talk, a smile and baby I was stuck
-[Dm]I still don't know what you've done with me
-[C]A grown-up woman should never fall so easily
+ Dm A/D   | Dm A/D  Dm Dsus4 | Bb   | A    |
+ Dm C/E F | Bb6     C  C7    | F    |      |
 
-[Pre-Chorus]
-[Dm]I feel a kind of fear
-[A7]When I don't have you near
-[Dm]Unsatisfied, I skip my [Gm]pride
-I [Dm]beg you [G7]dear
+ Dm | | | |
 
-[Chorus]
-[Dm]Don't go [A7]wasting your e[Dm]motion
-[Bb]Lay all your love on [A]me
-[Dm]Don't go [A7]sharing your de[Dm]votion
-[Bb]Lay all your love on [A]me
+[VERSE 1]
+ Dm
+   I wasn't jealous before we met
+                                C
+   Now every woman I see is a potential threat
+ Dm
+   And I'm possessive, it isn't nice
+                                              C
+   You've heard me saying that smoking was my only vice
+
+
+[PRE-CHORUS 1]
+    Dm
+But now it isn't true
+    A7/C#
+Now everything is new
+    Dm                   A7-9/E
+And all I've learned has o  -  verturned
+  Dm/F      G | |
+I beg of you
+
+
+[CHORUS 1]
+ Dm    A/D Dm A/D  Dm   Dsus4 Bb   A
+Don't go  wasting your e  -  mo - tion
+ Dm  C/E F    Bb6  C7 F
+Lay all your love on me
+
+
+[INTERLUDE 1]
+ Dm | |
+
+
+[VERSE 2]
+ Dm
+   It was like shooting a sitting duck
+                                         C
+   A little small talk, a smile and baby I was stuck
+ Dm
+   I still don't know what you've done with me
+                                         C
+   A grown-up woman should never fall so easily
+
+
+[PRE-CHORUS 2]
+  Dm
+I feel a kind of fear
+     A7/C#
+When I don't have you near
+  Dm           A7-9/E
+Unsatisfied, I skip  my pride
+  Dm/F        G
+I beg you dear
+
+
+[CHORUS 2]
+ Dm    A/D Dm A/D  Dm   Dsus4 Bb   A
+Don't go  wasting your e  -  mo - tion
+ Dm  C/E F    Bb6  C7 F
+Lay all your love on me
+ Dm    A/D Dm A/D  Dm   Dsus4  Bb   A
+Don't go  sharing your de  -  vo - tion
+ Dm  C/E F    Bb6  C7 F
+Lay all your love on me
+
+
+[INTERLUDE 2]
+ Dm | | | |
+
+
+[VERSE 3]
+ Dm
+   I've had a few little love affairs
+                                               C
+   They didn't last very long and they've been pretty scarce
+ Dm
+   I used to think I was sensible
+                                        C
+   It makes the truth even more incomprehensible
+
+
+[PRE-CHORUS 3]
+       Dm
+'Cause everything is new
+     A7/C#
+ And everything is you
+     Dm                   A7-9/E
+ And all I've learned has o  -  verturned
+      Dm/F    G
+ What can I do
+
+
+[FINAL CHORUS]
+Dm    A/D Dm A/D  Dm   Dsus4 Bb   A
+Don't go  wasting your e  -  mo - tion
+Dm  C/E F    Bb6  C7 F
+Lay all your love on me
+Dm    A/D Dm A/D  Dm   Dsus4  Bb   A
+Don't go  sharing your de  -  vo - tion
+Dm  C/E F    Bb6  C7 F
+Lay all your love on me
+
+
+[OUTRO] (repeat to fade)
+Dm    A/D Dm A/D  Dm   Dsus4 Bb   A
+Don't go  wasting your e  -  mo - tion
+Dm  C/E F    Bb6  C7 F
+Lay all your love on me
+Dm    A/D Dm A/D  Dm   Dsus4  Bb   A
+Don't go  sharing your de  -  vo - tion
+Dm  C/E F    Bb6  C7 F
+Lay all your love on me
 
 ## The Winner Takes It All - ABBA
 
-[Verse 1]
-[C]I don't wanna [G]talk
-About the [Am]things we've gone [F]through
-[C]Though it's hurting [G]me
-Now it's [Am]history [F]
-[C]I've played all my [G]cards
-And that's [Am]what you have [F]done too
-[C]Nothing more to [G]say
-No more [Am]ace to [F]play
+The Winner Takes It All Chords by ABBA
+
+Tuning: E A D G B E Key: F# Capo: No capo
+
+Title: The Winner Takes It All
+Artist: ABBA
+
+Transcribed in friendly G, ABBA's recording is in F#, however.
+To match the key of the recording:
+- transpose this chord sheet -1 to F# or
+- tune down the guitar on step to Eb-Ab-Db-G-Bb-Eb or
+- transpose this chord sheet -2 to F and use a capo 1st fret
+- transpose this chord sheet -5 to D and use a capo 4th fret (my preferred option)
+
+Novice players may leave out the slash chords (see voicings below) and just
+play the regular shapes (E7 instead of E7/G#, D instead of D/F#  etc.).
+
+SPECIAL CHORDS
+
+G-shapes               D-shapes (transpose -5)     F-shapes (transpose -2)
+        E-A-D-G-B-e            E-A-D-G-B-e                 E-A-D-G-B-e
+E7/G#   4-x-0-1-0-0    B7/D#   x-x-1-2-0-2         D7/F#   2-x-0-2-1-2
+D/F#    2-x-0-2-3-2    A/C#    x-4-2-2-2-0         C/E     x-x-2-0-1-0
+Am/E    0-x-2-2-1-0    Em/B    x-2-x-0-0-0         Gm/D    x-x-0-3-3-3
+
+
+[Intro] / [Chorus] and [Bridge]
+Transpose -5 to D + capo 4
+  D                D    F#7         Bm               Bm   B7/D#
+  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +
+e|----3-----2-----|0---------------|----0-----------|----------------|
+B|----3-----3-----|3-----3---------|----------3-----|2-----0---------|
+G|2---2-----2-----|2-----3---------|4---4-----4-----|4-----2---------|
+D|0---------------|------4---------|4---------------|4-----1---------|
+A|----------------|----------------|2---------------|2---------------|
+E|----------------|----------------|----------------|----------------|
+  Em                                A
+  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +
+e|----5-----3-----|2-----0---------|----------------|----------------|
+B|----0-----0-----|0-----0---------|----3-----2-----|0---------------|
+G|0---0-----0-----|0-----0---------|2---2-----2-----|2-----2---------|
+D|----------------|----------------|2---------------|2-----2---------|
+A|2---------------|----------------|0---------------|0-----0---------|
+E|0---------------|----------------|----------------|----------------|
+
+
+[Intro]
+| G | G B7 | Em | Em E7/G# |
+| Am | % | D | % |
+| G | G B7 | Em | Em E7/G# |
+| Am | % | D | %
+
+
+[Verse]
+              G
+I don't wanna talk
+                   D/F#
+About things we've gone through
+                    Am/E
+Though it's hurting me
+              D
+Now it's history
+
+               G
+I've played all my cards
+                       D/F#
+And that's what you've done too
+                Am/E
+Nothing more to say
+               D
+No more ace to play
+
 
 [Chorus]
-The winner takes it [C]all
-The loser's standing [G]small
+                    G
+The winner takes it all
+    B7             Em
+The loser standing small
+  E7/G#         Am
 Beside the victory
-[Bb]That's her des[F]tiny
-[C]I was in your [G]arms
-Thinking [Am]I belonged [F]there
-[C]I figured it made [G]sense
-Building [Am]me a home [F]
+                D
+That's her destiny
 
-[Verse 2]
-[C]But I was a [G]fool
-Playing [Am]by the [F]rules
-[C]I should have stayed in [G]bed
-Instead of [Am]play with [F]fire
-[C]The gods may throw a [G]dice
-Their [Am]minds as cold as [F]ice
-[C]And someone way down [G]here
-Loses [Am]someone [F]dear
+
+[Verse]
+              G
+I was in your arms
+             D/F#
+Thinking I belonged there
+                  Am/E
+I figured it made sense
+              D
+Building me a fence
+
+              G
+Building me a home
+                D/F#
+Thinking I'd be strong there
+            Am/E
+But I was a fool
+               D
+Playing by the rules
+
+
+[Bridge]
+                     G
+The gods may throw a dice
+      B7               Em
+Their minds as cold as ice
+    E7/G#   Am
+And someone way down here
+              D
+Loses someone dear
+
 
 [Chorus]
-The winner takes it [C]all
-The loser's standing [G]small
-Beside the victory
-[Bb]That's her des[F]tiny
-[C]The winner takes it [G]all
-The loser has to [Am]fall
-It's simple and it's [F]plain
-Why should I com[G]plain
+                    G
+The winner takes it all
+    B7           Em
+The loser has to fall
+     E7/G#           Am
+It's simple and it's plain
+                D
+Why should I complain?
+
+
+[Verse]
+           G
+But tell me does she kiss
+               D/F#
+Like I used to kiss you?
+                 Am/E
+Does it feel the same
+                    D
+When she calls your name?
+
+              G
+Somewhere deep inside
+                D/F#
+You must know I miss you
+               Am/E
+But what can I say
+               D
+Rules must be obeyed
+
+
+[Bridge 2]
+           G
+The judges will decide
+    B7           Em
+The likes of me abide
+    E7/G#         Am
+Spectators of the show
+               D
+Always staying low
+
+
+[Bridge 3]
+                G
+The game is on again
+  B7         Em
+A lover or a friend
+  E7/G#          Am
+A big thing or a small
+                    D
+The winner takes it all
+
+
+[Verse]
+              G
+I don't wanna talk
+                D/F#
+If it makes you feel sad
+            Am/E
+And I understand
+                        D
+You've come to shake my hand
+
+       G
+I apologize
+                D/F#
+If it makes you feel bad
+             Am/E
+Seeing me so tense
+             D
+No self-confidence, but you see …Z
+
+
+[Outro]
+
+                   | G | G B7 | Em | Em E7/G# |
+The winner takes it all
+   [ E7/G# ]        | Am | % | D | % |
+The winner takes it all ...
+
+G          B7 Em        Em E/G#
+ So the winner takes it a -all
+Am            D
+ And the loser has to fall
+G           B7  Em       Em E/G#
+ Throw a di-ice, cold as ice
+Am             D
+ Way down here, someone dear
+G           B7  Em      Em  E/G#
+ Takes it a-all, has to fall
+Am                     D
+ It seems plain to me ...
+
+(fade out over last lines)
 
 ## Always - Bon Jovi
 
+Always Chords by Bon Jovi
+
+Tuning: E A D G B E Key: E Capo: No capo
+
 [Intro]
-E  A  C#m  B  A
+
+| E      | A     |
+| C#m B  | A     | A     |
+
 
 [Verse 1]
-[C#m]This Romeo is bleeding
-[B]But you can't see his blood
-[A]It's nothing but some feelings
-[F#m]That this old dog [B]kicked up
-[C#m]It's been raining since you left me
-[B]Now I'm drowning in the flood
-[A]You see I've always been a fighter
-[F#m]But without you [B]I give up
 
-[Pre-Chorus]
-[C#m]Now I can't sing a love song
-[B]Like the way it's meant to be
-[A]Well, I guess I'm not that good anymore
-[B]But baby, that's just [A]me [B]
+ C#m
+   This Romeo is bleeding
+ B
+   but you can't see his blood
+ A
+   It's nothing but some feelings
+          G#m               B
+that this old dog kicked up
+
+ C#m
+   It's been raining since you left me
+        B
+now I'm drowning in the flood
+ A
+   You see I've always been a fighter
+        G#m            A B
+but without you I give up
+
+
+[Pre-chorus 1]
+
+ C#m
+   Now I can't sing a love song
+         B
+like the way it's meant to be
+        A
+Well, I guess I'm not that good anymore
+    B                 A B
+but baby, that's just me
+
 
 [Chorus]
-[E]Yeah, [B]I will love you, baby
-[A]Al[C#m]ways [B]
-And [E]I'll be there [B]forever and a [A]day
-Al[C#m]ways [B]
-[E]I'll be there till the stars don't shine
-[B]Till the heavens burst and the words don't rhyme
-[A]I know when I die, you'll be on my mind
-[B]And I'll love you [A]al[B]ways
+
+      E       B          A
+Yeah, I will love you, baby
+ C#m  B
+Al - ways
+    E                B           A
+And I'll be there forever and a day
+ C#m  B
+Al - ways
+ E
+I'll be there till the stars don't shine
+         B
+till the heavens burst and the words don't rhyme
+       A
+I know when I die, you'll be on my mind
+         B
+and I'll love you
+ A  B  C#m
+Al - ways
+
 
 [Verse 2]
-[C#m]Now your pictures that you left behind
-[B]Are just memories of a different life
-[A]Some that made us laugh, some that made us cry
-[F#m]One that made you [B]have to say goodbye
-[C#m]What I'd give to run my fingers through your hair
-[B]To touch your lips, to hold you near
-[A]When you say your prayers, try to understand
-[F#m]I've made mistakes, [B]I'm just a man
 
-[Pre-Chorus]
-[C#m]When he holds you close, when he pulls you near
-[B]When he says the words you've been needing to hear
-[A]I'll wish I was him, 'cause those words are mine
-[B]To say to you till the [A]end of [B]time
+         C#m
+Now your pictures that you left behind
+         B
+are just memories of a different life
+          A
+Some that made us laugh, some that made us cry
+         G#m                       B
+One that made you have to say goodbye
+
+         C#m
+What I'd give to run my fingers through your hair,
+   B
+to touch your lips, to hold you near
+         A
+When you say your prayers try to understand
+     G#m                A      B
+I've made mistakes, I'm just a man
+
+
+[Pre-chorus 2]
+
+        C#m
+When he holds you close, when he pulls you near
+        B
+when he says the words you've been needing to hear
+          A
+I'll wish I was him 'cause those words are mine
+   B                   A      B
+to say to you till the end of time
+
 
 [Chorus]
-[E]Yeah, [B]I will love you, baby
-[A]Al[C#m]ways [B]
-And [E]I'll be there [B]forever and a [A]day
-Al[C#m]ways [B]
-[E]I'll be there till the stars don't shine
-[B]Till the heavens burst and the words don't rhyme
-[A]I know when I die, you'll be on my mind
-[B]And I'll love you [A]al[B]ways
+
+    E       B          A
+And I will love you, baby
+C#m  B
+Al - ways
+    E                B           A
+And I'll be there forever and a day
+C#m  B
+Al - ways
+
+
+[Bridge]
+
+D                    G
+  If you told me to cry for you
+A
+  I could
+D                    G          A
+  If you told me to die for you
+    Bm
+I would
+       A           G
+Take a look at my face
+                         A
+There's no price I won't pay
+   A
+to say these words to you
+
+
+[Solo]
+
+| E      | B      | F#m    | C#m B   |
+| E      | B/F#   | A      | B   A B
+
+
+[Pre-chorus]
+
+            A
+Well, there ain't no luck in these loaded dice
+    B
+But baby if you give me just one more try
+       A
+we can pack up our old dreams and our old lives
+      B
+We'll find a place where the sun still shines
+
+
+[Chorus]
+
+      E       B          A
+Yeah, I will love you, baby
+C#m  B
+Al - ways
+    E                B           A
+And I'll be there forever and a day
+C#m  B
+Al - ways
+E
+I'll be there till the stars don't shine
+         B
+till the heavens burst and the words don't rhyme
+       A
+I know when I die, you'll be on my mind
+         B
+and I'll love you
+A  B  E
+Al - ways
+
+
+[Outro/Solo]
+
+(E)    B
+
+  C#m B  A
+Always
+
+E     B
+
+C#m B  A
+
+E     B
+
+C#m B  A
+
+E     B
+
+C#m B  A
+
+(fade out)
 
 ## Wild World - Cat Stevens
 
+Wild World Chords by Mr. Big
+
+Tuning: E A D G B E Capo: No capo
+
+Transcription: VARGA ADRIAN
+Made in: Belgrade
+Music: Mr. Big - Wild World
+
+Chords:
+
+ G7        xx0031
+ Fmaj7     x03210
+ Asus4     x02230
+A (barre) 577655
+
+
 [Intro]
-Am  D7  G  Cmaj7  F  Dm  E
+
+ Dm     G7     C    Fmaj7    Bb     Gm     A  Asus4  A
+Lalalalalalalalalalalalalalalalalalalalalalalalalala
+
 
 [Verse 1]
-[Am]Now that I've lost every[D7]thing to you
-[G]You say you wanna start some[Cmaj7]thing new
-And it's [F]breaking my heart, you're [Dm]leaving
-Baby, I'm [E]grieving
-[Am]But if you wanna leave, [D7]take good care
-[G]Hope you have a lot of [Cmaj7]nice things to wear
-But then a [F]lot of nice things turn [Dm]bad out [E7]there
+
+ Dm             G7                  C
+Now that I've lost everything to you
+            Fmaj7                   Bb
+You say you want to start something new
+         Gm                         A
+And it's breaking my heart you're leaving
+ A       Asus4 A
+Baby I'm grieving
+ Dm                 G7              C
+But if you want to leave take good care
+                Fmaj7                 Bb
+Hope you have a lot of nice things to wear
+               Gm                      A       C
+There's been a lot of nice things turn bad out there
+
+
+[Instrumental]
+e|-8-8-8---6-6-6---5-5-5---3-3-3-3-|
+B|-8-8-8---6-6-6---5-5-5---3-3-3-3-|
+G|---------------------------------|
+D|---------------------------------|
+A|---------------------------------|
+E|---------------------------------|
+
 
 [Chorus]
-[C]Oh, baby, baby, it's a [G]wild [F]world
-[G]It's hard to get by just [F]upon a [C]smile
-[C]Oh, baby, baby, it's a [G]wild [F]world
-[G]I'll always remember you [F]like a [C]child, girl
+
+ F     C                 Bb         (mini-solo 1)
+  Ooh baby baby, it's a wild world
+ C                  Bb             F     (mini-solo 2)
+  It's hard to get by just upon a smile
+ F     C                 Bb         (mini-solo 1)
+  Ooh baby baby, it's a wild world
+ C                Bb               F           G A (mini-solo 3)
+  I'll always remember you like a child, girl
+
 
 [Verse 2]
-[Am]You know I've seen a lot of [D7]what the world can do
-[G]And it's breaking my heart in [Cmaj7]two
-But it's [F]sad, sad, sad
-And it's [Dm]got to be [E]bad
-[Am]But if you wanna [D7]leave, take good care
-[G]Hope you make a lot of [Cmaj7]nice friends out there
-But just re[F]member there's a lot of [Dm]bad out [E7]there
+
+ Dm                   G7                        C
+You know I've seen a lot of what the world can do
+         Fmaj7                Bb
+And it's breaking my heart in two
+       Gm                    A
+'Cos I never want to see you sad girl
+ A          Asus4 A
+Don't be a bad girl
+ Dm                 G7              C
+But if you want to leave take good care
+                  Fmaj7                   Bb
+I hope you make a lot of nice friends out there
+       Gm                          A     C
+Just remember there's a lot of bad and beware  (same like first verse)
+
 
 [Chorus]
-[C]Oh, baby, baby, it's a [G]wild [F]world
-[G]It's hard to get by just [F]upon a [C]smile
-[C]Oh, baby, baby, it's a [G]wild [F]world
-[G]I'll always remember you [F]like a [C]child, girl
+
+ F     C                 Bb         (mini-solo 1)
+  Ooh baby baby, it's a wild world
+ C                  Bb             F     (mini-solo 2)
+  It's hard to get by just upon a smile
+ F     C                 Bb         (mini-solo 1)
+  Ooh baby baby, it's a wild world
+    C              Bb               F           G A (mini-solo 3)
+And I'll always remember you like a child, girl
+
+
+[Instrumental]
+
+Dm     G7     C    Fmaj7    Bb     Gm    A
+Lalalalalalalalalalalalalalalalalalalalalalalalalala
+
+
+[Verse 3]
+
+A      Asus4 A
+Baby I love you
+Dm                 G7              C
+But if you want to leave take good care
+                  Fmaj7                   Bb
+I hope you make a lot of nice friends out there
+       Gm                          A     C
+Just remember there's a lot of bad and beware  (same like first verse)
+
+
+[Chorus]
+
+F     C                 Bb         (mini-solo 1)
+  Ooh baby baby, it's a wild world
+C                  Bb             F     (mini-solo 2)
+  It's hard to get by just upon a smile
+F     C                 Bb         (mini-solo 1)
+  Ooh baby baby, it's a wild world
+    C              Bb               F          (mini-solo 2*)
+And I'll always remember you like a child, girl
+
+F     C                 Bb         (mini-solo 1)
+  Ooh baby baby, it's a wild world
+C                  Bb             F     (mini-solo 2)
+  It's hard to get by just upon a smile
+F     C                 Bb         (mini-solo 1)
+  Ooh baby baby, it's a wild world
+    C              Bb               F
+And I'll always remember you like a child, girl
+
+
+[Mini-solo 1]
+
+e|-1-0---------------------|
+B|-----3-1-----------------|
+G|---------3-2-0-----------|
+D|---------------3---------|
+A|-----------------3-------|
+E|-------------------------|
+
+
+[Mini-solo 2]
+
+e|-------------------------|  2* = with small changes
+B|-------------------------|
+G|-------------------------|
+D|-------3-3-3-------------|
+A|-3-3-5-------5-3---------|
+E|-----------------1-------|
+
+
+[Mini-solo 3]
+
+e|---------------5--------|
+B|-------3-----5----------|
+G|-----3-----6------------|
+D|---5-----7--------------|
+A|-5----------------------|
+E|------------------------|
 
 ## To Be with You - Mr. Big
 
