@@ -6354,62 +6354,98 @@ Why can't I turn off the radio
 
 ## The Girl from Ipanema - Stan Getz & João Gilberto
 
-[Intro]
-Fmaj7  G7  Gm7  F#7
+The Girl from Ipanema Chords by Stan Getz & João Gilberto
 
-[Verse 1]
-[Fmaj7]Tall and tan and young and [G7]lovely
-The girl from Ipane[Gm7]ma goes walking
-And [F#7]when she passes, each one she passes goes [Fmaj7]"aah"
+Tuning: E A D G B E Capo: No capo
 
-[Verse 2]
-[Fmaj7]When she walks, she's like a [G7]samba
-That swings so cool and sways so [Gm7]gently
-That [F#7]when she passes, each one she passes goes [Fmaj7]"aah"
+[Verse]
+ FM7
+Tall and tan and young and lovely,
+    G7
+the girl from Ipanema goes walking
+    Gm7                   Eaug                    FM7   F#7
+and when she passes, each one she passes goes...'aaaah.'
+ FM7
+When she walks, she's like a Samba
+     G7
+that swings so cool and sways so gentle,
+     Gm7                   F#7                    FM7
+that when she passes, each one she passes goes...'aaaah.'
 
-[Bridge]
-[F#m7]Oh, but I watch her so [B7]sadly
-[F#m7]How can I tell her I [B7]love her
-[F#m7]Yes, I would give my heart [B7]gladly
-[Am7]But each day when she walks to the [D7]sea
-She [Gm7]looks straight ahead, not at [C7]me
-
-[Verse 3]
-[Fmaj7]Tall and tan and young and [G7]lovely
-The girl from Ipane[Gm7]ma goes walking
-And [F#7]when she passes, I smile, but she doesn't see [Fmaj7]me
+[Chorus]
+ F#maj7                 B9
+Oh, but I watch her so sadly,
+ F#m7                 D9
+how can I tell her I love her?
+ Gm                         Eb9
+Yes, I would give my heart gladly...
+         Am7                        Dm7b5
+But each day, when she walks to the sea,
+    Gm7                          F#
+she looks straight ahead, not at me.
+ FM7
+Tall, and tan, and young, and lovely,
+    G7
+the girl from Ipanema goes walking,
+    Gm7                F#7                     FM7
+and when she passes, I smile...but she doesn't see.
+ F#7                              FM7  F#7
+No, she doesn't see, she doesn't see.
+                 FM7
+She just doesn't see.
 
 ## Autumn Leaves - Nat King Cole
 
-[Intro]
-Am7b5  D7  Gm7  Cm7  F7  Bbmaj7  Ebmaj7
+Autumn Leaves Chords by Nat King Cole
 
-[Verse 1]
-[Am7b5]The falling leaves [D7]drift by the [Gm7]window
-[Cm7]The autumn [F7]leaves of red and [Bbmaj7]gold
-[Ebmaj7]I see your lips, the [Am7b5]summer [D7]kisses
-[Gm7]The sunburned [C7]hands I used to [Fm7]hold [Bb7]
+Tuning: E A D G B E Capo: No capo
 
-[Verse 2]
-[Ebmaj7]Since you went a[Am7b5]way the [D7]days grow [Gm7]long
-[Cm7]And soon I'll [F7]hear old winter's [Bbmaj7]song
-[Ebmaj7]But I miss you [Am7b5]most of [D7]all, my [Gm7]darling
-[Cm7]When autumn [F7]leaves start to [Bb7]fall
+[Verse]
+                Gm7 C7b9            FM7
+The falling leaves      drift by my window
+ BbM7            Em7b5  A7           Dm7
+     The autumn leaves   of red and gold
 
-[Bridge]
-[Ebmaj7]Since you went a[Am7b5]way the [D7]days grow [Gm7]long
-[Cm7]And soon I'll [F7]hear old winter's [Bbmaj7]song
-[Ebmaj7]But I miss you [Am7b5]most of [D7]all, my [Gm7]darling
-[Cm7]When autumn [F7]leaves start to [Bbmaj7]fall
+           Gm7  C7b9            FM7
+I see your lips,     the summer kisses
+ BbM7              Em7b5 A7           Dm7
+     The sunburnt hands    I used to hold
+
+[Chorus]
+          Em7b5     A7                  Dm7
+Since you went away     the days   grow long
+              C7                     FM7   BbM7
+And soon I'll hear      old winter's song
+      Em7b5               C#dim7
+But I miss  you   most of all
+   Dm
+my darling,
+            Em7b5    A7b9           Dm
+When Autumn leaves         start to fall
+
+[Solo over Verse chords]
+ Gm7 C7b9 FM7 BbM7 Em7b5 A7 Dm7   x2
+
+[Chorus]
+          Em7b5     A7                  Dm7
+Since you went away     the days   grow long
+              C7                     FM7   BbM7
+And soon I'll hear      old winter's song
+      Em7b5               C#dim7
+But I miss  you   most of all
+   Dm
+my darling,
+            Em7b5    A7b9           Dm
+When Autumn leaves         start to fall
 
 ## Sway - Dean Martin
 
-Sway: Dean Martin.
-#6 in UK and #15 in USA in 1954.
+Sway Chords by Dean Martin
 
-(orig. key. Check it out on YouTube.)
+Tuning: E A D G B E Capo: No capo
 
 [Verse 1]
+
  Dm                   A
 When marimba rhythms start to play,
  A7             Dm
@@ -6420,6 +6456,7 @@ Like a lazy ocean hugs the shore,
 Hold me close, sway me more.
 
 [Verse 2]
+
  Dm                    A
 Like a flower bending in the breeze,
  A7            Dm
@@ -6430,6 +6467,7 @@ When we dance you have a way with me,
 Stay with me, sway with me.
 
 [Chorus]
+
                   C
 Other dancers may be on the floor,
                       F
@@ -6440,6 +6478,7 @@ Only you have the magic technique,
 When we sway, I go weak.
 
 [Verse 3]
+
 N.C.                     A
 I can hear the sounds of violins,
  A7           Dm
@@ -6450,6 +6489,7 @@ Make me thrill as only you know how,
 Sway me smooth, sway me now.
 
 [Chorus]
+
                   C
 Other dancers may be on the floor,
                       F
@@ -6460,6 +6500,7 @@ Only you have the magic technique,
 When we sway, I go weak
 
 [Verse 4]
+
 N.C.                     A
 I can hear the sounds of violins,
  A7           Dm
@@ -6470,10 +6511,15 @@ Make me thrill as only you know how,
 Sway me smooth, sway me now.
 
 [Outro]
+
  A             A7              Dm
 You know how..sway me smooth..sway me now (x2)(fade)
 
 ## Home - Michael Bublé
+
+Home Chords by Michael Bublé
+
+Tuning: E A D G B E Key: G Capo: No capo
 
 [Intro]
  G  D/F#  Em  D  Cmaj7 D G  D
@@ -6599,110 +6645,260 @@ I'm coming back home
 
 ## Haven't Met You Yet - Michael Bublé
 
+Haven't Met You Yet Chords by Michael Bublé
+
+Tuning: E A D G B E Capo: 1st fret
+
+Capo 1
+
 [Intro]
-C  G  Am  F
 
-[Verse 1]
-[C]I'm not surprised, not every[G]thing lasts
-I've broken my [Am]heart so many times, I stopped [F]keeping track
-[C]Talk myself in, I [G]talk myself out
-I [Am]get all worked up, then I [F]let myself down
-[C]I tried so very [G]hard not to lose it
-[Am]I came up with a [F]million excuses
-[Dm]I thought, I thought of [G]every possibility
+ C   F    Dm7    Am G    x2
 
-[Verse 2]
-And [C]I know someday that it'll [G]all turn out
-You'll [Am]make me work so we can [F]work to work it out
-[C]And I promise you kid, [G]I'll give so much more than I [Am]get
-I [F]just haven't met you [C]yet
+[Verse]
+
+ C          F
+I'm Not Surprised
+               Dm7
+Not Everything Lasts
+               Am            G
+I've Broken My Heart So Many Times,
+               C
+I Stop Keeping Track
+            F
+Talk Myself In
+              Dm7
+I Talk Myself Out
+                 Am
+I Get All Worked Up
+           G          Dm7
+And Then I Let Myself Down
+
+[Pre-Chorus]
+
+                Em
+I Tried So Very Hard Not To Lose It
+ Dm7              G
+I Came Up With A Million Excuses
+ Dm7         Em                        F    G
+I Thought I Thought Of Every Possibility
 
 [Chorus]
-[C]I just haven't met you [G]yet
-[Am]I just haven't met you [F]yet
-[C]I just haven't met you [G]yet
-[Am]I just haven't met you [F]yet
+
+               Dm7            G        C
+And I Know Someday That It'll All Turn Out
+               Dm7            G               Am
+You'll Make Me Work So We Can Work To Work It Out
+      Dm7         G             Am           Em          F
+And I Promise You Kid That I'll Give So Much More Than I Get
+  G                    C
+I Just Haven't Met You Yet
+
+Mmmmm ....
+
+[Verse]
+
+ C               F
+I Might Have To Wait
+                Dm7
+I'll Never Give Up
+                  Am
+I Guess It's Half Timing
+        G            C
+And The Other Half's Luck
+             F
+Wherever You Are
+              Dm7
+Whenever It's Right
+                Am          G       C
+You Come Out Of Nowhere And Into My Life
+
+[Pre-Chorus]
+
+      Dm7                     Em
+And I Know That We Can Be So Amazing
+    Dm7                     G
+And Baby Your Love Is Gonna Change Me
+ Dm7           Em                 F
+I Thought I Thought Of Every Possibility
+ G
+Mmmmm ......
+
+[Chorus]
+
+  G  Dm7       G                         C
+And Somehow I Know That It Will All Turn Out
+                   Dm7            G               Am
+And You'll Make Me Work So We Can Work To Work It Out
+      Dm7         G        Am           Em          F
+And I Promise You Kid I'll Give So Much More Than I Get
+  G                    C
+I Just Haven't Met You Yet
+
+[Bridge]
+
+Am   Em        G
+They Say All's Fair
+   D        F
+In Love And War
+      Em
+But I Won't Need To Fight It
+      F
+We'll Get It Right, and
+      G
+We'll Be United
+
+[Instrumental]
+
+G   A   D   G   A   Bm
+G   F#  Bm  A   G   A
+
+[Pre-Chorus]
+
+                       Em      F#m
+And I Know That We Can Be So Amazing
+    Em            A
+And Being in Your Life is Gonna Change Me
+Em            F#m                       G
+And Now I Can See Every Single Possibility
+A
+Mmmm .....
+
+[Chorus]
+
+              Bm         A        D
+And Someday I Know It'll All Turn Out
+G        A               Bm
+And I'll Work To Work It Out
+G           F#       Bm   A           G
+Promise You Kid I'll Give More Than I Get
+                             A
+Than I Get Than I Get Than I Get
+
+[Chorus]
+
+       G          A        D
+Oh You Know It'll All Turn Out
+                   G              A               Bm
+And You'll Make Me Work So We Can Work To Work It Out
+      G           F#     Bm           A           G
+And I Promise You Kid To Give So Much More Than I Get
+       A                    D
+Yeah I Just Haven't Met You Yet
+
+[Interlude]
+
+D  (x18)
+G  (x2)
+Em (x2)
+(repeat to fade, over Outro)
+
+[Outro]
+
+  Bm           A       D
+I Just Haven't Met You Yet
+   G
+Oh Promise You Kid
+   Em                       Bm   A
+To Give So Much More Than I Get
+       D              G         Em
+I Said Love Love Love Love
+Love Love Love Love
+        Bm        A       D
+I Just Haven't Met You Yet
+D         G          Em
+Love Love Love Love
+        Bm          A        D
+I Just Haven't Met You Yet
 
 ## Here Comes the Sun - The Beatles
 
-[Intro]
+Here Comes the Sun Chords by The Beatles
 
-| D | % | G | A7 |
-| D | % | G | A7 |
+Tuning: E A D G B E Key: A Capo: 7th fret
+
+Capo 7th Fret
+
+[Intro]
+ D     D     G     A7     x2
 
 [Chorus]
+ D       Dsus2 D
+  Here comes the sun
+ G                E7
+  Here comes the sun
+          D     Dsus2 D
+And I say  it's all   right
 
- D                  Gmaj7 *          E7
-Here comes the sun. Here comes the sun.
-          D               | G6  Dadd9  G6 | Dadd9  A7 |
-And I say "It's alright."
+ Bmadd11 Asus4 G6 Asus4 A7
 
 [Verse 1]
+ D       Dsus2 D                 G                  A7     A7sus4
+ Little dar - ling, it's been a long, cold, lonely winter
+ D       Dsus2 D                 G                       A7   A7sus4
+ Little dar - ling, it feels like years since it's been here
 
- D                           G6                A7
-Little darling, it's been a long, cold lonely winter
- D                             Gmaj7                 A7     A7sus
-Little darling, it feels like years since it's been here.
+[Chorus 2]
+ D       Dsus2 D
+  Here comes the sun
+ G                E7
+  Here comes the sun
+          D     Dsus2 D
+And I say  it's all   right
 
-[Chorus]
-
- D                  Gmaj7 *          E7
-Here comes the sun. Here comes the sun.
-          D               | G6  Dadd9  G6 | Dadd9  A7 |
-And I say "It's alright."
+ Bmadd11 Asus4 G6 Asus4 A7 D A7
 
 [Verse 2]
+ D       Dsus2 D                   G                  A7   A7sus4
+ Little dar - ling, the smile's returning to their faces
+ D       Dsus2 D                   G                      A7  A7sus4
+ Little dar - ling, it seems like years since it's been here
 
- D                           G6                A7
-Little darling, the smiles returning to their faces.
- D                             Gmaj7                 A7     A7sus
-Little darling, it seems like years since it's been here.
+[Chorus 3]
+ D       Dsus2 D
+  Here comes the sun
+ G                E7
+  Here comes the sun
+          D     Dsus2 D
+And I say  it's all   right
 
-[Chorus]
+ Bmadd11 Asus4 G6 Asus4 A7 D A7
 
- D                  Gmaj7 *          E7
-Here comes the sun. Here comes the sun.
-          D               | G6  Dadd9  G6 | Dadd9  A7 |
-And I say "It's alright."
+[Bridge]
+ F C G/B G D A7
+ F C G/B G D A7 x5
+Sun, sun, sun, here it comes
 
-[Middle Section]
-
- F C G  D  A7
-
- F     C     G            D      A7
-Sun,  sun,  sun, here it comes.
- F     C     G            D      A7
-Sun,  sun,  sun, here it comes.
- F     C     G            D      A7
-Sun,  sun,  sun, here it comes.
- F     C     G            D      A7
-Sun,  sun,  sun, here it comes.
- F     C     G            D      A7
-Sun,  sun,  sun, here it comes.
- A7    A7sus   A7   A7
+ A7 A7sus4 A7 A7sus4 A
 
 [Verse 3]
+ D       Dsus2 D                 G                A7  A7sus4
+ Little dar - ling, I feel that ice is slowly melting
+ D       Dsus2 D                   G                       A7  A7sus4
+ Little dar - ling, it seems like years since it's been clear
 
- D                           G6            A7
-Little darling, I feel that ice is slowly melting.
- D                             Gmaj7                 A7     A7sus
-Little darling, it seems like years since it's been clear.
+[Chorus 4]
+ D       Dsus2 D
+  Here comes the sun
+ G                E7
+  Here comes the sun
+          D     Dsus2 D
+And I say  it's all   right
 
-[Chorus]
+ Bmadd11 Asus4 G6 Asus4 A7
 
- D                  Gmaj7 *          E7
-Here comes the sun. Here comes the sun.
-          D               | G6  Dadd9  G6 | Dadd9  A7 |
-And I say "It's alright."
+[Chorus 5]
+ D      Dsus2 D
+  Here comes the sun
+ G                E7
+  Here comes the sun
+            D   Dsus2 D
+  It's alright
 
-[Chorus]
+ Bmadd11 Asus4 G6 Asus4 A7
 
- D                  Gmaj7 *          E7
-Here comes the sun. Here comes the sun.
-          D               | G6  Dadd9  G6 | Dadd9  A7 |
-And I say "It's alright."
- D               | G6  Dadd9  G6 | Dadd9  A7 | F C G  D
- "It's alright."
+ D      Dsus2 D
+  It's all   right
 
 ## Let It Be - The Beatles
 
