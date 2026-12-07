@@ -312,6 +312,14 @@ body[data-view="home"] .dock { display: none; }
   color: var(--ink-soft);
 }
 
+.home-subtitle {
+  margin: 4px 0 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.005em;
+  color: var(--ink-soft);
+}
+
 .search-row {
   display: flex;
   align-items: center;
