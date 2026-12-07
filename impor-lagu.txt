@@ -3356,173 +3356,382 @@ Intro to chorus
 
 ## Fix You - Coldplay
 
-Capo di fret 3 (bunyi aslinya Eb)
+Fix You - Coldplay
+
+Tuning: E A D G B E
+Capo: 3rd fret
 
 [Intro]
-C  G  Am  F
+ C Cmaj7 Am C/G
 
 [Verse 1]
-[C]When you try your best, but you [G]don't succeed
-[Am]When you get what you want, but [F]not what you need
-[C]When you feel so tired, but you [G]can't sleep
-[Am]Stuck in re[F]verse
+         C                      Cmaj7     Am     C/G
+When you try your best, but you don't succeed
+         C                      Cmaj7         Am     C/G
+When you get what you want, but not what you need
+         C                  Cmaj7        Am     C/G
+When you feel so tired, but you can't sleep
+ C            Cmaj7 Am    C/G
+Stuck in re - ver - se.
 
 [Verse 2]
-[C]And the tears come streaming [G]down your face
-[Am]When you lose something you [F]cannot replace
-[C]When you love someone, but it [G]goes to waste
-[Am]Could it be [F]worse
+         C                    Cmaj7       Am    C/G
+When the tears come streaming down your face
+         C                  Cmaj7      Am    C/G
+When you lose something you can't replace
+         C                    Cmaj7      Am    C/G
+When you love someone, but it goes to waste
+         C           Cmaj7  Am   C/G   F
+Could it be  wo - rse?
 
 [Chorus]
-[F]Lights will [C]guide you [G]home
-And [F]ignite your [C]bones
-And [G]I will try to [F]fix you [C] [G]
+ F           C     G            F
+Lights will gu - ide you home
+ F    C    G          F
+And ig - nite your bones
+    F   C   G
+And I will try to fix you
+
+[Instrumental]
+ C Cmaj7 Am C/G
+ C Cmaj7 Am C/G
+
+[Verse 3]
+    C                Cmaj7      Am   C/G
+And high up above or down below
+            C              Cmaj7     Am   C/G
+When you're too in love to let it go
+       C               Cmaj7        Am   C/G
+If you never try, you'll never know
+                C   Cmaj7   Am   C/G   F
+Just what you're wor - th
+
+[Chorus]
+ F           C     G            F
+Lights will gu - ide you home
+ F    C    G          F
+And ig - nite your bones
+    F   C   G
+And I will try to fix you
+
+[Instrumental]
+ C C/G  C  C/G  G *
+ C C/G  C  C/G  G *
+ C C/G  C  C/G  G *
+ C C/G  C  C/G  G *
 
 [Bridge]
-[F]Tears stream [C]down your [G]face
-When you lose something you cannot [F]replace
-Tears stream [C]down your [G]face
-And I [F] [C] [G]
+ C             Fmaj7
+Tears stream,    down your face
+ C                                     G *
+When you lose something you cannot replace
+ C             Fmaj7
+Tears stream down your face
+
+ C       G *
+And I
+ C             Fmaj7
+Tears stream,    down your face
+ C                                     G *
+I promise you that I'll learn from my mistakes
+ C             Fmaj7
+Tears stream down your face
+ C         G *
+And I
+
+[Final Chorus]
+    F                    G
+Lights will gu - ide you home
+     F            G
+And ig - nite your bones
+     F              G        C
+And I will try to fix you
 
 ## I'm Yours - Jason Mraz
 
-[Intro]
-B  F#  G#m  E
+I'm Yours - Jason Mraz
 
-[Verse 1]
-[B]Well, you done done me and you bet I felt it
-[F#]I tried to be chill but you're so hot that I melted
-[G#m]I fell right through the cracks
-And [E]now I'm trying to get back
-[B]Before the cool done run out
-I'll be [F#]giving it my bestest
-And [G#m]nothing's gonna stop me but divine intervention
-[E]I reckon it's again my turn to win some or learn some
-
-[Chorus]
-But [B]I won't hesitate no [F#]more, no more
-It [G#m]cannot wait, I'm [E]yours
-[B]I won't hesitate no [F#]more, no more
-It [G#m]cannot wait, I'm [E]yours
-
-[Verse 2]
-[B]Well, open up your mind and see like me
-[F#]Open up your plans and damn you're free
-[G#m]Look into your heart and you'll find love, love, love, love
-[E]Listen to the music of the moment, people dance and sing
-We're [B]just one big family
-And [F#]it's our god-forsaken right to be loved, loved, loved, loved, [G#m]loved
-
-[Chorus]
-So [B]I won't hesitate no [F#]more, no more
-It [G#m]cannot wait, I'm [E]yours
-[B]I won't hesitate no [F#]more, no more
-It [G#m]cannot wait, I'm [E]yours
-
-## La Vie en Rose - Edith Piaf
+Tuning: Eb Ab Db Gb Bb Eb (half step down)
+Key: B
+Capo: No capo
 
 [Intro]
-C  Cmaj7  Am  Dm  G
+ C   G   Am   F
 
 [Verse 1]
-[C]Des yeux qui font baisser les [Cmaj7]miens
-[Am]Un rire qui se perd sur sa [Dm]bouche [G]
-[C]Voilà le portrait sans re[Cmaj7]touche
-[Am]De l'homme auquel j'ap[Dm]partiens [G]
+      C
+Well, you done done me in, you bet I felt it.
+  G
+I tried to be chill, but you're so hot that I melted.
+  Am
+I fell right through the cracks.
+        F
+Now I'm trying to get back.
+
+           C
+Before the cool done run out, I'll be giving it my bestest,
+    G
+And nothing's gonna stop me but divine intervention.
+  Am
+I reckon it's again my turn
+   F
+To win some or learn some.
 
 [Chorus]
-[C]Quand il me prend dans ses [Cmaj7]bras
-Il me [Am]parle tout bas
-Je [Dm]vois la vie en [G]rose
-[C]Il est entré dans mon [Cmaj7]cœur
-Une [Am]part de bonheur
-Dont [F]je connais la cause
+    C           G                Am
+But I won't hesitate no more, no more.
+          F           C
+It cannot wait, I'm yours.
 
-[Bridge]
-[Dm]C'est lui pour moi, [C]moi pour lui dans la vie
-[Dm]Il me l'a dit, l'a [G]juré pour la vie
+       G
+Mm-mm, mm-mm, hmm-mm...
+ Am                      F
+Hey, hey-ey, hey, hey, hey...
 
 [Verse 2]
-[C]Et dès que je l'aper[Cmaj7]çois
-[Am]Alors je sens en moi
-Mon [Dm]cœur qui [G]bat [C]
+ C                                      G
+  Well, open up your mind and see like me.
+                                     Am
+Open up your plans and, damn, you're free.
+                                     F
+Look into your heart and you'll find love, love, love, love.
+
+ C                                                   G
+Listen to the music of the moment; people dance and sing.
+                       Am
+We're just one big family.
+                                      F
+And it's our god forsaken right to be loved,
+                     D7/F#
+Loved, loved, loved, loved.
 
 [Chorus]
-[C]Hold me close and hold me [Cmaj7]fast
-The [Am]magic spell you cast
-This [Dm]is La Vie en [G]rose
-[C]When you press me to your [Cmaj7]heart
-I'm [Am]in a world apart
-A [F]world where roses bloom
+   C           G                Am
+So I won't hesitate no more, no more.
+          F
+It cannot wait, I'm sure.
+           C             G
+There's no need to complicate.
+            Am
+Our time is short.
+            F
+This is our fate, I'm yours.
 
 [Bridge]
-[Dm]And when you speak, [C]angels sing from above
-[Dm]Every day words seem to [G]turn into love songs
+ C                 G/B                         Am                          G
+Do, do, do, do you, but do you, do you, do, do, but do you want to come on
+                 F
+Skooch on over closer, dear,
+                       D7/F#
+And I will nibble your ear.
+
+[Interlude]
+| C   G/B  | Am  G   | F       | D7/F#
 
 [Verse 3]
-[C]Give your heart and soul to [Cmaj7]me
-And [Am]life will always be
-La [Dm]vie en [G]rose [C]
+                   C
+I've been spending way too long checking my tongue in the mirror
+    G
+And bending over backwards just to try to see it clearer.
+    Am
+But my breath fogged up the glass,
+         F
+And so I drew a new face and I laughed.
+
+  C
+I guess what I'll be saying is there ain't no better reason
+   G
+To rid yourself of vanities and just go with the seasons.
+Am
+It's what we aim to do.
+    F
+Our name is our virtue.
+
+[Chorus]
+    C           G                Am
+But I won't hesitate no more, no more.
+          F
+It cannot wait, I'm yours.
+C                                      G
+  Well, open up your mind and see like me.
+                                     Am
+Open up your plans and, damn, you're free.
+                                         F
+Look into your heart and you'll find that the sky is yours.
+   C
+So please don't, please don't, please don't...
+           G
+There's no need to complicate.
+           Am
+'Cause our time is short.
+                              F           D7/F#
+This, oh this, oh this is our fate. I'm yours.
+
+[Outro]
+C   G   Am   F
+
+## La Vie en Rose - Louis Armstrong
+
+La Vie En Rose - Louis Armstrong
+
+Key: D
+Capo: No capo
+
+[Intro]
+ D  D
+
+[Verse 1]
+ D       D                 F#m7
+Hold me close and hold me fast,
+     F#m7            G
+This magic spell you cast,
+     G            Em7   A7
+This is La Vie En Rose
+ Em       Em             A7
+When you kiss me Heaven sighs,
+    A7                Em
+And though I close my eyes,
+  Em7           G      D    Em7    A7
+I see La Vie En Rose
+
+[Verse 2]
+ D        D                F#m7
+When you press me to your heart,
+    F#m7        Em
+I'm in a world apart,
+  Em                G      G
+A world where roses bloom
+
+ A7             A7            Em         D    D
+  And when you speak, angels sing from above
+ Em        Em            F#m7
+Every day words seem to      turn into love songs
+
+[Verse 3]
+ D         D                 F#m7
+Give your heart and soul to me,
+    F#m7             G
+And life will always be,
+ A7   Em7     D   F#m7   Em7    A7
+  La Vie En Rose
+
+ D         D                 F#m7
+Give your heart and soul to me,
+    F#m7             G
+And life will always be,
+ A7   Em     D    D
+  La Vie En Rose
+
+I played F#m7 as (x04222)
 
 ## Cheek to Cheek - Tony Bennett & Lady Gaga
 
+Cheek to Cheek - Ella Fitzgerald & Louis Armstrong
+
+Capo: No capo
+
 [Intro]
-C  Dm7  Em7  A7
+ A6   A  Edim  Bm7-5  E7     A6   A  Edim  Bm7-5
+Heaven,              I'm in Heaven,
+ E7      A          Amaj7  F#m   C#m7-5    F#7
+And my heart beats so that I can hardly speak;
+      D        D9     Cdim       Bm7-5    A   C#m7-5  F#7
+And I seem to find the hap - pi - ness I seek
+           D9       Cdim       E7      E7#9  E7   A    Edim  E7
+When we're out to - geth - er dancing, cheek to cheek.
 
-[Verse 1]
-[C]Heaven, [Dm7]I'm in heaven
-[Em7]And my heart beats so that [A7]I can hardly [Dm7]speak [G7]
-And I [C]seem to find the [A7]happiness I [Dm7]seek [G7]
-When we're [C]out to[F]gether [C]dancing [G7]cheek to [C]cheek
-
-[Verse 2]
-[C]Heaven, [Dm7]I'm in heaven
-[Em7]And the cares that hung around me [A7]through the week
-[Dm7]Seem to vanish like a [G7]gambler's lucky [Dm7]streak [G7]
-When we're [C]out to[F]gether [C]dancing [G7]cheek to [C]cheek
+[Verse]
+ A6   A  Edim  Bm7-5  E7     A6   A  Edim  Bm7-5
+Heaven,              I'm in Heaven,
+ E7       A         Amaj7  F#m     C#m7-5      F#7
+And the cares that hang around me through the week
+        D       D9    Cdim      Bm7-5    A   C#m7-5  F#7
+Seem to vanish like a gambler's lucky streak
+           D9       Cdim       E7      E7#9  E7   A
+When we're out to - geth - er dancing, cheek to cheek.
 
 [Bridge]
-[F]Oh, I love to climb a [Fm]mountain
-And [C]reach the highest peak
-[D7]But it doesn't thrill me [G7]half as much
-As [Dm7]dancing cheek to [G7]cheek
+ A7     D9      E7      A        A7       D9       E7        A   A7
+Oh! I love to climb a mountain,  and to reach the highest peak,
+       D9      E7        A       F#7      D9      E7        A
+But it doesn't thrill me half as much as dancing cheek to cheek.
+ A7     D9     E7      A      A7       D9   E7     A   A7
+Oh! I love to go out fishing    in a river or a creek,
+       D9      E7      A      F#7     D9      E7        A
+But I don't enjoy it half as much as dancing cheek to cheek.
+ Bbm7                       Gm7
+Dance with me -- I want my arm about you;
+     F#m7                           Fm7   E7
+The charm about you will carry me through to
 
-[Verse 3]
-[C]Heaven, [Dm7]I'm in heaven
-[Em7]And my heart beats so that [A7]I can hardly [Dm7]speak [G7]
-And I [C]seem to find the [A7]happiness I [Dm7]seek [G7]
-When we're [C]out to[F]gether [C]dancing [G7]cheek to [C]cheek
+[Verse]
+ A6   A  Edim  Bm7-5  E7     A6   A  Edim  Bm7-5
+Heaven,              I'm in Heaven,
+ E7      A 
 
 ## Dream a Little Dream of Me - Ella Fitzgerald
 
-[Intro]
-C  Am7  Dm7  G7
+Dream a Little Dream of Me - Ella Fitzgerald
 
-[Verse 1]
-[C]Stars shining bright a[D#dim7]bove you
-[Ab7]Night breezes seem to [G7]whisper "I love you"
-[C]Birds singing in the [B7]sycamore [A7]tree
-[Dm7]Dream a little dream of [C]me
+Capo: No capo
 
-[Verse 2]
-[C]Say nighty-night and [D#dim7]kiss me
-[Ab7]Just hold me tight and [G7]tell me you'll miss me
-[C]While I'm alone and [B7]blue as can [A7]be
-[Dm7]Dream a little dream of [C]me
+Dream a Little Dream of Me
+Music by Fabian Andre and Wilbur Schwandt
+Lyrics by Gus Kahn  (1931)
+
+[Verse]
+ C        B7             Ab    G
+   Stars shining bright above you
+ C        B7              A         A7
+   Night breezes seem to whisper I love you
+ Dm                       Fm
+    Birds singing in the sycamore tree
+ C              D9       G7
+Dream a little dream of me
+
+ C       B7                Ab   G
+    Say nighty- night and kiss me
+ C        B7                A              A7
+    Just hold me tight and tell me you'll miss me
+ Dm                     Fm
+    While I'm alone as blue as can be
+ C              Fm    G7  C      Eb7
+Dream a little dream of  me
 
 [Bridge]
-[F]Stars fading but I [Fm]linger on, dear
-[C]Still craving your kiss
-[D7]I'm longing to [Dm7]linger till dawn, dear
-[G7]Just saying this
+ Ab        Fm        Bbm7    Eb7
+    Stars fading but I linger on dear
+ Ab        Fm        Bbm7    Eb7
+  Still craving your kiss
+ Ab        Fm        Bbm7    Eb7
+   I'm longing to linger til dawn dear
+ Ab      Fm     G7
+   Just saying this
 
-[Verse 3]
-[C]Sweet dreams till sunbeams [D#dim7]find you
-[Ab7]Sweet dreams that leave all [G7]worries behind you
-[C]But in your dreams what[B7]ever they [A7]be
-[Dm7]Dream a little dream of [C]me
+ C        B7                  Ab7   G7
+   Sweet dreams til sunbeams find  you
+ C        B7                    A         A7
+   Sweet dreams that leave all worries behind you
+ Dm                         Fm
+    And in your dreams whatever they be
+ C              Fm    G7   C
+Dream a little dream of   me
+
+[Instrumental]
+ C  /  B7  /  Ab7  /  G7  /
+ C  /  B7  /  A  /   A7  /
+ Dm  /  /  /  Fm  /  /  /
+ C  /  Fm  G7  C  /  Eb7  /
+
+Repeat bridge and 3rd verse
 
 ## Yesterday - The Beatles
+
+Yesterday - The Beatles
+
+Tuning: E A D G B E
+Key: F
+Capo: No capo
 
 Chords in the original key of F. McCartney plays it in G but uses
 a guitar that is tuned down one full step (D-G-C-F-A-d), that's
@@ -3563,9 +3772,17 @@ Yesterday, love was such an easy game to play
  Em7 A7   Dm  Dm/C  Bb           Gm       C     F
 I   said something wrong, now I long for yesterday
 
+[Verse]
+ F        Em7        A7           Dm           Dm/C
+Yesterday, love was such an easy game to play
+ Bb     C7              F          F/E Dm  G7       Bb F F
+ Now I need a place to hide away, oh  I believe in yesterday
+
 [Outro]
  F     G/F   Bb F  F
 Mm mm mm mm mm mm mmmmmmmmm
+xx321x
+     xx300x
 
 ## Blackbird - The Beatles
 
