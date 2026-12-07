@@ -220,7 +220,7 @@ body {
 .segmented {
   position: relative;
   display: flex;
-  width: 14.25rem;
+  width: 19rem;
   padding: 3px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--ink) 7%, transparent);
@@ -232,7 +232,7 @@ body {
   z-index: 0;
   top: 3px;
   left: 3px;
-  width: calc((100% - 6px) / 3);
+  width: calc((100% - 6px) / 4);
   height: calc(100% - 6px);
   border-radius: 999px;
   background: var(--surface-solid);
@@ -261,6 +261,7 @@ body {
 }
 
 .segment[aria-selected="true"] { color: var(--ink); }
+.segment[aria-pressed="true"] { color: var(--accent); font-weight: 700; }
 .segment:active { opacity: 0.6; }
 .segment:focus-visible {
   outline: 2px solid var(--accent);
@@ -718,6 +719,9 @@ body[data-view="home"] .dock { display: none; }
 }
 .chord:empty { display: none; }
 
+body[data-chordless="true"] .chord,
+body[data-chordless="true"] .chord-row { display: none; }
+
 /* Mode reharm: akor sisipan (passing) dibuat redup dan miring, substitusi hanya miring. */
 .chord-add { color: var(--ink-soft); font-style: italic; font-weight: 560; }
 .chord-sub { font-style: italic; }
@@ -1096,7 +1100,7 @@ body[data-mode="edit"] .dock {
   .control { gap: 4px; }
   .transpose-value { min-width: 1.9rem; font-size: 0.88rem; }
   .brand-word { display: none; }
-  .segmented { width: 12.4rem; }
+  .segmented { width: 16.5rem; }
   .segment { font-size: 0.74rem; }
   .bar-right { gap: 8px; }
 

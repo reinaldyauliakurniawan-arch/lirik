@@ -14,6 +14,7 @@
     tabRead: document.getElementById('tab-read'),
     tabReharm: document.getElementById('tab-reharm'),
     tabEdit: document.getElementById('tab-edit'),
+    chordless: document.getElementById('chordless'),
     home: document.getElementById('home'),
     song: document.getElementById('song'),
     library: document.getElementById('library'),
@@ -61,7 +62,7 @@
     version: 2,
     seedVersion: 0,
     songs: [],
-    settings: { speed: SPEED_DEFAULT * SPEED_STEP, theme: null }
+    settings: { speed: SPEED_DEFAULT * SPEED_STEP, theme: null, chordless: false }
   };
   var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '', page: 1, reharmKey: null };
 
@@ -136,6 +137,7 @@
             store.settings.speed = clampSpeed(saved.settings.speed);
             store.settings.theme = saved.settings.theme === 'light' || saved.settings.theme === 'dark'
               ? saved.settings.theme : null;
+            store.settings.chordless = !!saved.settings.chordless;
           }
           store.songs = withBundled(store.songs, Number(saved.seedVersion) || 0);
           store.seedVersion = SEED_VERSION;
@@ -722,6 +724,14 @@
     setPlaying(false);
   }
 
+  function setChordless(next) {
+    store.settings.chordless = !!next;
+    document.body.dataset.chordless = store.settings.chordless ? 'true' : 'false';
+    refs.chordless.setAttribute('aria-pressed', String(store.settings.chordless));
+    if (ui.view === 'song' && ui.mode !== 'edit') buildReader(false);
+    persist();
+  }
+
   function setSpeed(value) {
     store.settings.speed = clampSpeed(value);
     var level = speedLevel();
@@ -1015,6 +1025,10 @@
     location.hash = '#/song/' + encodeURIComponent(order[pick].id);
   });
 
+  refs.chordless.addEventListener('click', function () {
+    setChordless(!store.settings.chordless);
+  });
+
   refs.tabRead.addEventListener('click', function () { setMode('read'); });
   refs.tabReharm.addEventListener('click', function () { setMode('reharm'); });
   refs.tabEdit.addEventListener('click', function () {
@@ -1145,5 +1159,6 @@
   loadStore();
   applyTheme();
   setSpeed(store.settings.speed);
+  setChordless(store.settings.chordless);
   route();
 })();
