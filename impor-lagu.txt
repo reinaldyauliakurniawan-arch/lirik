@@ -10231,372 +10231,794 @@ You'll be here in my heart, always
 
 ## A Whole New World - Peabo Bryson
 
+A Whole New World Chords by Peabo Bryson
+
+Tuning: E A D G B E Capo: No capo
+
 [Intro]
-Bb  Eb  Bb  Eb
+ A  A/D  A 
+ A  A/D  A 
 
 [Verse 1]
-Bb              Eb
+ A     A/D           A 
 I can show you the world
-Bb              Eb  Gm  F
+ A         A/D        D/F#  E/G# 
 Shining, shimmering, splendid
-Eb  D  Gm  Dm
+ Bm/D      C#7 C#7/F          F#m 
 Tell me, princess, now when did
-Eb          Bb
+ F#m/E     D                 A   E7sus 
 You last let your heart decide?
 
-Bb              Eb
+ A     A/D         A 
 I can open your eyes
-Bb              Eb  Gm  F
+ A        A/D       D/F#  E/G# 
 Take you wonder by wonder
-Eb  D  Gm  Dm
+ Bm/D     C#7/F       F#m 
 Over, sideways and under
-Eb          Bb
-On a magic carpet ride
+ F#m/E   D             A 
+On a    magic carpet ride
 
 [Chorus]
-F   Bb
+             E (lick A B G# A left C# D B C# right)
 A whole new world
-F   Bb
+         E      E/G#     Aadd9 A 
 A new fantastic point of view
-F   Bb
+           E/D    A/C# 
 No one to tell us no
-F   Bb
+   E/D      A/C# 
 Or where to go
-Gm  C  F
-Or say we're only dreaming
+   F#m7       B7sus B7    D/E 
+Or say we're only   dreaming
 
-F   Bb
+              E    A 
 A whole new world
-F   D  Gm
+           E       Fdim7 F#m 
 A dazzling place I never knew
-Bb  F  Bb
-But now from way up here
-F   Bb
+ A7/E         E/D    A/C# 
+But when I'm way up here
+     E/D     A/C# 
 It's crystal clear
-Gm  C
-That now I'm in
-Ab  F  Bb
-A whole new world with you
+     F#m7   B7sus B7  G         E7sus E7      A 
+That now I'm in   a   whole new world   with you
 
 [Verse 2]
-Db              Gb
+ C    C/F     C 
 Unbelievable sights
-Db              Gb  Bbm  Ab
+ C             F/A  G/B 
 Indescribable feeling
-Eb  F  Bbm
-Soaring, tumbling, freewheeling
-Fm  Gb  Db
+ Dm/F     E7sus     E7/G# Am 
+Soaring, tumbling, free  wheeling
+ Am/G       F                C 
 Through an endless diamond sky
 
 [Chorus]
-Ab
-A whole new world
-Db
-Don't you dare close your eyes
-Ab              Db
-A hundred thousand things to see
-Gb       Db  F
-Hold your breath, it gets better
-Gb       Db  F
+            G                     G/B        C 
+A whole new world (Don't you dare close your eyes)
+          G                   C 
+A hundred thousand things to see (Hold your breath - it gets better)
+            G/F     C/E 
 I'm like a shooting star
-Gb  Db  F
+     G/F     C/E 
 I've come so far
-Gb  Db  F
-I can't go back to where I used to be
+  Am7      D7sus D7   F/G 
+I can't go back to  where I used to be
 
-[Chorus]
-Ab
+               G     C 
 A whole new world
-Db
-Every turn a surprise
-Ab              Db
-With new horizons to pursue
-Gb  Db  F
-Every moment red-letter
-Gb  Db  F
+          G/B     G#dim7 Am 
+With new horizons to     pursue
+ C7/G            G/F  C/E 
 I'll chase them anywhere
-Gb  Db  F
+         G/F     C/E 
 There's time to spare
-Gb  Db  F
+ Am7    D7sus D7   A#        G7        Ab 
 Let me share this whole new world with you
 
+[Instrumental]
+ G#                             Fm7      A#m7b5/E    D#/E      Bbm/C#      C7 
+|    .    .    .    |    .    .    .    |    .    .    .    |    .    .    .   
+   |
+ Fm       Fm/D#     F#/G# 
+|    .    .    .    |    .    .    .    |    .    .    .    |
+
+             G#    C# 
+A whole new world
+         G#/C            C# 
+A new fantastic point of view
+          G#/F#   C#/F
+No one to tell us no
+   G#/F#    C#/F
+Or where to go
+   A#m7       D#7    F#/G#
+Or say we're only dreaming
+
+               G#    C#
+A whole new world 
+           G#/C   Adim7 A#m
+With new horizons to pursue
+     C#7/G#     G#/F#  C#/F
+I'll chase them any    where
+         G#/F#  C#/F
+There's time to spare
+
+Female:
+Adim7/F#  C#/F
+Any.......where.
+Male:
+        Adim7   A#m7
+There's time to spare.
+
+Female:
+C#/D#   D#
+Let me  share
+Male:
+     B7+9      G#
+This whole new world
+Female:
+     A#m    Gm7b5
+With you.
+            Fm7
+A whole new world
+Male:
+            F#maj9
+A whole new world
+Female:
+                   Fm7
+That's where we'll be.
+Male:
+              F# F#maj7
+Where we will be.
+Female:
+            Fm7
+A thrilling chase
+Male:
+            F#/G#             G#7
+A wond'rous place for you and me.
+
 [Outro]
-Bb  Eb  Bb  Eb
+C#    C#/F#     C#
+C#    F#7+/A#   G#/C   C#
 
 ## Heaven - Bryan Adams
 
+Heaven Chords by Bryan Adams
+
+Tuning: E A D G B E Key: C Capo: No capo
+
+C/E    0-x-2-0-1-0
+G/B    x-2-x-0-0-3
+Gsus4  3-x-0-0-1-3
+
 [Intro]
-C  Am  G  F
-C  Am  G  F
+   C      Am     G  F 
+e|-0---0--0---0--3--1--|
+B|-1-3----1-3----3--1--|
+G|-0------2------0--2--|
+D|-2------2------0--3--| x2
+A|-3------0------2--3--|
+E|---------------3--1--|
 
-[Verse 1]
-C      Am              G
-Oh, thinking about our younger years
-Dm          Am
+e|---------------------|
+B|----8-6-5------------|
+G|--5-------5----------|
+D|------------7--------|
+A|---------------------|
+E|---------------------|
+
+[Verse]
+ C      Am                 G 
+  Oh   thinking about our younger years
+          Dm           Am 
 There was only you and me
-Bb          G
+         Bb                 G 
 We were young and wild and free
-
-C      Am              G
-Now nothing can take you away from me
-Dm          Am
+ C     Am                    G 
+  Now nothing can take you away from me
+           Dm               Am 
 We've been down that road before
-Bb      Am  G
+            Bb     Bb/A 
 But that's over now
-G
+            G 
 You keep me coming back for more
 
 [Chorus]
-F           G          Am
+ F           G          Am 
 Baby you're all that I want
-C                F
+            C                F 
 When you're lying here in my arms
-F          G         Am            G
+    F          G         Am             G 
 I'm finding it hard to believe we're in heaven
-
-F       G          Am
+    F       G          Am 
 And love is all that I need
-C                      F
+      C                      F 
 And I found it there in your heart
-F         G       Am            G
+    F         G      Am              G 
 It isn't too hard to see we're in heaven
 
-[Verse 2]
-C      Am              G
-Oh, once in your life you find someone
-Dm          Am
-Who will turn your world around
-Bb          G
-Bring you up when you're feeling down
+ C      Am     G  F 
 
-C      Am              G
-Yeah, nothing can change what you mean to me
-Dm          Am
-Oh, there's lots that I could say
-Bb      Am  G
+[Verse]
+ C      Am                       G 
+   Oh, once in your life, you find someone
+         Dm               Am 
+Who will turn your world around
+          Bb                     G 
+Bring you up when you're feelin' down
+ C       Am                          G 
+  Yeah, nothing can change what you mean to me
+             Dm                Am 
+Ohh, there's lots that I could say
+         Bb          Bb/A 
 But just hold me now
-G
+            G 
 'Cause our love will light the way
 
 [Chorus]
-F           G          Am
-Baby you're all that I want
-C                F
+    F           G          Am 
+And baby you're all that I want
+            C                F 
 When you're lying here in my arms
-F          G         Am            G
+    F          G         Am             G 
 I'm finding it hard to believe we're in heaven
-
-F       G          Am
-And love is all that I need
-C                      F
+      F       G          Am 
+Yeah, love is all that I need
+      C                      F 
 And I found it there in your heart
-F         G       Am            G
-It isn't too hard to see we're in heaven
+   F         G       Am           G        G 
+It isn't too hard to see we're in heaven, yes
+
+[Bridge]
+ Dm                  C/E    F 
+  I've been waiting for so long
+     F        G   Am 
+For something to arrive
+                     G/B 
+For love to come along
+C Dm                   C/E      F
+    Now our dreams are coming true
+                              C
+Through the good times and the bad
+              Gsus4             G
+Yeah, I'll be standing there by you
+
+[Solo]
+| F G Am    | C F |
+| F G Am    | G |
+
+e|-----------------|--------------------|
+B|------------5-5--|--5-6-8-8-8-6-5-----|
+G|-5-5-5-7-7-------|-----------------5--|
+D|-----------------|--------------------|
+A|-----------------|--------------------|
+E|-----------------|--------------------|
+
+e|-----------------|--------------|
+B|------------5-5--|--------------|
+G|-5-5-5-7-7-------|--7--5--7--4~-|
+D|-----------------|--------------|
+A|-----------------|--------------|
+E|-----------------|--------------|
+
+[Chorus]
+    F           G          Am
+And baby you're all that I want
+            C                F
+When you're lying here in my arms
+    F          G         Am             G
+I'm finding it hard to believe we're in heaven
+    F       G          Am
+And love is all that I need
+      C                      F
+And I found it there in your heart
+    F         G      Am           G
+It isn't too hard to see we're in heaven, heaven
 
 [Outro]
-C  Am  G  F
-C  Am  G  F
+F    G  Am      C  F
+Whoa oh oh..
+       F          G            Am                G
+You're all that I want, you're all that I need
+
+F    G  Am      C  F
+F    G  Am      G
+
+(fade)
 
 ## Blue Moon - Frank Sinatra
 
-[Intro]
-D
+Blue Moon Chords by Frank Sinatra
+
+Tuning: E A D G B E Capo: No capo
 
 [Verse 1]
-G    Em   C          D         G     Em  C
-Blue Moon, you saw me standing alone
-D           G     Em  C         D          D7
-Without a dream in my heart, without a love of my own
+      C   Am F 
+Blue moon, 
+              G7    C  Am F 
+You saw me standing alone.
+           G7          C  Am F 
+Without a dream in my heart, 
+           G7        C Am F G7 
+Without a love of my own.
+      C Am F 
+Blue moon, 
+               G7         C     Am F 
+You knew just what I was there for,
+             G7       C      Am F 
+You heard me saying a prayer for,
+            G7      C F C C7 
+Someone I really care for. 
+
+[Chorus]
+                Dm        G7       C       Am 
+And then there suddenly appeared before me.
+         Dm                  G7   C 
+The only one my heart could ever hold.
+            C6              Bm7        Em 
+I heard somebody whisper, please adore me.
+             C                   D7        G  G7 
+And when I looked, the moon had turned to gold.
 
 [Verse 2]
-G    Em  C             D          G     Em   C
-Blue Moon, you knew just what I was there for
-D        G      Em    C         D
-You heard me saying a prayer for
-D        G
-Someone I really could care for
+      C   Am F 
+Blue moon,
+             G7    C   Am F 
+Now I'm no longer alone.
+            G7          C Am F 
+Without a dream in my heart,
+          G7          C F C C7 
+Without a love of my own. 
 
-[Bridge]
-Ebm7      Dm7       Dbm7
-And then there suddenly appeared before me
-Ebm7        Ab         Dbm7
-The only one my arms will ever hold
-Gbm               B7      Em7
-I heard somebody whisper, "Please adore me"
-Eb7                   Ab7
-And when I looked, the moon had turned to gold
+[Chorus]
+                Dm        G7       C       Am 
+And then there suddenly appeared before me.
+         Dm                  G7   C 
+The only one my heart could ever hold.
+            C6              Bm7        Em 
+I heard somebody whisper, please adore me.
+             C                   D7        G  G7 
+And when I looked, the moon had turned to gold.
 
 [Verse 3]
-G    Em   C          D         G     Em  C
-Blue Moon, now I'm no longer alone
-D           G     Em  C         D          D7
-Without a dream in my heart, without a love of my own
+      C   Am F 
+Blue moon, 
+              G7    C  Am F 
+Now I'm no longer alone.
+           G7          C  Am F 
+Without a dream in my heart, 
+           G7        C F C 
+Without a love of my own.
 
 [Outro]
-G  Em  C  D
-G
+ Gm                C 
+Blue.............Moon 
 
 ## Bohemian Rhapsody - Queen
 
+Bohemian Rhapsody Chords by Queen
+
+Tuning: E A D G B E Key: Bb Capo: No capo
+
 [Intro]
-Gm  C7  Gm  C7
-F7  Cm7  F7  Bb  Cm7  Bb  F7  Bb
+
+ Gm7                    C7      Gm7  C7    Gm7  C7 
+Is this the real life? Is this just fan - ta - sy?
+ F7          Cm7    F7          Bb        Cm7  Bb  F7   Bb 
+Caught in a land - slide, no escape from re - a - li - ty.
+ Gm7                  Bb7                 Eb 
+Open your eyes, look up to the skies and see.
+ Cm7                   F7 
+I'm just a poor boy, I need no sympathy, because I'm
+ B    Bb    A    Bb  B      Bb    A      Bb 
+easy come, easy go, little high, little low.
+ Eb          Bb/D       C#dim7         F7/C             Bb 
+Any way the wind blows doesn't really matter to me, to me.
 
 [Verse 1]
-Gm                  Bb7                 Eb
-Open your eyes, look up to the skies and see
-Cm7                   F7
-I'm just a poor boy, I need no sympathy
-B    Bb    A    Bb  B     Bb    A      Bb
-Because I'm easy come, easy go, little high, little low
-Eb          Bb/D       C#dim          F7/C             Bb
-Any way the wind blows doesn't really matter to me, to me
+
+ Bb           Gm                  Cm 
+Mama,   just killed a man, put a gun against his head,
+          Cm7               F7 
+pulled my trigger, now he's dead.
+ Bb               Gm              Cm 
+Mama,   life had just begun, but now I've gone and
+ Eb/Cb     Eb/Bb  Am7b5   Abmaj7  Eb/G 
+thrown it all    away.
+
+[Chorus]
+
+ Eb    Bb/D  Cm          Fm           Eaug Ab/Eb  Dm7b5 
+Mama, ooh_______ didn't mean to make you  cry.
+   Bb7                            Eb            Bb/D      Cm 
+If I'm not back again this time tomorrow, carry on, carry on
+      Abm            Eb          Ab  Eb  Ebdim  Fm7  Bb 
+as if nothing really matters.
 
 [Verse 2]
-Bb           Gm                  Cm
-Mama, just killed a man, put a gun against his head
-Cm7               F7
-Pulled my trigger, now he's dead
-Bb               Gm              Cm
-Mama, life had just begun, but now I've gone and
-Eb/Cb     Eb/Bb  Am7b5   Abmaj7  Eb/G
-Thrown it all away
+
+ Bb             Gm                   Cm 
+Too late,   my time has come, sends shivers down my spine,
+       Cm7            F7 
+body's aching all the time.
+ Bb                      Gm               Cm 
+Goodbye everybody, I've got to go, gotta leave you all
+  Eb/Cb    Eb/Bb Am7b5     Abmaj7  Eb/G 
+Behind and fa - ace the truth.
 
 [Chorus]
-Eb    Bb/D  Cm          Fm           Eaug  Ab/Eb  Dm7b5
-Mama, ooooh, didn't mean to make you cry
-Bb7
-If I'm not back again this time tomorrow
-Eb       Bb/D    Cm             Abm          Eb       Ab/Eb  Eb  Cdim  Bb7sus4  Bb
-Carry on, carry on, as if nothing really matters
 
-[Verse 3]
-Bb             Gm                  Cm
-Too late, my time has come, sends shivers down my spine
-Cm7               F7
-Body's aching all the time
-Bb               Gm              Cm
-Goodbye everybody, I've got to go
-Eb/Cb     Eb/Bb  Am7b5   Abmaj7  Eb/G
-Gotta leave you all behind and face the truth
-
-[Chorus]
-Eb    Bb/D  Cm          Fm
-Mama, ooooh, I don't want to die
-Bb7
+ Eb    Bb/D  Cm    Fm         Eaug Ab/Eb  Dm7b5 
+Mama, ooh_______  I don't wanna die,
+  Bb7 
 I sometimes wish I'd never been born at all
 
-[Guitar Solo]
-C  G  Am  Dm  G
-C  G  Am  Dm  Bb  Bb  A  G#  G  F#
+[Solo]
+
+ Eb  Bb/D  Cm  Fm Eaug Ab/Eb Dm7b5  Bb7 
+ Eb  Bb/D  Cm  Fm Eaug Ab/Eb Dm7b5 
+ Db Db/C Db/Cb Db/Bb 
+
+[Opera]
+
+ A     D A     Adim   A     D    A    Adim 
+      I see a little silhouetto of a man.
+ A     D      A     D      A        Adim   A  D  A 
+Scaramouche, Scaramouche, will you do the Fandango?
+ Db/Ab           Ab7        C/G        E7          A 
+Thunderbolt and lightning, very, very fright'ning me.
+N.C.
+Gallileo, Gallileo, Gallileo, Gallileo - Gallileo Figaro, 
+Magnifico-oh-oh-oh-oh...
+
+ B   Bb     A    Bb   B    Bb   A     Bb 
+I'm just a poor boy, no - body loves me.
+ Ab/Eb Eb     Ebdim Eb  Ab/Eb  Eb   Ebdim     Eb 
+He's  just a poor  boy from a poor fam - i - ly.
+ Ab            Eb/G           F7       Bb 
+Spare him his life from this monstrosity.
+ Ab  Eb/G  F#dim  Fm7 
+
+ B    Bb    A    Bb  B        Bb     A    Bb    Eb    Bb 
+Easy come, easy go, will you let me go?  Bis - mil - lah!
+ Eb  Bb      Eb/Bb  Bb7  Eb/Bb Bb    Eb 
+No, we will not    let  you   go. - Let him go!  Bismillah!
+ Eb 
+We will not let you go. - Let him go!  Bismillah!  We will not let you go. - 
+Let me go.
+Eb
+Will not let you go. - Let me go.  Will not let you go. - Let me go.
+
+F#7
+Oh-oh-oh-oh...
+
+Bm  A7  D   Db7 Gb7 Bb7 Eb  N.C.
+No, no, no, no, no, no, no. Oh, mamma mia, mamma mia,
+Eb    Ab/Eb  Eb  Ddim  Cm7  Bb7    Eb  Ab        D7         Gm       Bb7
+Mamma mi  -  a,  let   me   go.  Beelzebub has a devil put aside for me,
+Bb7
+for me, for meeeeee!
+
+[Interlude]
+
+| Eb  | Eb  | Eb  | F   |
+
+Bb                                   Eb         Bb     Db
+   So you think you can stone me and spit in my eye.
+Bb                                  Eb7         Ab
+   So you think you can love me and leave me to die.
+Fm     Bb     Fm                      Bb
+Oh,    baby,     can't do this to me, baby.
+Fm             Bb   Fm             Bb          Eb
+Just gotta get out, just gotta get right outta here.
+
+| (Eb) | Eb  | Eb  | F  |
+| Gb Ab A | B7  | Ab7 | Bb7 ...
 
 [Outro]
-Bb  Gm  Cm  F
-Bb  Gm  Cm  F
-Eb  Bb  C  F
-Bb
+
+Eb    Bb/D    Cm   Bdim7 Cm    Bdim7 Cm   Bb7  Eb  D   Gm   Ab   Eb
+Ooh______________  Ooh   yeah, ooh   yeah
+Cm             Gm       Cm         Gm
+Nothing really matters, anyone can see.
+Cm             Abm      Ab/Bb                     Eb
+Nothing really matters, nothing really matters to me.
+
+Eb  Ab  Eb  Ebdim7
+Bb/D  Bbm/Db  C7  C7-9  C7  F
+
+Bb  F       Abdim Gm7    F
+Any way the wind  blows.
 
 ## Somebody to Love - Queen
 
+Somebody to Love Chords by Queen
+
+Tuning: E A D G B E Key: Ab Capo: 1st fret
+
 [Intro]
-G   D/F#  Em  C
-G   D/F#  Em  C  D
+
+Can
+ G D/F#  Em  C 
+A-ny... bo..dy
+ D7 
+Find me
+ C       G/D D   G 
+Somebody to... love
+
+[Instrumental]
+
+ G D/F# Em   C   D 
 
 [Verse 1]
-G         D/F#      Em
-Each morning I get up, I die a little
-G        A7         D
-Can barely stand on my feet
-G    D/F#       Em
-Take a look in the mirror and cry
-A7                        D
-Lord, what you're doing to me
-G            A7         D
+
+         G         D/F#      Em 
+Oh, each morning I get up, I die a little
+    G        A7         D 
+Can barely stand on my feet (Take a look at)
+       G    D/F#       Em 
+Take a looooook in the mirror and cry
+  (Yourself in    the  mirror)
+     A7                         D 
+     Lord, what you're doing to me
+(And cry                   yeah yeah)
+       G            A7         D 
 I have spent all my years in believing you
-D          A7        D    C
+      D          A7        D    C 
 But I just can't get no relief, Lord
 
 [Chorus]
-G
-Somebody, somebody
-G  D/F#  Em  C  D7
+
+ G 
+Somebody (somebody) ooh somebody (somebody)
+    G  D/F# Em   C  D7 
 Can anybody find me
-G    D/F#  Em  C  D
-Somebody to love?
+            G    D/F#   Em   C   D 
+somebody to love?
 
 [Verse 2]
-G                          D/F#      Em
-I work hard every day of my life
-G           A7       D
+
+       G                          D/F#       Em 
+I work hard (he works hard) every day of my life
+  G           A7      D 
 I work till I ache my bones
-G   D/F#   Em
-At the end, I take home my
-A7                         D
-Hard earned pay all on my own
-G                 A7
-I get down on my knees
-D
+       G           D/F#       Em 
+At the end (at the end of the day)
+               A7                      D 
+I take home my hard earned pay all on my own
+               (goes home          on his own)
+      G                 A7 
+I get down (down) on my knees (knees)
+      D 
 And I start to pray
-A7           D    C
-Till the tears run down from my eyes
+         (praise the Lord)
+         D         A7           D     C 
+Till the tears run down from my eyes, Lord
 
 [Chorus]
-G
-Somebody, somebody
-G  D/F#  Em  C  D7
+
+ G 
+Somebody (somebody) ooh somebody (please)
+    G  D/F# Em   C  D7 
 Can anybody find me
-G    D/F#  Em  C  D
-Somebody to love?
+             G       G7 
+somebody to love?
+
+[Bridge]
+
+ C 
+ (He works hard       every day)
+              every day
+  C7 
+I try and I try and I try
+    F 
+But everybody wants to put me down
+        Fm 
+They say I'm going crazy
+ A7 
+They say I got a lot of water in my brain
+Oh, I got no common sense
+                          D 
+He's got nobody left to believe
+Yeah, yeah, yeah, yeah ...
+
+[Solo]
+
+1 - - 2 - - 3 - - 4 - -
+G     D/F#  Em
+G     A7    D
+
+G     D/F#  Em
+A7          D
+
+G     A7    D
+D     A7    D     C
+
+e|---------------------------------------------------------11----------|
+B|-11b-----r------11b--------11p9--------------9----11b--------11br-p9-|
+G|--------------------------------10-------8---------------------------|
+D|---------------------------------------------------------------------|
+A|---------------------------------------------------------------------|
+E|---------------------------------------------------------------------|
+
+e|-------------------------8-------8-----------------------------------|
+B|-11-------------9---11b-----11b-----11b--11b----11br-p9------11br-p9-|
+G|-----8---8/(10)-----------------------------------------10-----------|
+D|---------------------------------------------------------------------|
+A|---------------------------------------------------------------------|
+E|---------------------------------------------------------------------|
+
+e|---------------------------------------------------------------------|
+B|-11-----11b-----------------------16b-----16---14---13-14--br--13-15-|
+G|---------------10b------8------X-------------------------------------|
+D|---------------------------------------------------------------------|
+A|---------------------------------------------------------------------|
+E|---------------------------------------------------------------------|
+
+e|------------------15--16--18----0------------------------------------|
+B|-16--br--15-16-18------------------------------------------11-10-9-8-|
+G|---------------------------------------8--10-10br-p8--10p8-----------|
+D|------------------------------------8--------------------------------|
+A|---------------------------------------------------------------------|
+E|---------------------------------------------------------------------|
+
+e|---------------------------------------------------|------|
+B|---------------------------------------------------|------|
+G|-10br--8---------8---8---10------10p9p8------------|------|
+D|---------10------------------10----------6--8--6h8-|-6----|
+A|---------------------------------------------------|------|
+E|---------------------------------------------------|------|
+
+[Chorus]
+
+   (C)
+Oh, Lord
+G
+Somebody (somebody), Somebody (somebody)
+    G  D/F# Em   C  D7
+Can anybody find me
+     G
+some - body to love? (Can)
+D/F#  Em   C       D
+  (anybody find me someone to love?)
+
+[Verse 3]
+
+       G    D/F#      Em
+Got no feel, I got no rhythm
+ G          A7         D
+I just keep losing my beat (you just keep losing and losing)
+    G       D/F#    Em
+I'm ok, I'm alright   (he's alright,)
+        A7              D
+I ain't gonna face no defeat
+(he's alright)
+       G          A7         D
+I just gotta get out of this prison cell
+    D       A7       D     C
+One day I'm gonna be free, Lord!
 
 [Outro]
-G  D/F#  Em  C  D
-G  D/F#  Em  C  D
+
+G
+Find me somebody to love, find me somebody to love
+Find me somebody to love, find me somebody to love
+Find me somebody to love, find me somebody to love
+Find me somebody to love, find me somebody to love, love, love
+G
+Find me somebody to love, find me somebody to love
+Somebody, somebody, somebody, somebody,
+somebody find me, somebody find me somebody to love
+
+    G  D/F# Em   C  D7
+Can anybody find me
+
+N.C.
+somebody to ...... love ...
+
+G   D/F#    Em       C  D G
+    Find me somebody to-o love
+D/F#    Em       C  D G
+Find me somebody to-o love
+D/F#    Em       C  D G
+Find me somebody to-o love
+D/F#    Em       C  D G
+Find me somebody to-o love
+
+D/F#    Em       C  D G
+Find me somebody to-o love
+D/F#    Em       C  D G
+Find me somebody to-o love
+D/F#    Em       C  D G
+Find me somebody to-o love
 
 ## Crazy Little Thing Called Love - Queen
 
+Crazy Little Thing Called Love Chords by Queen
+
+Tuning: E A D G B E Key: D Capo: No capo
+
+Crazy Little Thing Called Love: Queen
+#2 UK & #1 USA in 1980.
+
 [Intro]
-D  Dsus4  D  Dsus4
+
+ D Dsus4 D 
 
 [Verse 1]
-D
-This thing called love, I just can't handle it
-G          C      G
-I must get 'round to it
-D
-I ain't ready
-Bb           C            D
-Crazy little thing called love
+
+     D                    G          C      G 
+This thing called love, I just can't handle it.
+     D                    G        C        G 
+This thing called love, I must get round to it.
+        D 
+I ain't ready.
+ Bb           C            D 
+Crazy little thing called love.
 
 [Verse 2]
-D
-This thing called love, it cries in a cradle all night
-G          C      G
-It swings, it jives, it shakes all over like a jelly fish
-D
-I kinda like it
-Bb           C            D
-Crazy little thing called love
+
+     D 
+This thing (this thing) called love (called love)
+   G                        C          G 
+it cries (like a baby) in a cradle all night.
+   D                    G 
+It swings, it jives, it shakes all over like a 
+ C     G 
+jelly fish.
+        D        Bb           C            D 
+I kinda like it..crazy little thing called love.
 
 [Chorus]
-G         C            G
-There goes my baby, she knows how to rock and roll
-Bb                  E            A
-She drives me crazy, she gives me hot and cold fever
-F                            E  A
-Then she leaves me in a cool, cool sweat
+
+              G         C            G 
+There goes my baby..she knows how to Rock n' Roll.
+              Bb                  E            A 
+She drives me crazy..she gives me hot and cold fever..
+         F                               E A 
+then she leaves me in a cool, cool sweat.
 
 [Verse 3]
-D
-I gotta be cool, relax, get hip, get on my tracks
-G          C      G
-Take a back seat, hitch-hike, and take a long ride on my motor bike
-D
-Until I'm ready
-Bb           C            D
-Crazy little thing called love
+
+          D                G        C     G 
+I gotta be cool, relax, get hip, get on my tracks.
+       D                          G 
+Take a back seat, hitch-hike, and take a long ride 
+      C     G 
+on my motor bike..
+          D      Bb           C            D 
+Until I'm ready..crazy little thing called love.
+
+[Interlude]
+
+ Bb D Bb E A F E A 
+
+[Verse 4]
+
+(A Capella)
+
+           D                G        C     G 
+I gotta be cool, relax, get hip, get on my tracks.
+       D                          G 
+Take a back seat, hitch-hike, and take a long ride 
+      C     G 
+on my motor bike..
+          D      Bb           C            D 
+Until I'm ready..crazy little thing called love.
+
+[Verse 5]
+
+     D                    G          C      G 
+This thing called love, I just can't handle it.
+     D                    G        C        G 
+This thing called love, I must get round to it.
+        D 
+I ain't ready.
+ Bb           C            D 
+Crazy little thing called love.
 
 [Outro]
-D  Dsus4  D  Dsus4
+
+Bb           C            D
+Crazy little thing called love. (x6) (Fade.)
 
 ## Don't Stop Me Now - Queen
 
