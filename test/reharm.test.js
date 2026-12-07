@@ -1,0 +1,77 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const CH = require('../chords.js');
+const RH = require('../reharm.js');
+
+const names = (result) => result.groups.map((g) => g.map((x) => x.chord).join(' - '));
+const added = (result, i) => result.groups[i].filter((x) => x.tag === 'add').map((x) => x.chord);
+
+test('detects the key of a plain progression', () => {
+  assert.equal(RH.reharmonize(['C', 'G', 'Am', 'F']).keyName, 'C');
+  assert.equal(RH.reharmonize(['G', 'D', 'Em', 'C', 'G']).keyName, 'G');
+});
+
+test('a minor song falls back to its relative major', () => {
+  assert.equal(RH.reharmonize(['Am', 'F', 'C', 'G', 'Am']).keyName, 'C');
+});
+
+test('level 1: triads become seventh chords by function', () => {
+  const r = RH.reharmonize(['C', 'G', 'Am', 'F'], { key: 0 });
+  const mains = r.groups.map((g) => g.find((x) => x.tag !== 'add').chord);
+  assert.deepEqual(mains, ['Cmaj7', 'G7', 'Am7', 'Fmaj7']);
+});
+
+test('chords that are already extended are left alone', () => {
+  const r = RH.reharmonize(['Cmaj9', 'Dm7', 'G13', 'Csus4'], { key: 0 });
+  assert.equal(r.groups[0][0].chord, 'Cmaj9');
+  assert.equal(r.groups[1][0].chord, 'Dm7');
+});
+
+test('level 2: inserts ii-V before a target chord, marked as added', () => {
+  const r = RH.reharmonize(['C', 'G', 'Am', 'F'], { key: 0 });
+  assert.deepEqual(added(r, 2), ['Bm7b5', 'E7']);
+  assert.equal(r.groups[2][r.groups[2].length - 1].chord, 'Am7');
+});
+
+test('no ii-V when the previous chord already is the ii or V', () => {
+  const r = RH.reharmonize(['Dm7', 'G7', 'Cmaj7'], { key: 0 });
+  assert.deepEqual(added(r, 2), []);
+});
+
+test('level 3: ending on the tonic gets a 3-6-2-5-1 turnaround', () => {
+  const r = RH.reharmonize(['C', 'G', 'Am', 'F', 'C'], { key: 0 });
+  assert.deepEqual(added(r, 4), ['Em7', 'A7', 'Dm7', 'G7']);
+});
+
+test('level 4: tritone substitution on a dominant resolving down a fifth', () => {
+  const r = RH.reharmonize(['F', 'Bb', 'C7', 'F'], { key: 5 });
+  assert.equal(r.groups[2][0].chord, 'Gb7#11');
+  assert.equal(r.groups[2][0].tag, 'sub');
+});
+
+test('level 4: IV to I gets a passing #IVdim7 and I over the fifth', () => {
+  const r = RH.reharmonize(['Am', 'F', 'C', 'G', 'Am', 'F', 'G', 'Am'], { key: 0 });
+  assert.deepEqual(added(r, 1).slice(-1), ['F#dim7']);
+  assert.equal(r.groups[2][0].chord, 'Cmaj7/G');
+});
+
+test('level 4: chromatic passing minor chord between two descending m7 chords', () => {
+  const r = RH.reharmonize(['Am7', 'Gm7', 'C7', 'Fmaj7'], { key: 5 });
+  assert.deepEqual(added(r, 0), ['Abm7']);
+});
+
+test('flat keys spell with flats', () => {
+  const r = RH.reharmonize(['F', 'Bb', 'C', 'F'], { key: 5 });
+  assert.ok(names(r).some((n) => /Bb|Eb|Gb|Db/.test(n)));
+  assert.ok(!names(r).some((n) => /#/.test(n.replace('#11', ''))));
+});
+
+test('collect follows the same order the reader renders', () => {
+  const text = '[Verse]\nC   G   Am\n[C]Halo [G]dunia\n| F | x2';
+  assert.deepEqual(RH.collect(text, CH), ['C', 'G', 'Am', 'C', 'G', 'F']);
+});
+
+test('unknown input and empty lists do not throw', () => {
+  assert.deepEqual(RH.reharmonize([]).groups, []);
+  assert.equal(RH.reharmonize(['Am']).groups.length, 1);
+});

@@ -25,6 +25,7 @@ Tanpa build step, tanpa dependensi.
 - **Mode terang / gelap** — tombol di header mengganti tema secara manual (tersimpan), dengan mode sistem sebagai default awal.
 - **Gulir otomatis** — kecepatan 21 level (0–20, 7 px/s per level, maksimal 140 px/s) lewat stepper `−` / angka / `+` di dock. Tahan tombol untuk mengulang cepat (mulai 400 ms, lalu tiap 100 ms), ketuk angkanya untuk reset ke level 5 (35 px/s), dan perubahan langsung terasa saat sedang berjalan. Play/jeda tersedia, gulir berhenti sendiri di akhir (tekan lagi untuk mulai dari atas).
 - **Akor di atas lirik** — penanda `[Am]` menempelkan akor tepat di atas suku kata sesudahnya, bukan menyatu di dalam baris: tiap potongan jadi kolom akor + lirik, jadi tetap sejajar saat baris dilipat di layar sempit.
+- **Mode Reharm** — tab di antara Baca dan Editor yang menampilkan saran reharmonisasi level 4 (dari video "Turn ANY Song Into JAZZ"): akor jadi seventh, ii–V sebelum akor tujuan, tritone substitution, passing diminished dan chromatic, serta turnaround 3–6–2–5–1 di akhir. Akor sisipan tampil redup dan miring, dihubungkan dengan `-`; teks lagu tidak berubah. Kunci dideteksi otomatis dan bisa digeser lewat tombol kunci.
 - **Transpose** — naik/turun hingga 11 semitone, klik angka untuk reset. Tersimpan per lagu. Akor di baris sendiri, akor inline (`[Am]Halo`), slash chord (`C/G`), dan bar line (`| C | G |`) semuanya ikut; nada dasar mol tetap ditulis mol.
 - **Tersimpan otomatis** — seluruh pustaka dan pengaturan disimpan di `localStorage`, termasuk flush saat tab ditutup.
 - **Keyboard** — `Spasi` mulai/jeda, `+` / `-` transpose, `[` / `]` memperlambat / mempercepat gulir satu level, `Esc` kembali ke mode baca.
@@ -43,13 +44,14 @@ Baris dianggap baris akor hanya jika seluruh isinya akor/penanda; kata di lirik 
 | `styles.css` | Desain, material, tema terang/gelap, gerak, dan media query aksesibilitas |
 | `app.js` | Routing, render, pencarian, autoscroll, transpose, persistensi, shortcut |
 | `chords.js` | Parsing & transposisi akor (dipakai browser dan tes) |
+| `reharm.js` | Aturan reharmonisasi level 4 dan deteksi kunci (dipakai browser dan tes) |
 | `library.js` | Pencarian, pengurutan, paginasi, dan parser impor massal (dipakai browser dan tes) |
 | `seed.js` | 130 lagu bawaan (lirik + akor) yang dimuat saat aplikasi pertama dibuka |
 | `impor-lagu.txt` | Teks 130 lagu bawaan dalam format Impor, untuk ditempel manual |
-| `test/*.test.js` | 38 tes unit untuk transposisi akor, pencarian, pengurutan, paginasi, dan impor |
+| `test/*.test.js` | 51 tes unit untuk transposisi akor, pencarian, pengurutan, paginasi, dan impor |
 
 ## Tes
 
 ```bash
-node --test test/chords.test.js test/library.test.js
+node --test test/chords.test.js test/library.test.js test/reharm.test.js
 ```

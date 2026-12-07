@@ -4,6 +4,7 @@
 
   var CH = window.LirikChords;
   var LIB = window.LirikLibrary;
+  var RH = window.LirikReharm;
   var STORAGE_KEY = 'lirik:v2';
 
   var refs = {
@@ -11,6 +12,7 @@
     theme: document.getElementById('theme'),
     segmented: document.getElementById('segmented'),
     tabRead: document.getElementById('tab-read'),
+    tabReharm: document.getElementById('tab-reharm'),
     tabEdit: document.getElementById('tab-edit'),
     home: document.getElementById('home'),
     song: document.getElementById('song'),
@@ -60,7 +62,7 @@
     songs: [],
     settings: { speed: SPEED_DEFAULT * SPEED_STEP, theme: null }
   };
-  var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '', page: 1 };
+  var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '', page: 1, reharmKey: null };
 
   var playing = false;
   var rafId = 0;
@@ -439,11 +441,83 @@
 
   /* ---------- song view ---------- */
 
+  /* ---------- reharm ---------- */
+
+  var plan = null;
+  var planAt = 0;
+
+  function takeGroup(token) {
+    var group = plan && plan.tokens[planAt] === token ? plan.groups[planAt] : null;
+    planAt++;
+    return group;
+  }
+
+  function fillChord(node, token) {
+    var group = takeGroup(token);
+    if (!group) { node.textContent = token; return; }
+    group.forEach(function (item, i) {
+      if (i) {
+        var dash = make('span', 'chord-sep');
+        dash.textContent = ' - ';
+        node.appendChild(dash);
+      }
+      var part = make('span', item.tag ? 'chord-' + item.tag : '');
+      part.textContent = item.chord;
+      node.appendChild(part);
+    });
+  }
+
+  function fillRow(row, text) {
+    text.split(/(\s+)/).forEach(function (piece) {
+      if (piece && CH.isChordToken(piece)) {
+        var span = make('span');
+        fillChord(span, piece);
+        row.appendChild(span);
+      } else if (piece) {
+        row.appendChild(document.createTextNode(piece));
+      }
+    });
+  }
+
+  function reharmBar() {
+    var bar = make('div', 'reharm-bar');
+    var label = make('span');
+    label.textContent = 'Reharm level 4';
+    var key = make('button', 'reharm-key');
+    key.type = 'button';
+    key.textContent = 'Kunci ' + plan.keyName + (ui.reharmKey === null ? ' \u00b7 otomatis' : '');
+    key.title = 'Ketuk untuk geser kunci satu semitone';
+    key.addEventListener('click', function () {
+      ui.reharmKey = ((ui.reharmKey === null ? plan.key : ui.reharmKey) + 1) % 12;
+      buildReader(false);
+    });
+    bar.append(label, key);
+    if (ui.reharmKey !== null) {
+      var auto = make('button', 'reharm-auto');
+      auto.type = 'button';
+      auto.textContent = 'Otomatis';
+      auto.addEventListener('click', function () {
+        ui.reharmKey = null;
+        buildReader(false);
+      });
+      bar.appendChild(auto);
+    }
+    return bar;
+  }
+
   function buildReader(animate) {
     var song = currentSong();
     var source = song ? song.text : '';
     var transposed = CH.transpose(source, ui.semitones);
     var frag = document.createDocumentFragment();
+
+    plan = null;
+    planAt = 0;
+    if (ui.mode === 'reharm' && transposed.trim()) {
+      var tokens = RH.collect(transposed, CH);
+      var result = RH.reharmonize(tokens, { key: ui.reharmKey });
+      plan = { tokens: tokens, groups: result.groups, key: result.key, keyName: result.keyName };
+    }
 
     if (!transposed.trim()) {
       var empty = make('div', 'empty');
@@ -458,6 +532,7 @@
       empty.append(heading, copy, write);
       frag.appendChild(empty);
     } else {
+      if (plan) frag.appendChild(reharmBar());
       var lines = transposed.split('\n');
 
       for (var i = 0; i < lines.length; i++) {
@@ -478,7 +553,8 @@
 
         if (CH.isChordLine(line)) {
           var row = make('div', 'chord-row');
-          row.textContent = line.replace(/\[([^\[\]]*)\]/g, '$1');
+          var rowText = line.replace(/\[([^\[\]]*)\]/g, '$1');
+          if (plan) fillRow(row, rowText); else row.textContent = rowText;
           frag.appendChild(row);
           continue;
         }
@@ -492,7 +568,7 @@
         var openColumn = function (chordText) {
           var box = make('div', 'phrase');
           var chord = make('div', 'chord');
-          chord.textContent = chordText || '';
+          if (plan && chordText) fillChord(chord, chordText); else chord.textContent = chordText || '';
           lyric = make('div', 'phrase-lyric');
           box.append(chord, lyric);
           textLine.appendChild(box);
@@ -610,22 +686,24 @@
     if (song) song.semitones = clamped;
 
     syncTranspose();
-    if (ui.mode === 'read') buildReader(false);
+    if (ui.mode !== 'edit') buildReader(false);
     persist();
   }
 
   function setMode(mode, options) {
     var opts = options || {};
-    var readMode = mode === 'read';
+    var readMode = mode !== 'edit';
     var song = currentSong();
     if (!song) return;
 
     ui.mode = mode;
     document.body.dataset.mode = mode;
     refs.segmented.dataset.mode = mode;
-    refs.tabRead.setAttribute('aria-selected', String(readMode));
+    refs.tabRead.setAttribute('aria-selected', String(mode === 'read'));
+    refs.tabReharm.setAttribute('aria-selected', String(mode === 'reharm'));
     refs.tabEdit.setAttribute('aria-selected', String(!readMode));
-    refs.tabRead.tabIndex = readMode ? 0 : -1;
+    refs.tabRead.tabIndex = mode === 'read' ? 0 : -1;
+    refs.tabReharm.tabIndex = mode === 'reharm' ? 0 : -1;
     refs.tabEdit.tabIndex = readMode ? -1 : 0;
     refs.reader.hidden = !readMode;
     refs.editor.hidden = readMode;
@@ -734,6 +812,7 @@
 
     ui.songId = id;
     ui.semitones = clampSemitones(song.semitones);
+    ui.reharmKey = null;
     ui.mode = String(song.text || '').trim() ? 'read' : 'edit';
     ui.page = pageOfSong(id);
 
@@ -920,6 +999,7 @@
   refs.theme.addEventListener('click', toggleTheme);
 
   refs.tabRead.addEventListener('click', function () { setMode('read'); });
+  refs.tabReharm.addEventListener('click', function () { setMode('reharm'); });
   refs.tabEdit.addEventListener('click', function () {
     setMode('edit', { focus: true });
   });
@@ -982,7 +1062,7 @@
     ui.semitones = 0;
     if (song) song.semitones = 0;
     syncTranspose();
-    if (ui.mode === 'read') buildReader(false);
+    if (ui.mode !== 'edit') buildReader(false);
     persist();
   });
 
@@ -997,7 +1077,7 @@
       setMode('read');
       return;
     }
-    if (ui.mode !== 'read') return;
+    if (ui.mode === 'edit') return;
 
     if (event.code === 'Space') {
       event.preventDefault();
