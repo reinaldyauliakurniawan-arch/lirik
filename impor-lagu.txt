@@ -5698,6 +5698,10 @@ I've packed up my troub
 
 ## Tears in Heaven - Eric Clapton
 
+Tears in Heaven Chords by Eric Clapton
+
+Tuning: E A D G B E Key: A Capo: No capo
+
 [Intro]
  A   E/G#  F#m   A/E  D/F#   E7sus4 E7 A
 
@@ -5800,50 +5804,105 @@ A   E/G#  F#m   A/E  D/F#   E7sus4 E7 A
 
 ## Don't Know Why - Norah Jones
 
-[Intro]
-Bb7  Eb  Ab  Gm7  C7  F7
+Don't Know Why Chords by Norah Jones
+
+Tuning: E A D G B E Capo: No capo
+
+[Intro] (let ring)
+
+  Bbmaj7   Bb7  Bb         Eb         D             Gm7        C7
+  F7sus4 F9sus4
 
 [Verse 1]
-[Bb7]I waited 'til I saw the [Eb]sun
-[Ab]I don't know why I didn't [Bb7]come
-[Bb7]I left you by the house of [Eb]fun
-[Ab]I don't know why I didn't [Bb7]come
+
+ Bbmaj7    Bb7            Ebmaj7   Daug
+I waited 'til I saw the sun
+ Gm7          C7       F7sus   Bb
+I don't know why I didn't come
+ Bbmaj7      Bb7       Ebmaj7   Daug
+I left you by the house of fun
+ Gm7          C7     F7sus     Bb
+I don't know why I didn't come
+  Gm7        C7             F7sus
+I don't know why I didn't come
+ Bbmaj7  Bb7     Ebmaj7    Daug
+When I saw the break of day
+ Gm7           C7      F7sus    Bb
+I wished that I could fly away
+    Bbmaj7    Bb7   Ebmaj    Daug
+Instead of kneeling in the sand
+ Gm7      C7        F7sus   Bb
+Catching teardrops in my hand
 
 [Chorus]
-[Gm7]When I saw the break of [C7]day
-[F7]I wished that I could fly a[Bb7]way
-[Gm7]Instead of kneeling in the [C7]sand
-[F7]Catching tear drops in my [Bb7]hand
+
+       Gm7  C7           F    F7
+My heart is drenched in wine
+       Gm7    C7          F7
+But you'll be on my mind
+ F7/Eb   Bb/D     F/C
+For       ev         er
 
 [Verse 2]
-[Bb7]My heart is drenched in [Eb]wine
-[Ab]You'll be on my [Bb7]mind
-[Bb7]Forever, forever
 
-[Bridge]
-[Eb]Out across the endless [Ab]sea
-[Eb]I would die in ecsta[Ab]sy
-[Eb]But I'll be a bag of [Ab]bones
-[Eb]Driving down the road a[Ab]lone [F7]
+ Bbmaj7      Bb7        Ebmaj7     Daug
+Out       across the endless sea
+ Gm7     C7       F7sus      Bb
+I would die in ecstasy
+ Bbmaj7   Bb7     Ebmaj7        Daug
+But I'll     be a bag of bones
+ Gm7        C7         F7sus  Bb
+Driving down the road alone
 
-[Verse 3]
-[Bb7]Something has to make you [Eb]run
-[Ab]I don't know why I didn't [Bb7]come
-[Bb7]I feel as if I'm in a [Eb]trance
-[Ab]I don't know why I [Bb7]didn't come
+[Chorus]
+
+ Gm7         C7           F     F7
+My heart is drenched in wine
+    Gm7      C7      F7
+But you'll be on my mind
+ Bbmaj7  Bb7  Ebmaj7  D7#5  Gm7  C7  F7sus  Bbmaj7  Ebmaj7  Daug  Gm7  C7
+For   ev  er
+ F7sus
+
+ Bbmaj7       Bb7         Ebmaj7   Daug
+Something has to make you run
+ Gm7          C7       F7sus    Bb
+I don't know why I didn't come
+ Bbmaj7     Bb7     Ebmaj7    Daug
+I feel as empty as a drum
+ Gm7          C7      F7        Bb
+I don't know why I didn't come
+  Gm7        C7              F7  Bb
+I don't know why I didn't come
+   Gm7       C7      F7sus   Bb
+I don't know why I didn't come
 
 ## Gravity - John Mayer
 
+Gravity Chords by John Mayer
+
+Tuning: E A D G B E Key: C Capo: No capo
+
+G       x x 5 4 3 3
+C       x 7 5 5 5 x
+Am7     x 0 7 5 8 5
+D7      x 5 7 5 7 5
+Gm/Bb   6 x 8 7 8 x  or  6 5 5 3 3 3
+Ebmaj7  x 6 5 7 x x  or  x 6 5 3 3 3
+
 [Intro]
+
  G  C  G  C
 
 [Chorus]
+
  G                   C
 Gravity is working against me
     G                         C
 And gravity wants to bring me down
 
 [Verse 1]
+
          Am7
 Oh, I'll never know what makes this man
      D7
@@ -5852,12 +5911,14 @@ With all the love that his heart can stand
 Dream of ways to throw it all away
 
 [Chorus]
+
  G                   C
 Gravity is working against me
     G                         C
 And gravity wants to bring me down
 
 [Verse 2]
+
     Am7
 Oh, twice as much ain't twice as good
     D7
@@ -5868,9 +5929,11 @@ It's wanting more,
 That's gonna send me to my knees
 
 [Guitar Solo]
+
  G  C  G  C
 
 [Verse 3]
+
     Am7
 Oh, twice as much ain't twice as good
     D7
@@ -5881,6 +5944,7 @@ It's wanting more,
 That's gonna send me to my knees
 
 [Chorus]
+
    G                       C
 Oh gravity, stay the hell away from me
    G                            C
@@ -5889,6 +5953,7 @@ Oh gravity has taken better men than me
 How can that be?
 
 [Outro]
+
                        G
 Just keep me where the light is
                        C
@@ -5904,34 +5969,169 @@ Come on, keep me where, keep me where the light is
 
 ## I Will Survive - Gloria Gaynor
 
+I Will Survive Chords by Gloria Gaynor
+
+Tuning: E A D G B E Capo: No capo
+
 [Intro]
-Am  Dm  G  C  F  Bm7b5  E7
+
+ E7b9
 
 [Verse 1]
-[Am]At first I was afraid, I was petrified
-[Dm]Kept thinking I could never live without you by my side
-[G]But then I spent so many nights thinking how you did me wrong
-[C]And I grew strong and I learned how to get along
-[F]And now you're back, from outer [Bm7b5]space
-[E7]I just walked in to find you here with that sad look upon your face
-[Am]I should have changed that stupid lock
-I should have made you leave your key
-[Dm]If I'd have known for just one second you'd be [G]back to bother me
+
+   Am                        Dm
+At first I was afraid, I was petrified,
+              G                              Cmaj7
+Kept thinking I could never live without you by my side.
+           Fmaj7                          Bm7b5
+But then I spent so many nights, thinking how you did me wrong,
+           Esus4                 E
+And I grew strong; and I learned how to get along.
+
+              Am               Dm
+And so you're back, from outer space,
+              G                                  Cmaj7
+I just walked in to find you here, with that sad look upon your face.
+              Fmaj7
+I should have changed that stupid lock,
+              Bm7b5
+I should have made you leave your key,
+         Esus4                               E
+If I had known for just one second, you'd be back to bother me.
 
 [Chorus]
-[Am]Go on now, go, walk out the door
-[Dm]Just turn around now, 'cause you're not welcome anymore
-[G]Weren't you the one who tried to hurt me with goodbye
-[C]Did you think I'd crumble, did you think I'd lay down and die
-[F]Oh no, not I, I will sur[Bm7b5]vive
-[E7]Oh, as long as I know how to love, I know I'll stay alive
-[Am]I've got all my life to live
-[Dm]I've got all my love to give and I'll sur[E7]vive
-I will sur[Am]vive
+
+           Am               Dm
+Go on now, go; walk out the door;
+           G                          Cmaj7
+Just turn around now, 'cos you're not welcome any more.
+ Fmaj7                               Bm7b5
+   Weren't you the one who tried to hurt me with goodbye?
+                  Esus4                      E
+Did you think I'd crumble; did you think I'd lay down and die?
+           Am           Dm
+Oh no, not I; I will survive,
+       G                             Cmaj7
+Oh, as long as I know how to love, I know I'll stay alive.
+         Fmaj7                         Bm7b5
+I've got all my life to live, I've got all my love to give,
+            Esus4           E           Am
+And I'll survive, I will survive, hey hey
+
+[Interlude]
+
+( Am ) Dm  G  Cmaj7  Fmaj7  Bm7b5  Esus4  E
+
+[Verse 2]
+
+        Am                            Dm
+It took all the strength I had not to fall apart.
+            G                             Cmaj7
+Kept trying hard to mend the pieces of my broken heart.
+            Fmaj7                            Bm7b5
+And I spent oh, so many nights, just feeling sorry for myself,
+          Esus4          E7
+I used to cry, but now I hold my head up high.
+            Am           Dm
+And you see me; somebody new,
+             G                                  Cmaj7
+I'm not that chained up little person, still in love with you.
+           Fmaj7                            Bm7b5
+And so you felt like dropping in and just expect me to be free,
+        Esus4                         E
+Now I'm saving all my loving, for someone who's loving me.
+
+[Chorus]
+
+           Am               Dm
+Go on now, go; walk out the door;
+           G                          Cmaj7
+Just turn around now, 'cos you're not welcome any more.
+ Fmaj7                               Bm7b5
+   Weren't you the one who tried to break me with goodbye?
+                  Esus4                      E
+Did you think I'd crumble; did you think I'd lay down and die?
+           Am           Dm
+Oh no, not I; I will survive,
+       G                             Cmaj7
+Oh, as long as I know how to love, I know I'll stay alive.
+         Fmaj7                         Bm7b5
+I've got all my life to live, I've got all my love to give,
+            Esus4           E
+And I'll survive, I will survive... oh
+
+[Chorus]
+
+           Am               Dm
+Go on now, go; walk out the door;
+           G                          Cmaj7
+Just turn around now, 'cos you're not welcome any more.
+Fmaj7                               Bm7b5
+   Weren't you the one who tried to break me with goodbye?
+                  Esus4                      E
+Did you think I'd crumble; did you think I'd lay down and die?
+           Am           Dm
+Oh no, not I; I will survive,
+       G                             Cmaj7
+Oh, as long as I know how to love, I know I'll stay alive.
+         Fmaj7                         Bm7b5
+I've got all my life to live, I've got all my love to give,
+            Esus4           E               Am
+And I'll survive, I will survive, I will survive...
+
+[Solo]
+
+(Am) Dm  G  Cmaj7  Fmaj7  Bm7b5  Esus4  E
+
+[Verse 3]
+
+        Am                            Dm
+It took all the strength I had not to fall apart.
+            G                             Cmaj7
+Kept trying hard to mend the pieces of my broken heart.
+            Fmaj7                            Bm7b5
+And I spent oh, so many nights, just feeling sorry for myself,
+          Esus4          E7
+I used to cry, but now I hold my head up high.
+            Am           Dm
+And you see me; somebody new,
+             G                                  Cmaj7
+I'm not that chained up little person, still in love with you.
+           Fmaj7                            Bm7b5
+And so you felt like dropping in and just expect me to be free,
+        Esus4                         E
+Now I'm saving all my loving, for someone who's loving me.
+
+[Chorus]
+
+           Am               Dm
+Go on now, go; walk out the door;
+           G                          Cmaj7
+Just turn around now, 'cos you're not welcome any more.
+Fmaj7                               Bm7b5
+   Weren't you the one who tried to hurt me with goodbye?
+                  Esus4                      E
+Did you think I'd crumble; did you think I'd lay down and die?
+           Am           Dm
+Oh no, not I; I will survive,
+       G                             Cmaj7
+Oh, as long as I know how to love, I know I'll stay alive.
+         Fmaj7                             Bm7b5
+I've got all my life to live, and I've got all my love to give,
+            Esus4           E            Am
+And I'll survive, I will survive. I will survive
+
+[Interlude]
+
+(Am) Dm  G  Cmaj7  Fmaj7  Bm7b5  Esus4  E
+
+(Fade out)
 
 ## Can't Smile Without You - Barry Manilow
 
-Barry Manilow - Can't Smile Without You
+Can't Smile Without You Chords by Barry Manilow
+
+Tuning: E A D G B E Capo: No capo
 
 [INTRO]
 
@@ -5978,46 +6178,179 @@ I can't laugh and I can't sing
  D7                           Eb
 I'm finding it hard to do anything
  Ab
+You see I feel sad when your sad
+ Fm
+I feel glad when you're glad
+ Bbm
+If you only knew what I'm going through
+ Eb7
+I just can't smile
+
+[VERSE 2]
+
+ Ebm                                 Ab             C#
+Now some people say happiness takes so very long to find
+ C#m                                         Eb    E
+Well, I'm finding it hard leaving your love behind me
+
+[REFRAIN 2]
+
+ A
+And you see I can't smile without you
+ F#m
+I can't smile without you
+ Bm
+I can't laugh and I can't sing
+ E                               F
+I'm finding it hard to do anything
+ Bb
+You see I feel glad when you're glad
+ Gm
+I feel sad when you're sad
+ Cm
+If you only knew what I'm going through
+ F
+I just can't smile without you
+
+Bb Gm Cm F (Can't Smile Without You...) - Repeats until fade
 
 ## So Sick - Ne-Yo
 
-[Intro]
-Ebm  B  Abm7  Db
+So Sick Chords by Ne-Yo
 
-[Verse 1]
-[Ebm]Gotta change my answering machine
-[B]Now that I'm alone
-[Db]'Cause right now it says that [B]we can't come to the phone
-[Ebm]And I know it makes no sense
-[B]'Cause you walked out the door
-[Db]But it's the only way I [B]hear your voice anymore
+Tuning: E A D G B E Capo: No capo
+
+[Intro]
+ D#m  B  G#m  C#   x2
+
+[Verse]
+ D#m       B
+Gotta change my answering machine
+ G#m           C#
+Now that I'm alone
+ D#m       B
+'Cause right now it says that we
+ G#m               C#
+Can't come to the phone
+ D#m       B
+And I know it makes no sense
+ G#m                  C#
+'Cause you walked out the door
+ B
+But it's the only way I hear your voice anymore
 
 [Pre-Chorus]
-[Ebm]It's been months and for some reason [B]I just can't get over us
-[Db]And I'm stronger than [B]this
-[Ebm]No more walking around with my [B]head down
-[Db]I'm so over being blue, crying over [B]you
+ D#m         B
+It's ridiculous
+            G#m
+It's been months
+             C#
+And for some reason I just
+ D#m            B
+Can't get over us
+          G#m            C#
+And I'm stronger than this
+ D#m          B
+Enough is enough
+         G#m
+No more walking 'round
+      C#
+With my head down
+ B
+I'm so over being blue
+Crying over you
 
 [Chorus]
-And I'm so [B]sick of love songs, so [Db]tired of tears
-So [Ebm]done with wishing you were still [B]here
-Said I'm so [B]sick of love songs, so [Db]sad and slow
-So why [Ebm]can't I turn off the [B]radio
+        D#m          B
+And I'm so sick of love songs
+ F#            C#
+So tired of tears
+ D#m            B
+So done with wishing
+ F#              C#
+You were still here
+         D#m         B
+Said I'm so sick of love songs
+ F#          C#
+So sad and slow
+    B
+So why can't I turn off the radio?
 
-[Verse 2]
-[Ebm]Gotta fix that calendar I have
-That's marked [B]July fifteenth
-[Db]'Cause since there's no more you
-There's no more [B]anniversary
-[Ebm]I'm so fed up with my thoughts of you
-And [B]your memory
-[Db]And now every song reminds me of [B]what used to be
+[Verse]
+      D#m       B
+Gotta fix that calendar I have
+ G#m               C#
+That's marked July 15th
+ D#m         B
+'Cause since there's no more you
+ G#m               C#
+There's no more anniversary
+ D#m         B
+I'm so fed up with my thoughts of you
+ G#m               C#
+And your memory
+ C#
+And now every song reminds me of what used to be
 
 [Chorus]
-And I'm so [B]sick of love songs, so [Db]tired of tears
-So [Ebm]done with wishing you were still [B]here
-Said I'm so [B]sick of love songs, so [Db]sad and slow
-So why [Ebm]can't I turn off the [B]radio
+ D#m          B
+That's the reason I'm so sick of love songs
+ G#m            C#
+So tired of tears
+ D#m            B
+So done with wishing
+ G#m              C#
+You were still here
+ D#m          B
+Said I'm so sick of love songs
+ G#m          C#
+So sad and slow
+    C#
+So why can't I turn off the radio?
+
+[Bridge]
+ B
+Leave me alone
+ G#7
+Stupid love songs
+ C#
+Don't make me think about her smile
+ B
+Or having my first child
+ C#
+I'm letting go
+ B
+Turning off the radio
+ C#
+'Cause I'm so sick of love songs
+ B
+So tired of tears
+ C#
+So done with wishing she was still here
+ B
+Said I'm so sick of love songs
+ C#
+So sad and slow
+ C#
+So why can't I turn off the radio?
+
+[Chorus]
+ B
+And I'm so sick of love songs
+ G#7
+So tired of tears
+ C#
+So done with wishing she was still here
+ B
+Said I'm so sick of love songs
+ C#
+So sad and slow
+ C#
+So why can't I turn off the radio?
+
+[Outro]
+ D#7
+Why can't I turn off the radio
 
 ## The Girl from Ipanema - Stan Getz & João Gilberto
 
