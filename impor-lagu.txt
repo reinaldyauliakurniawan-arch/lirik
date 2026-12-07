@@ -11022,381 +11022,614 @@ Crazy little thing called love. (x6) (Fade.)
 
 ## Don't Stop Me Now - Queen
 
+Don't Stop Me Now Chords by Queen
+
+Tuning: E A D G B E Key: F Capo: No capo
+
+Artist: Queen
+Song: Don’t Stop Me Now
+Tuning: Standard (EADGBe), No Capo
+Key: F
+
+[Chords]
+     F   Am  Dm  Gm  C   F7  Bb  D7  C7 Gm7  Eb 
+e|---1---5---5---3---3---1---1---5---3---3---6---|
+B|---1---5---6---3---5---1---3---7---5---3---8---|
+G|---2---5---7---3---5---2---3---5---3---3---8---|
+D|---3---7---7---5---5---1---3---7---5---3---8---|
+A|---3---7---5---5---3---3---1---5---3---5---6---|
+E|---1---5-------3-------1---------------3-------|
+
 [Intro]
-F  Am  Dm  Gm  C
-F  F7  Bb  Gm7  D7
-Gm  F  C  Gm
-Gm  F  C  Gm  F/G  Gm7  C  Dm7/C  C7
+  F                      Am          Dm                Gm   C 
+Tonight I’m gonna have myself a real good time, I feel alive
+        F           F7              Bb           Gm7                D7 
+And the world, I’ll turn it inside out yeah, I'm floating around in ecstasy
+   Gm    F    C  Gm   Gm    F    C 
+So don’t stop me now, don’t stop me
+          Gm       F/G  Gm7   C        Dm7/C C7 
+Cause I’m having a good time, having a good  time
 
 [Verse 1]
-F                                 Am           Dm
-I'm a shooting star leaping through the sky, like a tiger
-Gm          C
+      F                                 Am           Dm 
+I’m a shooting star leaping through the sky, like a tiger
+             Gm          C 
 Defying the laws of gravity
-F                  Am               Dm
-I'm a racing car passing by, like Lady Godiva
-Gm          C                    F
-I'm gonna go, go, go, there's no stopping me
+      F                  Am               Dm 
+I’m a racing car passing by, like Lady Godiva
+          Gm          C                    F 
+I’m gonna go, go, go, there’s no stopping me
 
-[Pre-Chorus]
-F7                  Bb           Gm7
-I'm burning through the sky, yeah, two hundred degrees
-D7                Gm
-That's why they call me Mister Fahrenheit
-D7                         Gm
-I'm travelling at the speed of light
-Gm7  F/A  Bb      Bdim  C
-I wanna make a supersonic man out of you
+[Pre-chorus]
+    F7                   Bb           Gm7 
+I’m burning through the sky yeah, two hundred degrees
+                D7                Gm 
+That’s why they call me Mr. Fahrenheit
+    D7                         Gm 
+I’m travelling at the speed of light
+               Gm7 (no3)  F/A   Bb      Bdim C 
+I wanna make a su - per - sonic man out of   you
 
 [Chorus]
-F  Gm  Am  Dm
-Don't stop me now, I'm having such a good time
-Gm  C
-I'm having a ball
-F  Gm  Am  Dm
-Don't stop me now, if you wanna have a good time
-Gm  D  F#
-Just give me a call
+ F     Gm   Am Dm                     Gm7             C 
+Don’t stop me now, I’m having such a good time, I’m having a ball
+ F     Gm   Am Dm                       Gm7             D7 
+Don’t stop me now, if you wanna have a good time, just give me a call
+ Gm    F    C             Gm                Gm7 
+Don’t stop me now, cause I’m having a good time
+ Gm    F    C           Gm 
+Don’t stop me now, yes I’m having a good time
+  C                    Ab6/Bb 
+I don’t wanna stop at all
 
 [Verse 2]
-F                                 Am           Dm
-I'm a rocket ship on my way to Mars, on a collision course
-Gm          C
-I am a satellite, I'm out of control
-F                  Am               Dm
-I am a sex machine, ready to reload
-Gm          C                    F
-Like an atom bomb about to oh oh oh oh explode
+      F                        Am            Dm 
+I’m a rocket ship on my way to Mars, on a collision course
+      Gm         C 
+I’m a satellite, I’m out of control
+      F                      Am            Dm 
+I’m a sex machine ready to reload, like an atom bomb
+         Gm  F/G Gm7 C   Dm7/C C7  F 
+About to oh, oh, oh, oh, oh    explode
+
+[Pre-chorus]
+    F7                   Bb           Gm7 
+I’m burning through the sky yeah, two hundred degrees
+                D7                Gm 
+That’s why they call me Mr. Fahrenheit
+    D7                         Gm 
+I’m travelling at the speed of light
+               Gm7 (no3)  F/A   Bb    Bdim C 
+I wanna make a su - per - sonic woman of   you
+
+[Bridge]
+N.C.
+Don’t stop me, don’t stop me, don’t stop me (hey, hey, hey)
+N.C.
+Don’t stop me, don’t stop me (ooh, ooh, ooh)
+N.C.
+Don’t stop me, don’t stop me (have a good time, good time)
+N.C.
+Don’t stop me, don’t stop me (woooaaaawwwww)
+
+[Solo]
+(Same chords as verse)
+   F               Am              Dm              Gm 
+e|---------------|---------------|---------------|---------------|
+B|---------------|---------------|---------------|-11-10---------|
+G|-12b-12b-12-10-|-12b-12b-12-10-|-12-10-9-10----|-------12-10---|
+D|---------------|---------------|---------------|---------------|
+A|---------------|---------------|---------------|---------------|
+E|---------------|---------------|---------------|---------------|
+
+    C                              F               Am
+e|------------------------------|---------------|----------------|
+B|------------------------------|-11b-11b-11-10-|-11b-11b-11-10--|
+G|-12b-12-14-12-14-12-14-12-----|---------------|----------------|
+D|--------------------------10--|---------------|----------------|
+A|------------------------------|---------------|----------------|
+E|------------------------------|---------------|----------------|
+
+    Dm             Gm              C                          F
+e|---------------|---------------|--------------------------|------------|
+B|--11-10----10--|--11-10--------|--------------------------|------------|
+G|--------12-----|--------12-10--|-12b-12-14-12-14-12-14-12-|-10---------|
+D|---------------|---------------|--------------------------|------------|
+A|---------------|---------------|--------------------------|------------|
+E|---------------|---------------|--------------------------|------------|
+
+[Pre-chorus]
+F          F7                   Bb           Gm7
+ Whoa, I’m burning through the sky yeah, two hundred degrees
+                D7                Gm
+That’s why they call me Mr. Fahrenheit
+D7                         Gm
+Travelling at the speed of light
+               Gm7 (no3)  F/A   Bb      Bdim C
+I wanna make a su - per - sonic man out of   you
 
 [Chorus]
-F  Gm  Am  Dm
-Don't stop me now, I'm having such a good time
-Gm  C
-I'm having a ball
-F  Gm  Am  Dm
-Don't stop me now, if you wanna have a good time
-Gm  D  F#
-Just give me a call
+F     Gm   Am Dm                     Gm7            C
+Don’t stop me now, I’m having such a good time, I’m having a ball
+F     Gm   Am Dm                       Gm7             D7
+Don’t stop me now, if you wanna have a good time, just give me a call
+Gm    F    C             Gm                Gm7
+Don’t stop me now, cause I’m having a good time
+Gm    F    C           Gm
+Don’t stop me now, yes I’m having a good time
+  C                    Ab6/Bb
+I don’t wanna stop at all
 
 [Outro]
-Gm  F  C7  Gm7
-Gm  F  C7  Gm7
+F   Am   Dm   Gm   C
+F   F7   Bb   Gm7
+(fade out)
 
 ## I Want to Break Free - Queen
 
-[Intro]
-A  B  C#m  B
-A  B  E
+I Want to Break Free Chords by Queen
+
+Tuning: E A D G B E Key: E Capo: No capo
+
+[Intro 1] (fade in)
+| C#m     | F#4 F#  |
+| A   B   | C#m   B |
+| A   B   | C#m   B |
+| A   B   | E       | E       |
+
+[Intro 2]
+| E   | E   | A   | A   |
+| E   | E   | B   | A   |
+| E   | E N.C.
 
 [Verse 1]
-E
+                E 
 I want to break free
 I want to break free
 I want to break free from your lies
-A
+                                  A 
 You're so self satisfied, I don't need you
-E
+                  E 
 I've got to break free
-B      A                      E
+    B      A                       E 
 God knows, God knows I want to break free
 
 [Verse 2]
-E
+N.C.           E 
 I've fallen in love
+               E 
 I've fallen in love for the first time
-A
-And this time I know it's for real
-E
+                          A 
+This time I know it's for real 
+                E 
 I've fallen in love, yeah
-B      A                      E
+    B      A                        E      A E A E 
 God knows, God knows I've fallen in love
 
 [Bridge]
-B               A
+     B                A 
 It's strange but it's true
-B                               A
-I can't get over the way you love me like you do
-C#m                     F#4           F#
-But I have to be sure, when I walk out that door
-A          B           C#m      B
-Oh, how I want to be free, baby
-A          B           C#m      B
-Oh, how I want to be free
-A          B        E
+ B                             A 
+ I can't get over the way you love me like you do
+      C#m 
+But I have to be sure
+       F#sus4        F# 
+When I walk out that door
+ A          B          C#m        B 
+ Oh, how I want to be free, baby
+ A          B          C#m   B 
+ Oh, how I want to be free
+ A        B           E      N.C.
 Oh, how I want to break free
 
+[Solo]
+| E   | E   | E   | E   |
+| A   | A   | E   | E   |
+| B   | A   | E   | E N.C.|
+
+[Interlude]
+| E   | E   | E   | E   |
+| A   | A   | E   | E   |
+| B   | A   | E   | E   |
+| B   | A   | E   | E N.C.
+
 [Verse 3]
-E
+                    E 
 But life still goes on
+                    E 
 I can't get used to living without, living without
-A
+                          A 
 Living without you by my side
-E
+                      E 
 I don't want to live alone, hey
-B  A                   E
-God knows, got to make it on my own
-B
-So baby, can't you see?
-A                   E
-I've got to break free
-E
-I've got to break free
+    B     A                     E 
+God knows   got to make it on my own
 
 [Outro]
-E  A  E
-B  A  E
+                   B 
+So baby, can't you see
+ A                 E 
+  I've got to break free
+N.C.              E 
+I've got to break free
+            E 
+I want to break free, yeah
+ E 
+
+I want, I want, I want, I want to break free...
+
+(fade out)
 
 ## Here, There and Everywhere - The Beatles
 
+Here, There and Everywhere Chords by The Beatles
+
+Tuning: E A D G B E Key: G Capo: No capo
+
+The Beatles - Here, There and Everywhere
+Written by: Lennon/McCartney
+Released on "Revolver" (1966)
+
+SPECIAL CHORDS
+Am7     x-0-2-2-1-3
+F#m7 might be played as 2-x-2-2-1(0) = F#m7(b5)
+
+Guitar line in the second part of the Middle 8:
+  Gm               Cm      D7     [ G ]
+  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +
+e|----------------|----3-----------|
+B|--3-4-5-6-5-4-3-|4-6---4-1-1-3-4-|3
+G|--3-------------|5-------2-------|4
+D|----------------|5-------0-------|5
+A|5---------------|3---------------|
+E|3---------------|----------------|
+
+or (just the line without chords)
+  Gm               Cm      D7     [ G ]
+  1 + 2 + 3 + 4 +  1 + 2 + 3 + 4 +
+e|----------------|----------------|
+B|----------------|----8-----------|
+G|--7-8-9-109-8-7-|8-10--8-----7-8-|7
+D|----------------|--------1010----|
+A|----------------|----------------|
+E|----------------|----------------|
+
 [Intro]
-G           Bm         Bb                   Am7  D7
-To lead a better life, I need my love to be here
+ G           Bm 
+  To lead a better life,
+ Bb                     Am7  D7 
+  I need my love to be here
 
 [Verse 1]
-G     Am   Bm          C          G     Am
-Here, making each day of the year
-Bm          C           F#m7        B7
+ G     Am   Bm          C          G     Am 
+Here,      making each day of the year
+ Bm          C           F#m7        B7 
 Changing my life with a wave of her hand
-F#m7    B7   Em              Am        Am7   D7
+ F#m7    B7   Em              Am         Am7   D7 
 Nobody can deny that there's something there
 
 [Verse 2]
-G     Am   Bm         C                 G     Am
-There, running my hands through her hair
-Bm         C            F#m7        B7
+ G     Am   Bm         C                 G     Am 
+There,     running my hands through her hair
+ Bm         C            F#m7        B7 
 Both of us thinking how good it can be
-F#m7       B7            Em          Am        Am7   D7
+ F#m7       B7            Em          Am         Am7   D7 
 Someone is speaking, but she doesn't know he's there
 
-[Bridge]
-F7         Bb        Gm
+[Middle 8]
+  F        Bb         Gm 
 I want her everywhere
-Cm              D7            Gm
+       Cm              D7            Gm 
 And if she's beside me I know I need never care
-Cm              D7
+ Cm              D7 
 But to love her is to need her
 
 [Verse 3]
-G    Am     Bm           C          G     Am
-Everywhere, knowing that love is to share
+ G         Am   Bm           C           G     Am 
+everywhere     knowing that love is to share
+ Bm         C            F#m7        B7 
+Each one believing that love never dies
+ F#m7         B7        Em         Am      Am7   D7 
+Watching her eyes, and hoping I'm always there
+
+[Middle 8]
+  F        Bb         Gm 
+I want her everywhere
+       Cm              D7            Gm 
+And if she's beside me I know I need never care
+ Cm              D7 
+But to love her is to need her
+
+[Verse 4]
+ G         Am   Bm           C           G     Am 
+everywhere     knowing that love is to share
 Bm         C            F#m7        B7
 Each one believing that love never dies
-F#m7       B7            Em          Am        Am7   D7
-Watching their eyes and hoping I'm always there
+F#m7         B7        Em         Am      Am7   D7
+Watching her eyes, and hoping I'm always there
 
-[Outro]
-G  Am  Bm  C  G  Am
-G  Am  Bm  C  G  Am
+[Coda]
+          G     Am      Bm     C
+I will be there,    and everywhere
+G     Am         Bm    C     G
+Here, there, and everywhere
 
 ## I Want to Hold Your Hand - The Beatles
 
+I Want to Hold Your Hand Chords by The Beatles
+
+Tuning: E A D G B E Key: G Capo: No capo
+
 [Intro]
-C  C  D  C  C  D  C  C  D  D
+ C C D             C C D             C C D             D 
+                                                    (Oh  yeah ...)
 
 [Verse 1]
-G             D
+         G             D 
 Oh yeah, I'll tell you something
-Em                   B7
-I think you'll understand
-G          D
+ Em                   B 
+ I think you'll understand
+     G          D 
 When I say that something
-Em                 B7
-I wanna hold your hand
+ Em                 B7 
+ I wanna hold your hand
 
 [Chorus]
-C        D         G     Em
-I wanna hold your hand
-C        D         G
-I wanna hold your hand
+ C        D         G     Em 
+ I wanna hold your hand
+ C        D         G 
+ I wanna hold your hand
 
 [Verse 2]
-G              D
+   G              D 
 Oh please, say to me
-Em                     B7
-You'll let me be your man
-G              D
+ Em                     B 
+ You'll let me be your man
+    G              D 
 And please, say to me
-Em                       B7
-You'll let me hold your hand
+ Em                       B7 
+ You'll let me hold your hand
 
 [Chorus]
-C           D         G  Em
-Now let me hold your hand
-C        D         G
-I wanna hold your hand
+ C           D         G  Em 
+ Now let me hold your hand
+ C        D         G 
+ I wanna hold your hand
 
 [Bridge]
-Dm7         G                C       Am
-And when I touch you I feel happy inside
-Dm7          G               C
-It's such a feeling that my love
-C  C     D      C  C     D      C  C     D
-I can't hide, I can't hide, I can't hide
+ Dm7         G                C       Am 
+ And when I touch you I feel happy inside
+ Dm7          G               C 
+ It's such a feeling that my love
+ C C     D      C C     D      C C     D 
+I can't hide - I can't hide - I can't hide
 
 [Verse 3]
-G            D
-Yeah, you got that something
-Em                     B7
-I think you'll understand
-G          D
+      G             D 
+Yeah, you, got that something
+ Em                    B 
+ I think you'll understand
+     G          D 
 When I say that something
-Em                 B7
-I wanna hold your hand
+ Em                 B7 
+ I wanna hold your hand
 
 [Chorus]
-C        D         G     Em
-I wanna hold your hand
-C        D         G
-I wanna hold your hand
+ C        D         G   Em 
+ I wanna hold your hand
+ C        D         G 
+ I wanna hold your hand
 
-[Outro]
-C  C  D  C  C  D  C  C  D  D
+[Bridge]
+ Dm7         G                C       Am 
+ And when I touch you I feel happy inside
+ Dm7          G               C 
+ It's such a feeling that my love
+ C C     D      C C     D      C C     D 
+I can't hide - I can't hide - I can't hide
+
+[Verse 4]
+      G            D 
+Yeah, you got that something,
+ Em                   B 
+ I think you'll understand
+     G           D 
+When I feel that something
+ Em                 B7 
+ I wanna hold your hand
+
+[Chorus]
+ C        D         G   Em 
+ I wanna hold your hand
+C        D         B7
+ I wanna hold your hand
+C        D         C   G
+ I wanna hold your ha--and
 
 ## When I'm Sixty-Four - The Beatles
 
-[Intro]
-C  C7  F  Fm  C  G7  C
+When I'm Sixty-Four Chords by The Beatles
+
+Tuning: E A D G B E Capo: 1st fret
+
+Capo 1st fret
 
 [Verse 1]
-C
-When I get older, losing my hair, many years from now
-G
-Will you still be sending me a valentine?
-G7
-Birthday greetings, bottle of wine?
 
-C
-If I'd been out till quarter to three
-C7                 F
-Would you lock the door?
-F              Fm       C              A
-Will you still need me, will you still feed me
-D7        G7    C
-When I'm sixty-four?
-
-[Bridge]
-Am              E7
-You'll be older too
-Am            Dm
-And if you say the word
-F       G         C
-I could stay with you
+ C 
+When I get older losing my hair,
+                 G 
+Many years from now.
+ G 
+Will you still be sending me a Valentine.
+                    C 
+Birthday greetings, bottle of wine.
 
 [Verse 2]
-C
-I could be handy, mending a fuse
-G
-When your lights have gone
-G7
-You can knit a sweater by the fireside
-C
-Sunday mornings, go for a ride
 
-C
-Doing the garden, digging the weeds
-C7              F
-Who could ask for more?
-F              Fm       C              A
-Will you still need me, will you still feed me
-D7        G7    C
-When I'm sixty-four?
+ C 
+If I'd been out till quarter to three.
+ C7                   F 
+Would you lock the door.
+ F              Fm       C              A 
+Will you still need me, will you still feed me,
+ D        G7     C 
+When I'm sixty-four.
 
-[Bridge]
-Am
-Every summer we can rent a cottage
-G               Am
-In the Isle of Wight, if it's not too dear
-Am
-We shall scrimp and save
-Dm
-Grandchildren on your knee
-F     G         C     G
-Vera, Chuck and Dave
+[Bridge 1]
+
+ Am              E 
+You'll be older too,
+ Am            D7 
+   And if you say the word,
+ F       G         C 
+I could stay with you.
 
 [Verse 3]
-C
-Send me a postcard, drop me a line
-G
-Stating point of view
-G7
-Indicate precisely what you mean to say
-C
-Yours sincerely, wasting away
 
-[Outro]
-C  C7  F  Fm  C  G7  C
+ C 
+I could be handy, mending a fuse
+                        G 
+When your lights have gone.
+ G7 
+You can knit a sweater by the fireside
+                C 
+Sunday morning, go for a ride,
+
+[Verse 4]
+
+ C 
+Doing the garden, digging the weeds,
+ C7                 F 
+Who could ask for more.
+ F              Fm       C              A 
+Will you still need me, will you still feed me
+ D        G7    C 
+When I'm sixty-four.
+
+[Bridge 2]
+
+ Am 
+Every summer we can rent a cottage,
+               G                      Am 
+In the Isle of Wight, if it's not too dear
+ Am                  E 
+We shall scrimp and save
+ Am               D7 
+   Grandchildren on your knee
+ F     G         C 
+Vera, Chuck and Dave
+
+[Verse 5]
+
+ C 
+Send me a postcard, drop me a line,
+                  G 
+Stating point of view.
+ G 
+Indicate precisely what you mean to say
+                 C 
+Yours sincerely, Wasting Away.
+
+[Verse 6]
+
+C
+Give me your answer, fill in a form
+C7           F
+Mine for evermore
+F              Fm       C              A
+Will you still need me, will you still feed me,
+D7       G7    C
+When I'm sixty-four?
 
 ## Overjoyed - Stevie Wonder
 
+Overjoyed Chords by Stevie Wonder
+
+Tuning: E A D G B E Key: Eb Capo: No capo
+
 [Intro]
-Db6  C7  Bmaj7  C7
-Db6  C7  Bmaj7  Bb
+ Db  C7 | Cbmaj7 C7 | Db6  C7 | Cbmaj7 Bb 
 
 [Verse 1]
-Eb             Cm7                   Fm7  Bb7
+      Eb             Cm7                   Fm7  Bb7 
 Over time, I've been building my castle of love
-Eb                 Cm7                    F/A   G/B
-Just for two, though you never knew you were my reason
-C                     G/B
-I've gone much too far for you now to say
-Cm7         F        Bb
-That I've got to throw my castle away
+      Eb                 Cm7                    F/A   G/B 
+Just for two, though you never knew you were my rea - son
+      C                       G/B 
+I’ve gone much too far - for you now to say
+     Gm7/C         F         Bb 
+That I've got to throw - my castle away
 
-[Verse 2]
-Eb       Cm7                       Fm7  Bb7
+ Bb     Eb             Cm7                      Fm7  Bb7 
 Over dreams, I have picked out a perfect come true
-Eb         Cm7                     F/A   G/B
-Though you never knew it was of you I've been dreaming
-C                     G/B
+           Eb         Cm7                      F/A   G/B 
+Though you never knew it was of you I've been drea - ming
+    C                      G 
 The sandman has come from too far away
-Cm7        F         Bb
+     Cm         F         Bb 
 For you to say come back some other day
 
 [Chorus]
-Abmaj7
+                     Abmaj7 
 And though you don't believe that they do
-Eb/G
+ Eb/G 
 They do come true
-Fm7         Bb
+ Fm7         Bb 
 For did my dreams
-Db           C
+               Db           C 
 Come true when I looked at you
-Bbmaj7
+                  Bbmaj7 
 And maybe too, if you would believe
-F9/A          Bb/Ab
+ F9/A          Bb/Ab 
 You too might be
-Fm7        Ab/Bb  Bb     Db  C7
-Overjoyed, over loved, over me
+     Fm7        Ab/Bb  Bb     Db  C7 | Cbmaj7 C7 | Db6  C7 | Cbmaj7 Bb 
+Overjoyed, over loved, over  me
 
-[Verse 3]
-Eb             Cm7                    Fm7  Bb7
+[Verse 2]
+     Eb              Cm7                    Fm7  Bb7 
 Over hearts, I have painfully turned every stone
-Eb           Cm7                         F/A   G/B
-Just to find, I had found what I've searched to discover
-C                     G/B
+         Eb           Cm7                         F/A   G/B 
+Just to find, I had found what I've searched to disco - ver
+      C                    G/B 
 I've come much too far for me now to find
-Cm7         F        Bb
+     Cm           F         Bb 
 The love that I sought can never be mine
 
 [Chorus]
-Abmaj7
+                       Abmaj7 
 And though you don't believe that they do
-Eb/G
+ Eb/G 
 They do come true
-Fm7         Bb
+ Fm7         Bb 
 For did my dreams
-Db           C
+               Db           C 
 Come true when I looked at you
-Bbmaj7
-And maybe too, if you would believe
-F9/A          Bb/Ab
+                   Bbmaj7 
+can make it true if you would believe
+ F9/A          Bb/Ab 
 You too might be
-Fm7        Ab/Bb  Bb     Db  C7
+     Fm/Ab      Fm7/Bb      Gm7/C  C 
 Overjoyed, over loved, over me
 
-[Outro]
-Db6  C7  Bmaj7  C7
-Db6  C7  Bmaj7  Bb
+[Chorus]
+                        Bbmaj7 
+And though the odds say improbable 
+ F/A 
+What do they know
+ Gm7      C 
+For in romance
+              Eb          D 
+All true love needs is a chance
+                  Cmaj7           C6 
+And maybe with a chance you will find
+ G9/B        C/Bb 
+You too like I
+      Gm7         Gm/C       F 
+Overjoyed, over loved, over you
+
+ Db  B7 | Bb    Eb 
+         over you
 
 ## Viva La Vida - Coldplay
 
