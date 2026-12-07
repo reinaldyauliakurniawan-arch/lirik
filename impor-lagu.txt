@@ -7219,6 +7219,10 @@ Your love's put me at the top of the world
 
 ## Paint My Love - Michael Learns to Rock
 
+Paint My Love Chords by Michael Learns to Rock
+
+Tuning: E A D G B E Capo: No capo
+
 [Verse 1]
 
  B        E/B    F#        B    B/A#
@@ -7293,108 +7297,72 @@ It's the freedom of a thousand doves
 Baby, you should paint my love
 
  Em   A     D
-Woo woo ...
+Woo woo …
 
 ## Sleeping Child - Michael Learns to Rock
 
-[Intro]
- C F Dm G x3
+Sleeping Child Chords by Michael Learns to Rock
 
-[Verse 1]
- C          F   G        C
- The milky way upon the heavens
- C             F       Gsus4 G
-Is twinkling just for you
- C       F    E7      Am
-And mr. Moon he came by
-   Dm               Gsus4 G
-To say goodnight to you
+Tuning: E A D G B E Capo: No capo
 
- C              F
- I'll sing for you
- G              C
- I'll sing for mother
- C              F      Gsus4 G
-We're praying for the world
- C           F      E7     Am
-And for the people everywhere
-      Dm               Gsus4 G
-Gonna show them all we care
+[Intro] D,G/Em,A7 (3 TIMES)
 
-[Chorus]
-          C     F         Dm         G
-Oh my sleeping child the world's so wild
-            C         F  Dm    G7
-But you've built your own paradise
-            C      F        Dm        G       C     F  Dm  G
-That's one reason why I'll cover you sleeping child
+   D           G  A         D     G            Em       A7sus4  A7
+  This  milkey  way  upon  the  heaven  is  twinkling  just  for  you
+   D         G  F#7      Bm    Em              A7sus4 A7
+  And  Mr. Moon  he  came  by  to say  goodnight  to  you
+   D             G   A                D      G        Em      A7sus4  A7
+  I'll  sing  for  you  I'll  sing for mother  we  praying  for the  world
+   D            G       F#7      Bm        Em          A7sus4  A7
+  And  for  the people  every  where  gonna  show  them  all  we  care
+            D      G        Em           A7
+  Oh  my  sleeping  child  the  world's  so  wide
+               D            G  Em A7                D
+  But  you  have  build  your  own  paradise , That's  one  reason
+   G       Em              A7     D
+  Why  I'll  cover  you  sleeping  child
 
-[Verse 2]
- C          F     G       C
-If all the people around the world
- C          F         Gsus4 G
-They had a mind like yours
- C            F        E7     Am
-We'd have no fighting and no wars
-               Dm               Gsus4 G
-There would be lasting peace on earth
+[Intro] D,G/Em,A7
 
- C          F    G            C
-If all the kings and all the leaders
- C             F         Gsus4 G
-Could see you here this way
-           C        F     E7       Am
-They would hold the earth in their arms
-           Dm                 Gsus4 G
-They would learn to watch you play
+  D            G        A          D
+  If  all  the  people   around  the  world
+   G          Em         A7sus4  A7 D            G     F#7       Bm
+  They  had  a  mind  like  yours,  we're  have  no  fighting  and  no  wars
+    G              Em              A7sus4 A7
+  There  would  be  lasting  peace  on  earth
+   D              G      A             D
+  If  all  the  kings  and  all  the  leaders
+     G            Em        A7sus4 A7
+  Could  see  you  here  this  way
+    D                   G    F#7             Bm
+  They  would  hold  the  earth  in  their  arms
+   G          Em                  A7sus4  A7
+  They  would  learn  to  watch  you  play
 
-[Chorus]
-        C       F         Dm        G
-Oh my sleeping child the world's so wild
-            C         F   Dm    G7
-But you've built your own paradise
-            C     F         Dm         G       E7      Am   G
-That's one reason why I'll cover you sleeping chiiild      (Cover my child)
+  ( Repeat+)F# F#7 Bm  A7
 
- F          C
-I'm gonna cover my
- G              F   C   G              F
-Sleeping child           (Keep you away)
- F        C             G
-Keep you away from the world so wild
-          F
-(Keep you away from the world)
-  Gsus4        G
-(Away from the world so wild)
+   G           D           A7   /G/D/A7/
+  I'm  gonna  cover  my  sleeping  child
+   G          D              A7
+  Keep  you  away  from  the  world  so  wild
+               G
+  Keep  you  away  from  the  world
+       A7sus4 A7 A7
+  Away   from  the  world  so  wide
 
-[Fill]
- C F Dm G
-
-[Chorus]
-          C     F         Dm         G
-Oh my sleeping child the world's so wild
-            C         F  Dm    G7
-But you've built your own paradise
-            C      F        Dm        G       C
-That's one reason why I'll cover you sleeping child
-              F       Dm      G
-(You've built your own, the paradise)
-
-          C     F         Dm         G
-Oh my sleeping child the world's so wild
-            C         F  Dm    G7
-But you've built your own paradise
-            C      F        Dm        G       C     F Dm G C
-That's one reason why I'll cover you sleeping child
+[Intro] D,G/Em,A7/ (3 TIME)
+                     (REPEAT+2  TIMES)
 
 ## Goodbye - Air Supply
 
-Goodbye - Air Supply
+Goodbye Chords by Air Supply
+
+Tuning: E A D G B E Capo: No capo
 
 [Intro]
  E C#m E C#m
 
-[Verse 1]
+[Verse]
  E                                        G#m
 I can see the pain living in your eyes
                             C#m
@@ -7435,9 +7403,9 @@ There's nothing left to say but goodbye
 [Verse 2]
  E                                        G#m
 You deserve the chance at the kind of love
-		 C#m
+		C#m
 I'm not sure I'm worthy of
-		 F#m             B
+	 F#m             B
 Losing you is painful to me
 
 [Pre-chorus]
@@ -7487,120 +7455,177 @@ There's no other way than to say goodbye
 
 ## My Love - Westlife
 
-My Love - Westlife
+My Love Chords by Westlife
+
+Tuning: E A D G B E Capo: No capo
 
 [Intro]
- Dm Dm7/C  G/B  F  C
+ Dm              Am             G              F         C
 
 [Verse 1]
-   C                G
-An empty street, an empty house
-  Em             Am
+    C
+An empty street
+    G
+An empty house
+   Em             Am
 A hole inside my heart
-    F                                Gsus4  G
-I'm all alone, the rooms are getting smaller
-  C             G             Em                Am  Am/G
-I wonder how, I wonder why, I wonder where they are
-    F                         D/F#   Gsus4      G
-The days we had, the songs we sang together, oh yeah
+     F
+I'm all alone
+     F                  G
+The rooms are getting smaller
+   C
+I wonder how
+   G
+I wonder why
+   Em                Am
+I wonder where they are
+     F
+The days we had
+     F        F#7    G
+The songs we sang together (oh yeah)
 
-[Pre-chorus]
-    Dm  F/C  G/B
-And oh, my love
-    C       C/E   F   F/E
+     F      G
+And all my love
+     C          Am
 I'm holding on forever
- Dm         Dm/E F                 Gsus4  G
-Reaching for a love that seems so far
+ Dm             F                  G
+Reaching for a love that seems so far.
 
 [Chorus]
-     F            C
+      F            C
 So I say a little prayer
-            F                   C
+             F                   C
 And hope my dreams will take me there
-          F                 C       Am    D/F#     G
-Where the skies are blue to see you once again, my love
-    F                  C
+           F
+Where the skies are blue
+    C       Am7   D       G
+To see you once again my love
+     F                  C
 Overseas from coast to coast
-            F                C
+             F                C
 To find the place I love the most
-          F                   C       Am    D/F#  G    C
-Where the fields are green to see you once again... my love
+           F
+Where the fields are green
+    C       Am7   D          G
+To see you once again
+    C
+My love
 
 [Verse 2]
-  C              G
-I try to read, I go to work
-    Em               Am
+   C
+I try to read
+   G
+I go to work
+     Em               Am
 I'm laughing with my friends
-    F                                Gsus4        G
-But I can't stop to keep myself from thinking, oh no
-  C             G             Em                Am  Am/G
-I wonder how, I wonder why, I wonder where they are
-    F                         D/F#   Gsus4      G
-The days we had, the songs we sang together, oh yeah
-
-[Pre-chorus]
-    Dm  F/C  G/B
-And oh, my love
-    C       C/E   F   F/E
+    F                F                G
+But I can't stop to keep myself from thinking (oh no)
+   C
+I wonder how
+   G
+I wonder why
+   Em                Am
+I wonder where they are
+     F
+The days we had
+     F        F#7    G
+The songs we sang together (oh yeah)
+     F      G
+And all my love
+     C          Am
 I'm holding on forever
- Dm         Dm/E F                 Gsus4  G
-Reaching for a love that seems so far
+ Dm             F                  G
+Reaching for a love that seems so far.
 
 [Chorus]
-     F            C
+      F            C
 So I say a little prayer
-            F                   C
+             F                   C
 And hope my dreams will take me there
-          F                 C       Am    D/F#     G
-Where the skies are blue to see you once again, my love
-         F             C
+           F
+Where the skies are blue
+    C       Am7   D       G
+To see you once again my love
+     F                  C
 Overseas from coast to coast
-            F                C
+             F                C
 To find the place I love the most
-          F                   C       Am    D/F#
-Where the fields are green to see you once again...
+           F
+Where the fields are green
+    C       Am7   D
+To see you once again
 
-[Bridge]
-   E        E/G#  Am
+[Bridge 1]
+    E              Am
 To hold you in my arms
- D/F#            G
+    D              G
 To promise you my love
-   E        E/G#     Am
+    E                 Am
 To tell you from the heart
-       D/F#             Gsus4  G
+        D                G
 You're all I'm thinking of
 
 [Solo]
- C  G  Em  Am
-...
-    F                                 Gsus4  G
-And reaching for a love that seems so far
+         C           G          Em       Am
 
-[Outro]
-         G            D
-So, so I say a little prayer
-            G                   D
+[Bridge 2]
+     Dm             F                  G
+I'm reaching for a love that seems so far.
+
+[Chorus]
+      G            D
+So I say a little prayer
+             G                   D
 And hope my dreams will take me there
-          G                 D       Bm    E/G#     A
-Where the skies are blue to see you once again, my love
-    G                  D
+           G
+Where the skies are blue
+    D       Bm    E       A
+To see you once again my love
+     G                  D
 Overseas from coast to coast
-            G                D
+             G                D
 To find the place I love the most
-          G                   D       Bm    E/G#  A
-Where the fields are green to see you once again
+           G
+Where the fields are green
+    D       Bm    E       A
+To see you once again
 
-          G            D
-(My love) Say a little prayer
-                G             
+My love
+G             D
+Say a little prayer (it must be love)
+    G                   D
+My dreams will take me there
+           G
+Where the skies are blue (woah yeah)
+    D       Bm    E   A
+To see you once again   (oh my love)
+     G                  D
+Overseas from coast to coast
+             G                D
+To find the place I love the most
+           G
+Where the fields are green
+    D       Bm    E    A
+To see you once again
+    D
+My love
 
 ## If I Let You Go - Westlife
 
-If I Let You Go - Westlife
+If I Let You Go Chords by Westlife
 
+Tuning: E A D G B E Capo: No capo
+
+Westlife, If I Let You Go.
+Tabbed by <K.N.G.S.>™, eddsibal@mbox5.singnet.com.sg.
+
+Title: If I Let You Go
+Artist: Westlife
+Album: Westlife
+------------------------------
 Intro: Bb
 
-[Verse 1]
+Verse 1:
  Bb                   BbM7
 Day after day,  time pass away
  Eb                                F
@@ -7610,7 +7635,7 @@ Nobody knows I hide it inside
  Eb                                F
 I keep on searching but I can't find
 
-[Bridge 1]
+Brideg 1:
         Dm                       Gm
 The courage to show to letting you know
  Cm                             F
@@ -7620,7 +7645,7 @@ And once again I'm thinking about
  Cm                           F
 Taking the easy way out
 
-[Chorus]
+Chorus:
            C                      Am
 But if I let you go I will never know
                Dm                                  G7
@@ -7630,7 +7655,7 @@ Will I ever see you smiling back at me
  Dm            F         G           C
 How will I know if I let you go
 
-[Verse 2]
+Verse2:
  Bb                        BbM7
 Night after night, I hear myself say
  Eb                                   F
@@ -7640,7 +7665,7 @@ There's no one like you, you speak to my heart
  Eb                                F
 It's such a shame we're world's apart
 
-[Bridge 2]
+Bridge 2:
       Dm                       Gm
 I'm too shy to ask, I'm too proud to lose
       Cm                         F
@@ -7654,9 +7679,9 @@ Taking the easy way out
 
 Instrumental: C CM7 F G (2x)
 
-(Repeat Bridge - Only The Last Two Lines)
+(Repeat Bridge- Only The Last Two Lines)
 
-[Chorus] (1 Note Higher)
+Chorus: (1 Note Higher)
             D                     Bm
 But if I let you go I will never know
                Em                                  A7
@@ -7667,89 +7692,86 @@ Will I ever see you smiling back at me
 How will I know if I let you go
 
 (Repeat Chorus)
+------------------------------
+Enjoy the song!
 
 ## Flying Without Wings - Westlife
 
-Flying Without Wings - Westlife
+Flying Without Wings Chords by Westlife
+
+Tuning: E A D G B E Capo: No capo
+
+Westlife-Flying Without Wings
+
+Transcribed by Bones.
+
+(This is in the same key as original)
 
 [Verse 1]
-                          G
+N.C.                       G#
 Everybody's looking for a something
-                            Em
+                          Fm
 One thing that makes it all complete
-                                C
+                                 C#
 You'll find it in the strangest places
-                         D
+                               D#--D#7
 Places you never knew it could be
-                            G
-Some find it in the face of their children
-                              Em
-Some find it in their lover's eyes
-                        C
-Who can deny the joy it brings
-                               D
-When you've found that special thing
-                      G
-You're flying without wings
-                           G
-Some find it sharing every morning
-                        Em
-Some in their solitary lives
-                               C
-You'll find it in the words of others
-                           D
-A simple line can make you laugh or cry
-                              G
-You'll find it in the deepest friendship
-                         Em
-The kind you cherish all your life
-                                C
-And when you know how much it means
-                          D
-You've found that special thing
-                      G
-You're flying without wings
 
-[Chorus]
-           C               D
-So, impossible as they may seem
-              Em        D     G
-You've got to fight for every dream
-             C                      Cm
-Cos who's to know which one you let go
-                         D
-Would have made you complete
+                                    G#
+Some find it in the face of their children
+                              Fm
+Some find it in their lover's eyes
+                         C#
+Who can deny the joy it brings
+                                D#
+When you've found that special thing
+                       G#
+You're flying without wings
 
 [Verse 2]
-                              G
+Some find it sharing every morning
+Some in their solitary lives
+You'll find it in the words of others
+A simple line can make you laugh or cry
+
+You'll find it in the deepest friendship
+The kind you cherish all your life
+And when you know how much it means
+You've found that special thing
+You're flying without wings
+
+[Bridge]
+..( G# )     C#             D#
+So, impossible as it may seem
+              Fm         D#    G#
+You've got to fight for every dream
+              C#                   C#m
+Cos who's to know which one you let go
+                    D# ------- D#7
+Would have made you complete
+
+[Verse 3]
 Well, for me it's waking up beside you
-                           Em
 To watch the sunrise on your face
-                         C
 To know that I can say I love you
-                     D
 In any given time or place
-                             G
+
 It's little things that only I know
-                             Em
 Those are the things that make you mine
-                             C
 And it's like flying without wings
-                        D
 Cos you're my special thing
-                   G
 I'm flying without wings
 
-[Refrain]
-                                C
-And your're the place my life begins
-                       D
+[Outro]
+                              C#
+And you're the place my life begins
+                       D#
 And you'll be where it ends
-                   C
+                   C#
 I'm flying without wings
-                        D
+                       D#
 And that's the joy you bring
-                   G
+                    G#
 I'm flying without wings
 
 ## Payphone - Maroon 5
