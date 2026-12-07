@@ -1490,336 +1490,569 @@ Falling in love with you
 
 ## Endless Love - Diana Ross & Lionel Richie
 
+Endless Love - Diana Ross & Lionel Richie
+
+Tuning: E A D G B E
+Key: Bb
+Capo: No capo
+
 [Intro]
-Bb
+ Bb
 
-[Verse 1]
-[Bb]My love, there's only [Eb]you in my [Cm]life
-[F]The only [Bb]thing that's right
-[Bb]My first love, you're [Eb]every breath that I [Cm]take
-[F]You're every [Bb]step I [F/A]make
+[Verse]
+ Bb                     Eb              F
+My love, there's only you in my life
+                       Bb
+The only thing that's bright
+ Bb                            Eb                F
+My first love, you're every breath that I take
+              Bb          F
+You're every step I make
 
-[Chorus]
-[Eb]And I, [F]I [Bb]want to share
-[F/A]All my [Gm]love [Dm]with [Eb]you
-[Cm]No [F]one else will [Bb]do
-[Eb]And your eyes, your [Cm]eyes, your eyes
-[F]They tell me [Bb]how much [F/A]you [Gm]care
-[Eb]Oh yes, [Dm7]you will [Cm7]always [F]be
-My endless [Bb]love
+    Eb         F              Bb
+And I (I-I-I-I-I), I want to share
+ F      Gm   Dm  Eb           F
+All my lo--------ve with you
+                 Bb   Fm/Bb
+No one else will do
+         Eb                     F
+And your eyes (Your eyes, your eyes)
+                  Bb   F   Gm
+They tell me how much you care
+ F    Eb             Dm7  Cm7  Cm7/F
+Ooh yes, you will always be
+            Bb
+My endless love
 
-[Verse 2]
-[Bb]Two hearts, two [Eb]hearts that beat as [Cm]one
-[F]Our lives have [Bb]just begun
-[Bb]Forever, I'll [Eb]hold you close in my [Cm]arms
-[F]I can't re[Bb]sist your [F/A]charms
+ Bb                           Eb         F
+Two hearts, two hearts that beat as one
+                     Bb
+Our lives have just begun
+                               Eb              F
+Forever (Ohhh), I'll hold you close in my arms
+                      Bb
+I can't resist your charms
 
-[Chorus]
-[Eb]And love, [F]I'll be a [Bb]fool for [F/A]you
-I'm [Gm]sure [Eb]
-[F]You know I don't [Bb]mind, [Bb7]oh you know I don't mind
-[Eb]'Cause you, [F]you mean the [Bb]world to [F/A]me [Gm]
-Oh, [Eb]I know, [Dm7]I know
-[Cm7]I've found in [F]you my endless [Bb]love
+ F    Eb           F
+And love (Oh, love)
+           Bb   F  Gm   Dm   Eb   F
+I'll be a fool for you, I'm sure
+                  Bb         Fm/Bb
+You know I don't mind (Oh you know I don't mind)
 
-[Bridge]
-[Bb]  [Eb]  [F]  [Bb]
-[Bb]  [Eb]  [F]  [Bb]
-[Eb]And love, oh [F]love
-I'll be that [Bb]fool for [F/A]you, [Gm]I'm [Eb]sure
-[F]You know I don't [Bb]mind, [Bb7]oh you know I don't mind
-[Eb]And yes, [F]you'll be the [Bb]only [F/A]one [Gm]
-[Eb]'Cause no one can [Dm7]deny
-[Eb]This love I have in[Dm7]side
-[Eb]And I'll give it all to [Dm7]you
-My [Cm7]love, my [F]love
-My endless [Bb]love
+       Eb   F              Bb      F  Gm
+Cause you, you mean the world to me
+ F   Eb               Dm7            Cm7  Cm7/F
+Oh, I know (I know) I've found in you
+            Bb   Eb   F   Bb
+My endless love
+
+ Bb        Eb   F   Bb
+Bom Bom...
+
+          Eb            F
+Oooh, and love (Oh love)
+              Bb   F  Gm    F   Eb  F
+I'll be that fool for you, I'm sure
+                  Bb         Fm/Bb
+You know I don't mind (Oh you know I don't mind)
+
+     Eb   F                Bb  F  Gm  Dm
+And yes You'll be the on--ly one
+     Ebmaj7        Dm7
+'Cause no one can deny
+      Ebmaj7       Dm7
+This love I have inside
+         Ebmaj7          Dm7
+And I'll give it all to you
+ Cm7                  Cm7/F
+My love (My love, my love)
+             Bb  Eb  F  Bb
+My endless love
 
 ## You're Still the One - Shania Twain
 
-Capo di fret 1 (bunyi aslinya Eb)
+You're Still the One - Shania Twain
+
+Tuning: E A D G B E
+Capo: 1st fret
 
 [Intro]
-D  D/F#  G  A
-D  D/F#  G  A
+ D  D/F#   G  A
 
 [Verse 1]
-[D]Looks like we made it [D/F#]
-[G]Look how far we've come my [A]baby
-[D]We mighta took the long way [D/F#]
-[G]We knew we'd get there some[A]day
+  D           D/F#     G                A
+Looks like we made it, Look how far we've come my baby
+  D                 D/F#      G                   A
+We might'a took the long way,  We knew we'd get there someday
 
-[Pre-Chorus]
-[D]They said, "I bet [D/F#]they'll never [G]make it" [A]
-But [D]just look at us [G]holding [A]on
-We're still to[D]gether, still going [G]strong [A]
+[Refrain]
+  D       D/F#  G             A
+They said, "I bet they'll never make it"
+         D          G      A
+But just look at us holding on
+              D            G          A...
+We're still together still going strong
 
 [Chorus]
-[G]You're still the one that I [D]run to
-The [G]one that I belong to
-[Em]The only one I dream [A]of
-[D]You're still the one I want for [G]life [A]
-[G]You're still the one that I [D]love
-The [G]only one I dream of
-[Em]You're still the one I kiss good[A]night
+(You're still the one)
+ D                      G
+  You're still the one I run to
+ Em                 A
+  The one that I belong to
+ D                        G        A    G A
+  You're still the one I want for life  (You're still the one)
+
+ D                           G
+  You're still the one that I love
+ Em               A
+  The only one I dream of
+ D                        G         A
+  You're still the one I kiss good night
 
 [Verse 2]
-[D]Ain't nothin' better [D/F#]
-[G]We beat the odds to[A]gether
-[D]I'm glad we didn't listen [D/F#]
-[G]Look at what we would be [A]missin'
+  D           D/F#
+Ain't nothin' better
+  G          A
+We beat the odds together
+  D                D/F#
+I'm glad we didn't listen
+  G               A
+Look at what we would be missin'
 
-[Pre-Chorus]
-[D]They said, "I bet [D/F#]they'll never [G]make it" [A]
-But [D]just look at us [G]holding [A]on
-We're still to[D]gether, still going [G]strong [A]
+[Refrain]
+  D       D/F#  G             A
+They said, "I bet they'll never make it"
+         D          G      A
+But just look at us holding on
+              D            G          A...
+We're still together still going strong
 
 [Chorus]
-[G]You're still the one that I [D]run to
-The [G]one that I belong to
-[Em]The only one I dream [A]of
-[D]You're still the one I want for [G]life [A]
-[G]You're still the one that I [D]love
-The [G]only one I dream of
-[Em]You're still the one I kiss good[A]night
+(You're still the one)
+ D                      G
+  You're still the one I run to
+ Em                 A
+  The one that I belong to
+ D                        G        A    G A
+  You're still the one I want for life  (You're still the one)
 
-[Outro]
-[D]I'm so glad we made it [D/F#]
-[G]Look how far we've come my [A]baby
-D  D/F#  G  A
-D
+ D                           G
+  You're still the one that I love
+ Em               A
+  The only one I dream of
+ D                        G         A
+  You're still the one I kiss good night
+
+[Solo]
+ D  G    A
+
+[Chorus]
+(You're still the one)
+ D                      G
+  You're still the one I run to
+ Em                 A
+  The one that I belong to
+ D                        G        A    G A
+  You're still the one I want for life  (You're still the one)
+
+ D                           G
+  You're still the one that I love
+ Em               A
+  The only one I dream of
+ D                        G         A
+  You're still the one I kiss good night
+
+[Exterlude]
+ D             D/F#
+I'm so glad we made it
+ G                  A             D
+Look how far we've come my baby
 
 ## Put Your Head on My Shoulder - Paul Anka
 
+Put Your Head on My Shoulder - Paul Anka
+
+Tuning: E A D G B E
+Key: G
+Capo: No capo
+
 [Intro]
-G  Em  Am  D7
-G  C  G
+ G  Em  Am  D7(b9)
+ G  C  G
 
 [Verse 1]
-[G]Put your head on my [Em]shoulder
-[Am]Hold me in your [D7]arms, [G]ba[Em]by
-[Am]Squeeze me, oh, so [D7]tight, [G]show [Em]me
-[Am]That you [D7]love me, [G]too [C] [G]
+N.C.                Em
+Put your head on my shoulder
+ Am      D7(b9)      G   Em
+Hold me in your arms, baby
+ Am          D7(b9)      G      Em
+Squeeze me, oh, so tight, show me
+ Am       D7(b9)   G   Em   G
+That you love me, too
 
 [Verse 2]
-[G]Put your lips next to [Em]mine, dear
-[Am]Won't you [D7]kiss me once, [G]ba[Em]by
-[Am]Just a kiss good[D7]night, [G]may[Em]be
-[Am]You and [D7]I will fall in [G]love [C] [G]
+N.C.                  Em
+Put your lips next to mine, dear
+ Am        D7(b9)      G   Em
+Won't you kiss me once, baby
+ Am     D7(b9)        G    Em
+Just a kiss goodnight, maybe
+ Am      D7(b9)         G   C   G
+You and I will fall in love
 
 [Bridge]
-[D]People say that [G]love's a game
-A [D]game you just can't [G]win
-[F#7]If there's a way, I'll [Bm]find it some day
-And [A7]then this fool will rush [D]in [D7]
+ D               G
+People say that love's a game
+  D                   G
+A game you just can't win
+   F#7                 Bm
+If there's a way, I'll find it some day
+    A7                       D
+And then this fool will rush in
 
 [Verse 3]
-[G]Put your head on my [Em]shoulder
-[Am]Whisper [D7]in my ear, [G]ba[Em]by
-[Am]Words I [D7]want to hear, [G]tell [Em]me
-[Am]Tell me [D7]that you love me [G]too [C] [G]
+N.C.                Em
+Put your head on my shoulder
+ Am      D7(b9)   G   Em
+Whisper in my ear, baby
+ Am      D7(b9)      G      Em
+Words I want to hear, tell me
+ Am      D7(b9)           G
+Tell me that you love me too
+                          Eb
+(Tell me that you love me too)
 
 [Verse 4]
-[G]Put your head on my [Em]shoulder
-[Am]Whisper [D7]in my ear, [G]ba[Em]by
-[Am]Words I [D7]want to hear, [G]ba[Em]by
-[Am]Put your [D7]head on my [G]shoulder [C] [G]
-
-[Outro]
-[Am]Put your [D7]head on my [G]shoulder
-G  Em  Am  D7
-G
+N.C.                Fm
+Put your head on my shoulder
+ Bbm     Eb7(b9)  Ab  Fm
+Whisper in my ear, baby
+ Bbm     Eb7(b9)     Ab  Fm
+Words I want to hear, baby
+ Bbm      Eb          Ab     Fm  Bbm  Eb7(b9)  Ab
+Put your head on my shoulder
 
 ## How Deep Is Your Love - Bee Gees
 
-Capo di fret 1 (bunyi aslinya Eb)
+How Deep Is Your Love - Bee Gees
+
+Tuning: E A D G B E
+Capo: 1st fret
 
 [Intro]
-D  Dmaj7  Gmaj7  G/A
-D  Dmaj7  Gmaj7  G/A
+ D  Dmaj7  Gmaj7  G/A
+ D  Dmaj7  Gmaj7  G/A
 
 [Verse 1]
-[D]I know your eyes in the [F#m7]morning [Em7]sun
-[B7]I feel you [Em7]touch me in the [F#7]pouring [G/A]rain
-[D]And the moment that you [F#m7]wander [Bm7]far from me
-[Em7]I wanna feel you in my [G/A]arms again
+             D          F#m7    Em7
+I know your eyes in the morning sun
+ B7         Em7             F#7      G/A
+I feel you touch me in the pouring rain
+        D               F#m7   Bm7
+And the moment that you wander far from me
+        Em7                   G/A
+I wanna feel you in my arms again
 
 [Pre-Chorus]
-[Gmaj7]Then you come to me on a [F#m7]summer breeze
-[Em7]Keep me warm in your love, then you [C9]softly leave
-And it's [F#m7]me you need to [G/A]show
+         Gmaj7           F#m7
+Then you come to me on a summer breeze
+        Em7                         C9
+Keep me warm in your love, then you softly leave
+         F#m7           G/A
+And it's me you need to show
 
 [Chorus]
-[D]How deep is your love
-[Dmaj7]How deep is your love, how deep is your love
-[Gmaj7]I really mean to [Gm6]learn
-'Cause we're [D]living in a world of [Am]fools, [B7]breaking us down
-When they [Em7]all should let us [Gm6]be, we belong to you and [D]me
+    D
+How deep is your love
+                           Dmaj7
+How deep is your love, how deep is your love
+ Gmaj7              Gm6
+I really mean to learn
+             D                    Am/C               B7
+'Cause we're living in a world of fools, breaking us down
+                            Em7       Gm6            D
+When they all should let us be, we belong to you and me
 
 [Verse 2]
-[D]I believe in [F#m7]you [Em7]
-You [B7]know the door to [Em7]my [F#7]very [G/A]soul
-[D]You're the light in my [F#m7]deepest, [Bm7]darkest hour
-[Em7]You're my savior when I [G/A]fall
-
-[Pre-Chorus]
-[Gmaj7]And you may not think I [F#m7]care for you
-[Em7]When you know down inside that I [C9]really do
-And it's [F#m7]me you need to [G/A]show
+     F#m7    Em7
+I believe in you
+ B7            Em7       F#7   G/A
+You know the door to my very soul
+            D          F#m7    Bm7
+You're the light in my deepest darkest hour
+          Em7            G/A
+You're my saviour when I fall
+        Gmaj7           F#m7
+And you may not think I care for you
+         Em7                      C9
+When you know down inside that I really do
+        F#m7             G/A
+And it's me you need to show
 
 [Chorus]
-[D]How deep is your love
-[Dmaj7]How deep is your love, how deep is your love
-[Gmaj7]I really mean to [Gm6]learn
-'Cause we're [D]living in a world of [Am]fools, [B7]breaking us down
-When they [Em7]all should let us [Gm6]be, we belong to you and [D]me
+    D
+How deep is your love
+                           Dmaj7
+How deep is your love, how deep is your love
+ Gmaj7              Gm6
+I really mean to learn
+             D                    Am/C               B7
+'Cause we're living in a world of fools, breaking us down
+                            Em7       Gm6            D
+When they all should let us be, we belong to you and me
+
+[Instrumental]
+ D       F#m7    Em7   B7
+ Em7     F#7     G/A
+ D       F#m7    Bm7
+ Em7     G/A
+
+[Pre-Chorus]
+         Gmaj7           F#m7
+Then you come to me on a summer breeze
+        Em7                         C9
+Keep me warm in your love, then you softly leave
+         F#m7               G/A
+And it's me you need to show
+
+[Chorus]
+    D
+How deep is your love
+                           Dmaj7
+How deep is your love, how deep is your love
+ Gmaj7              Gm6
+I really mean to learn
+             D                    Am/C               B7
+'Cause we're living in a world of fools, breaking us down
+                            Em7       Gm6            D
+When they all should let us be, we belong to you and me
 
 [Interlude]
-D  Dmaj7  Gmaj7  G/A
-D  Dmaj7  Gmaj7  G/A
+D  F#m7  G/A
 
-[Verse 3]
-[D]I know your eyes in the [F#m7]morning [Em7]sun
-[B7]I feel you [Em7]touch me in the [F#7]pouring [G/A]rain
-[D]And the moment that you [F#m7]wander [Bm7]far from me
-[Em7]I wanna feel you in my [G/A]arms again
+[Chorus]
+    D                      Dmaj7
+How deep is your love, how deep is your love
+Gmaj7              Gm6
+I really mean to learn
+              D                   Am/C               B7
+'Cause we're living in a world of fools, breaking us down
+                            Em7       Gm6            D     G/A
+When they all should let us be, we belong to you and me
 
-[Outro]
-[Gmaj7]Then you come to me on a [F#m7]summer breeze
-[Em7]Keep me warm in your love, then you [C9]softly leave
-And it's [F#m7]me you need to [G/A]show
-[D]How deep is your love
-[Dmaj7]How deep is your love, how deep is your love
-[Gmaj7]I really mean to [Gm6]learn
-'Cause we're [D]living in a world of [Am]fools, [B7]breaking us down
-When they [Em7]all should let us [Gm6]be, we belong to you and [D]me
-D
+    D                      Dmaj7
+How deep is your love, how deep is your love
+Gmaj7              Gm6
+I really mean to learn
+             D                    Am/C               B7
+'Cause we're living in a world of fools, breaking us down
+                            Em7       Gm6            D
+When they all should let us be, we belong to you and me
 
 ## (They Long to Be) Close to You - Carpenters
 
+(They Long to Be) Close to You - Carpenters
+
+Tuning: E A D G B E
+Key: C
+Capo: No capo
+
 [Intro]
-Cadd9  C  Cadd9  C
-Cadd9  C  Cadd9  C
+ Cadd9 * C  x3
 
 [Verse 1]
-[C]Why do birds sudden[Cadd9]ly ap[B7]pear
-[Bm7]Every time you are [Em]near
-[C]Just like me, they [Cadd9]long to be
-[C]Close to [G]you
+ C      Cadd9 *          B7
+Why do birds suddenly appear
+     Bm           Em
+Everytime you are near
+ C         Cadd9 * C            Cadd9 *
+Just like me,     they long to be
+ C        G
+Close to you
 
 [Verse 2]
-[C]Why do stars fall [Cadd9]down from the [B7]sky
-[Bm7]Every time you walk [Em]by
-[C]Just like me, they [Cadd9]long to be
-[C]Close to [G]you
+ C      Cadd9                    B7
+Why do stars fall down from the sky
+     Bm            Em
+Everytime you walk by
+ C         Cadd9 C            Cadd9
+Just like me,   they long to be
+ C        G
+Close to you
 
-[Bridge]
-[C]On the day that you were [C6]born
-The [C]angels got to[C6]gether
-And [Bm7]decided to create a dream come [E7]true
-So they [C]sprinkled moon dust [C6]in your hair of [Am]gold
-And [D]starlight in your eyes of [D7]blue
+ C6 **  C        C6       C         C6           C
+On the day that you were born, the angels got together
+      Bm                           E  E7
+And decided to create a dream come true
+        C                  C6              Am
+So they sprinkled moondust in your hair of gold
+              C6      C       D
+And starlight in your eyes of blue
 
-[Verse 3]
-[C]That is why all the [Cadd9]girls in [B7]town
-[Bm7]Follow you all a[Em]round
-[C]Just like me, they [Cadd9]long to be
-[C]Close to [G]you [G7]
+ C       Cadd9                 B7
+That is why, all the girls in town
+       Bm        Em
+Follow you, all around
+ C         Cadd9 C            Cadd9
+Just like me,   they long to be
+ C        G  ***
+Close to you
 
-[Interlude]
-Cadd9  C  Cadd9  C
+ Db Dbadd9 C7  Cm Fm  Db Dbadd9 Db Dbadd9 Db Ab  ***
 
-[Verse 4]
-[Db]Why do birds sudden[Dbadd9]ly ap[C7]pear
-[Cm7]Every time you are [Fm]near
-[Db]Just like me, they [Dbadd9]long to be
-[Db]Close to [Ab]you
+ Db6    Db       Db6      Db        Db6          Db
+On the day that you were born, the angels got together
+      Cm                           F  F7
+And decided to create a dream come true
+        Db                 Db6             Bbm
+So they sprinkled moondust in your hair of gold
+              Db6             Eb
+And starlight in your eyes of blue
 
-[Verse 5]
-[Db]Why do stars fall [Dbadd9]down from the [C7]sky
-[Cm7]Every time you walk [Fm]by
-[Db]Just like me, they [Dbadd9]long to be
-[Db]Close to [Ab]you
+ Db      Dbadd9                C7
+That is why, all the girls in town
+       Cm        Fm
+Follow you, all around
+ Db        Dbadd9 Db           Dbadd9
+Just like me,    they long to be
+ Abmaj7
+Close to you
+ Db        Dbadd9 Db           Dbadd9
+Just like me,    they long to be
+ Db       Ab
+Close to you
 
-[Outro]
-[Db]On the day that you were [Db6]born
-The [Db]angels got to[Db6]gether
-And [Cm7]decided to create a dream come [F7]true
-So they [Db]sprinkled moon dust [Db6]in your hair of [Bbm]gold
-And [Eb]starlight in your eyes of [Eb7]blue
-[Db]That is why all the [Dbadd9]girls in [C7]town
-[Cm7]Follow you all a[Fm]round
-[Db]Just like me, they [Dbadd9]long to be
-[Db]Close to [Ab]you
-Db
+ Dbadd9      Db
+Wa-ah-ah-ah-ah
+ Ab
+Close to you
+ Dbadd9      Db
+Wa-ah-ah-ah-ah
+Ab
+Close to you
+Dbadd9      Db
+Wa-ah-ah-ah-ah
+Ab
+Close to you
+Dbadd9      Db
+Wa-ah-ah-ah-ah
+Ab
+Close to you
 
 ## Careless Whisper - George Michael
 
-[Intro]
-Dm7  Gm7  Bbmaj7  Am7
-Dm7  Gm7  Bbmaj7  Am7
+Careless Whisper - George Michael
+
+Tuning: E A D G B E
+Key: Dm
+Capo: No capo
 
 [Verse 1]
-[Dm7]I feel so un[Gm7]sure
-As I [Bbmaj7]take your hand and lead you [Am7]to the dance floor
-[Dm7]As the music dies, [Gm7]something in your eyes
-[Bbmaj7]Calls to mind a silver screen
-And [Am7]all its sad goodbyes
+ Dm7             Gm7   Bb
+I feel so unsure as I take your hand and lead you
+ Am7                 Dm
+To the dance floor; As the music dies
+ Gm7                     Bb
+ Something in your eyes Calls to mind a silver screen
+    Am7
+And all it's sad goodbyes
 
 [Chorus]
-[Dm7]I'm never gonna dance again
-[Gm7]Guilty feet have got no rhythm
-[Bbmaj7]Though it's easy to pretend
-I [Am7]know you're not a fool
-I should have [Dm7]known better than to cheat a friend
-And [Gm7]waste the chance that I've been given
-So I'm [Bbmaj7]never gonna dance again
-The [Am7]way I danced with you
+ Dm7                           Gm7                     Am7
+ I'm never gonna dance again, Guilty feet have got no rhythm,
+ Bb                              Am7
+ Though it's easy to pretend, I know you're not a fool
+ Dm7
+Should have known better than to cheat a friend
+    Gm7                             Am7
+And waste the chance that I've been given
+ Bb
+ So I'm never gonna dance again
+    Am7
+The way I danced with you.
 
 [Instrumental]
-Dm7  Gm7  Bbmaj7  Am7
+ Dm7 Gm7 Bb Am7
 
 [Verse 2]
-[Dm7]Time can never mend
-The [Gm7]careless whispers of a good friend
-[Bbmaj7]To the heart and mind, ignorance is kind
-There's no [Am7]comfort in the truth, pain is all you'll find
+ Dm7               Gm7
+Time can never mend
+    Bb                Am7
+The careless whispers of a good friend
+ Dm7
+ To the heart and mind
+ Gm7
+ Ignorance is kind
+ Bb
+There's no comfort in the truth
+ Am7
+Pain is all you'll find
 
 [Chorus]
-[Dm7]I'm never gonna dance again
-[Gm7]Guilty feet have got no rhythm
-[Bbmaj7]Though it's easy to pretend
-I [Am7]know you're not a fool
-I should have [Dm7]known better than to cheat a friend
-And [Gm7]waste the chance that I've been given
-So I'm [Bbmaj7]never gonna dance again
-The [Am7]way I danced with you
+ Dm7                           Gm7                     Am7
+ I'm never gonna dance again, Guilty feet have got no rhythm,
+ Bb                              Am7
+ Though it's easy to pretend, I know you're not a fool
+ Dm7
+Should have known better than to cheat a friend
+    Gm7                              Am7
+And waste the chance that I've been given
+ Bb
+ So I'm never gonna dance again
+    Am7
+The way I danced with you.
+
+[Instrumental]
+ Dm7 Gm7 Bb Am7
+ Dm7 Gm7 Bb Am7
 
 [Verse 3]
-[Dm7]Tonight the music seems so loud [Gm7]
+  Dm7
+Tonight the music seems so loud
+  Gm7
 I wish that we could lose this crowd
-[Bbmaj7]Maybe it's better this way
-We'd [Am7]hurt each other with the things we want to say
-We could have [Dm7]been so good together
-We could have [Gm7]lived this dance forever
-But [Bbmaj7]now, who's gonna dance with me?
-Please [Am7]stay
+ Bb
+Maybe it's better this way
+     Am7
+We'd hurt each other with the things we'd wanna say
+
+   Dm7
+We could have been so good together
+   Gm7
+We could have lived this dance forever
+    Bb                         Am7
+But now who's gonna dance with me?
+
+Please stay
 
 [Chorus]
-[Dm7]I'm never gonna dance again
-[Gm7]Guilty feet have got no rhythm
-[Bbmaj7]Though it's easy to pretend
-I [Am7]know you're not a fool
-I should have [Dm7]known better than to cheat a friend
-And [Gm7]waste the chance that I've been given
-So I'm [Bbmaj7]never gonna dance again
-The [Am7]way I danced with you
+ Dm7                           Gm7                     Am7
+ I'm never gonna dance again, Guilty feet have got no rhythm,
+ Bb                              Am7
+ Though it's easy to pretend, I know you're not a fool
+Dm7
+Should have known better than to cheat a friend
+    Gm7                             Am7
+And waste the chance that I've been given
+Bb
+ So I'm never gonna dance again
+    Am7
+The way I danced with you.
+
+[Instrumental]
+Dm7 Gm7 Bb Am7
 
 [Outro]
-[Dm7]  [Gm7]  [Bbmaj7]  [Am7]
-Now that you're [Dm7]gone
-[Gm7]  [Bbmaj7]  [Am7]
-Dm7
+ Dm7             Gm7                     Bb   Am7
+(Now that you're gone) Now that you're gone
+ Dm7               Gm7                              Bb
+(Now that you're gone) Was what I did so wrong, so wrong
+                Am7
+That you had to leave me alone
+
+Dm7 Gm7 Bb Am7
+Dm7 Gm7 Bb Am7
 
 ## My Heart Will Go On - Celine Dion
 
