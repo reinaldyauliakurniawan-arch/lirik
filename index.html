@@ -75,8 +75,11 @@
 
     <!-- Single song -->
     <section class="view song" id="song" aria-label="Lagu" hidden>
-      <input id="title" class="song-title" placeholder="Judul lagu" aria-label="Judul lagu"
-             autocomplete="off" spellcheck="false">
+      <div class="song-title-row">
+        <input id="title" class="song-title" placeholder="Judul lagu" aria-label="Judul lagu"
+               autocomplete="off" spellcheck="false">
+        <button class="video-pill" id="video-pill" type="button" hidden aria-label="Tampilkan video">▶ Video</button>
+      </div>
       <input id="artist" class="song-artist" placeholder="Penyanyi (opsional)" aria-label="Penyanyi"
              autocomplete="off" spellcheck="false">
       <input id="video-url" class="song-video-url" placeholder="URL video YouTube (opsional)"
@@ -92,7 +95,6 @@
           <button class="video-minimize" id="video-minimize" type="button" aria-label="Kecilkan video">−</button>
           <div class="video-frame" id="video-frame"></div>
         </aside>
-        <button class="video-pill" id="video-pill" type="button" hidden aria-label="Tampilkan video">▶ Video</button>
       </div>
     </section>
   </main>

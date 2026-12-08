@@ -1256,11 +1256,15 @@ body[data-mode="edit"] .dock {
 }
 .video-minimize:hover { color: var(--ink); background: var(--surface); }
 
+.song-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.song-title-row .song-title { flex: 1; margin-bottom: 0; }
+
 .video-pill {
-  position: fixed;
-  right: 1rem;
-  bottom: 6.5rem;
-  z-index: 40;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -1273,8 +1277,9 @@ body[data-mode="edit"] .dock {
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
-  box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 35%, transparent);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--ink) 25%, transparent);
   transition: transform 180ms var(--ease), box-shadow 180ms var(--ease);
+  flex-shrink: 0;
 }
-.video-pill:hover { transform: translateY(-2px); }
-.video-pill:active { transform: translateY(0) scale(0.97); }
+.video-pill:hover { transform: translateY(-1px); }
+.video-pill:active { transform: scale(0.97); }
