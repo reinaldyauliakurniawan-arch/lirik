@@ -1217,20 +1217,12 @@ body[data-mode="edit"] .dock {
 }
 
 .song-body.has-video {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1.2rem;
+  display: block;
 }
 
 @media (min-width: 900px) {
   .song-body.has-video {
-    grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
-    align-items: start;
-  }
-  .song-video {
-    position: sticky;
-    top: 6rem;
-    margin-top: 0;
+    display: block;
   }
 }
 
@@ -1265,6 +1257,15 @@ body[data-mode="edit"] .dock {
   margin-bottom: 6px;
 }
 .song-title-row .song-title { flex: 1; margin-bottom: 0; }
+
+.song-title-row .song-video {
+  flex: 0 0 auto;
+  width: 200px;
+  max-width: 40vw;
+  margin-top: 0;
+  border-radius: 12px;
+  position: relative;
+}
 
 .video-pill {
   display: inline-flex;

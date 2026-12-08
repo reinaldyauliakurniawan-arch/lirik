@@ -78,6 +78,10 @@
       <div class="song-title-row">
         <input id="title" class="song-title" placeholder="Judul lagu" aria-label="Judul lagu"
                autocomplete="off" spellcheck="false">
+        <aside class="song-video" id="video-panel" hidden>
+          <button class="video-minimize" id="video-minimize" type="button" aria-label="Kecilkan video">−</button>
+          <div class="video-frame" id="video-frame"></div>
+        </aside>
         <button class="video-pill" id="video-pill" type="button" hidden aria-label="Tampilkan video">▶ Video</button>
       </div>
       <input id="artist" class="song-artist" placeholder="Penyanyi (opsional)" aria-label="Penyanyi"
@@ -91,10 +95,6 @@
                     placeholder="Tempel lirik dan akor di sini…" hidden></textarea>
           <button id="delete-song" class="delete-btn" hidden>Hapus lagu</button>
         </div>
-        <aside class="song-video" id="video-panel" hidden>
-          <button class="video-minimize" id="video-minimize" type="button" aria-label="Kecilkan video">−</button>
-          <div class="video-frame" id="video-frame"></div>
-        </aside>
       </div>
     </section>
   </main>
