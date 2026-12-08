@@ -49,7 +49,7 @@
     tpUp: document.getElementById('transpose-up')
   };
 
-  var SEED_VERSION = 8;
+  var SEED_VERSION = 9;
   var PER_PAGE = 20;
 
   /* Gulir: satu level = 7 px/s, 20 level (0-140 px/s). Nilai yang disimpan tetap
@@ -101,17 +101,35 @@
     return Array.isArray(window.LirikSeed) ? window.LirikSeed : [];
   }
 
+  /* Lagu bawaan diperbarui setiap SEED_VERSION. Selain menambah lagu baru,
+     teks/title/artist lagu bawaan yang sudah ada juga disegarkan supaya
+     perbaikan lirik/akor di seed.js benar-benar sampai ke pustaka lama,
+     tanpa menghilangkan lagu yang dibuat sendiri oleh pengguna. */
   function withBundled(songs, version) {
     if (version === SEED_VERSION) return songs;
-    var known = {};
-    songs.forEach(function (song) { known[song.id] = true; });
+    var byId = {};
+    songs.forEach(function (song, index) { if (song && song.id) byId[song.id] = index; });
     var now = Date.now();
-    var added = bundledSongs()
-      .filter(function (song) {
-        return song && typeof song.id === 'string' && song.text && !known[song.id];
-      })
-      .map(function (song, index) {
-        return {
+    var bundled = bundledSongs();
+    var list = songs.slice();
+    var added = [];
+
+    bundled.forEach(function (song, index) {
+      if (!song || typeof song.id !== 'string' || !song.text) return;
+      var idx = byId[song.id];
+      if (idx != null) {
+        var current = list[idx];
+        list[idx] = {
+          id: song.id,
+          title: song.title || '',
+          artist: song.artist || '',
+          text: song.text,
+          semitones: (current && typeof current.semitones === 'number') ? current.semitones : 0,
+          createdAt: (current && current.createdAt) || now,
+          updatedAt: now - index
+        };
+      } else {
+        added.push({
           id: song.id,
           title: song.title || '',
           artist: song.artist || '',
@@ -119,9 +137,11 @@
           semitones: 0,
           createdAt: now,
           updatedAt: now - index
-        };
-      });
-    return added.concat(songs);
+        });
+      }
+    });
+
+    return added.concat(list);
   }
 
   function loadStore() {
