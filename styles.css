@@ -867,6 +867,7 @@ body[data-chordless="true"] .chord-row { display: none; }
   border-radius: 999px;
   color: var(--ink);
   text-decoration: none;
+  cursor: pointer;
   transition: background 200ms var(--ease), transform 140ms var(--ease-out);
 }
 .nav-btn[hidden] { display: none; }

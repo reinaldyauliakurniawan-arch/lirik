@@ -73,6 +73,11 @@
   var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '', page: 1, reharmKey: null, videoMinimized: false };
 try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; } catch (e) {}
 
+  /* State tombol "Lagu acak": daftar id lagu yang belum pernah keluar, supaya
+     tidak mengulang sampai semua lagu di daftar terlihat sudah pernah keluar. */
+  var randomRemaining = null;
+  var randomOrderKey = null;
+
   var playing = false;
   var rafId = 0;
   var lastTs = 0;
@@ -1110,15 +1115,20 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
     var order = navOrder();
     var song = currentSong();
     if (!song || order.length < 2) return;
-    var index = -1;
-    for (var i = 0; i < order.length; i++) {
-      if (order[i].id === song.id) { index = i; break; }
+    var key = order.map(function (s) { return s.id; }).join('\u0001');
+    if (randomRemaining === null || randomOrderKey !== key) {
+      randomRemaining = order.map(function (s) { return s.id; });
+      randomOrderKey = key;
     }
-    var pick = index;
-    while (pick === index) {
-      pick = Math.floor(Math.random() * order.length);
+    var curId = song.id;
+    randomRemaining = randomRemaining.filter(function (id) { return id !== curId; });
+    if (randomRemaining.length === 0) {
+      randomRemaining = order.map(function (s) { return s.id; }).filter(function (id) { return id !== curId; });
     }
-    location.hash = '#/song/' + encodeURIComponent(order[pick].id);
+    var ri = Math.floor(Math.random() * randomRemaining.length);
+    var pickId = randomRemaining[ri];
+    randomRemaining.splice(ri, 1);
+    location.hash = '#/song/' + encodeURIComponent(pickId);
   });
 
   refs.chordless.addEventListener('click', function () {
