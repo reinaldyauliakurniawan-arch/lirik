@@ -864,6 +864,7 @@ body[data-chordless="true"] .chord-row { display: none; }
   place-items: center;
   width: 32px;
   height: 32px;
+  border: 0;
   border-radius: 999px;
   color: var(--ink);
   text-decoration: none;
