@@ -75,19 +75,23 @@
 
     <!-- Single song -->
     <section class="view song" id="song" aria-label="Lagu" hidden>
-      <div class="song-title-row">
-        <input id="title" class="song-title" placeholder="Judul lagu" aria-label="Judul lagu"
-               autocomplete="off" spellcheck="false">
+      <div class="song-header">
+        <div class="song-meta">
+          <div class="song-title-row">
+            <input id="title" class="song-title" placeholder="Judul lagu" aria-label="Judul lagu"
+                   autocomplete="off" spellcheck="false">
+            <button class="video-pill" id="video-pill" type="button" hidden aria-label="Tampilkan video">▶ Video</button>
+          </div>
+          <input id="artist" class="song-artist" placeholder="Penyanyi (opsional)" aria-label="Penyanyi"
+                 autocomplete="off" spellcheck="false">
+          <input id="video-url" class="song-video-url" placeholder="URL video YouTube (opsional)"
+                 aria-label="URL video YouTube" autocomplete="off" spellcheck="false">
+        </div>
         <aside class="song-video" id="video-panel" hidden>
           <button class="video-minimize" id="video-minimize" type="button" aria-label="Kecilkan video">−</button>
           <div class="video-frame" id="video-frame"></div>
         </aside>
-        <button class="video-pill" id="video-pill" type="button" hidden aria-label="Tampilkan video">▶ Video</button>
       </div>
-      <input id="artist" class="song-artist" placeholder="Penyanyi (opsional)" aria-label="Penyanyi"
-             autocomplete="off" spellcheck="false">
-      <input id="video-url" class="song-video-url" placeholder="URL video YouTube (opsional)"
-             aria-label="URL video YouTube" autocomplete="off" spellcheck="false">
       <div class="song-body" id="song-body">
         <div class="song-lyrics">
           <div id="reader" class="reader" role="tabpanel" aria-labelledby="tab-read" tabindex="0"></div>

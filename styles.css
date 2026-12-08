@@ -1250,21 +1250,50 @@ body[data-mode="edit"] .dock {
 }
 .video-minimize:hover { color: var(--ink); background: var(--surface); }
 
+.song-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: stretch;
+  margin-bottom: 0.5rem;
+}
+
+.song-meta {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
 .song-title-row {
   display: flex;
   align-items: center;
   gap: 8px;
-  margin-bottom: 6px;
+  margin-bottom: 0;
 }
 .song-title-row .song-title { flex: 1; margin-bottom: 0; }
 
-.song-title-row .song-video {
-  flex: 0 0 auto;
-  width: 360px;
+.song-video {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--stroke), var(--shadow);
+  aspect-ratio: 16 / 9;
+  width: 300px;
+  height: auto;
   max-width: 50vw;
   margin-top: 0;
-  border-radius: 12px;
-  position: relative;
+}
+
+@media (max-width: 640px) {
+  .song-header { grid-template-columns: 1fr; }
+  .song-video {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    min-width: 0;
+  }
 }
 
 .video-pill {
