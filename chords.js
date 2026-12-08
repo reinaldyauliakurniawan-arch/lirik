@@ -12,9 +12,9 @@
   var FLAT = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'];
   var SEMITONES = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
 
-  var CHORD_RE = /^([A-G])([#b]?)([^/]*)(?:\/([A-G])([#b]?))?$/;
-  var SUFFIX_RE = /^(?:maj|min|m|M|dim|aug|sus|add|no|°|ø|Δ|\+|-|\(|\)|\d|[#b])*$/;
-  var SEPARATOR_RE = /^(?:[|:\-–—]+|\/|x\d+)$/i;
+  var CHORD_RE = /^([A-G])([#b]?)([^/]*(?:\/\d+)?)(?:\/([A-G])([#b]?))?$/;
+  var SUFFIX_RE = /^(?:maj|min|m|M|dim|aug|sus|add|no|°|ø|Δ|\+|-|\(|\)|\d|[#b]|\/)*$/;
+  var SEPARATOR_RE = /^(?:[|:\-–—]+|\/|x\d+|\d+x|%|\.{2,}|\|*N\.?C\.?\|*|\/.*\/|\([^)]*\)|\[[^\]]*\]|\(|\)|[A-G][#b]?\.{2,}|\d+x\d+|\.{2,}\(?|\|+\(?[^)]*\)?\|*)$/i;
 
   function normalize(amount) {
     var n = Math.round(Number(amount) || 0) % 12;
@@ -56,7 +56,7 @@
   }
 
   function unwrap(token) {
-    var m = /^\[([^\]]*)\]$/.exec(token.trim());
+    var m = /^[\[\(]([^\]\)]*)[\]\)]$/.exec(token.trim());
     return m ? m[1].trim() : token.trim();
   }
 
@@ -66,8 +66,17 @@
     var tokens = line.trim().split(/\s+/);
     var chords = 0;
     for (var i = 0; i < tokens.length; i++) {
-      if (SEPARATOR_RE.test(tokens[i])) continue;
-      if (isChordToken(unwrap(tokens[i]))) { chords += 1; continue; }
+      var tok = tokens[i];
+      var inner = unwrap(tok);
+      // bracketed/parenthesized: chord if inner is a chord, separator otherwise
+      var wrapped = /^[\[\(]/.test(tok) && /[\]\)]$/.test(tok);
+      if (wrapped) {
+        if (isChordToken(inner)) { chords += 1; continue; }
+        if (SEPARATOR_RE.test(tok)) continue;
+        return false;
+      }
+      if (SEPARATOR_RE.test(tok)) continue;
+      if (isChordToken(inner)) { chords += 1; continue; }
       return false;
     }
     return chords > 0;
