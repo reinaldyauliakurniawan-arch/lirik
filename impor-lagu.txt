@@ -47,9 +47,12 @@ In other words,    In other words    I love you!
 
 Nothing's Gonna Change My Love for You - George Benson
 
-C (Capo 1st fret)
+Tuning: E A D G B E Key: Db Capo: 1st fret
 
-[Verse 1]
+C
+Capo 1st fret
+[Verse]
+
      C              G/B              Am
 If I had to live my life without you near me
     Em/G              Fmaj7    C/E
@@ -73,7 +76,9 @@ Hold me now touch me now
  F               F/G               G
 I don't want to live without you
 
+
 [Chorus]
+
  C                         Fmaj7
 Nothing's gonna change my love for you
     G                        E7
@@ -92,7 +97,9 @@ You ought to know by now how much I love you
  F               F/G                C
 Nothing's gonna change my love for you
 
-[Verse 2]
+
+[Verse]
+
  C            G/B            Am
 If the road ahead is not so easy
     Em/G               Fmaj7       C/E
@@ -115,7 +122,9 @@ Hold me now touch me now
  F               F/G                  G
 I don't want to live without you
 
+
 [Chorus]
+
  C                         Fmaj7
 Nothing's gonna change my love for you
     G                        E7
@@ -134,7 +143,9 @@ You ought to know by now how much I love you
 F               Ab
 Nothing's gonna change my love for you
 
+
 [Chorus]
+
 Db                        Gbmaj7
 Nothing's gonna change my love for you
     Ab                       F7
@@ -144,11 +155,15 @@ Bbm             Eb7
 Gb                   Ab
   I'll never ask for more than your love
 
+
 [Interlude]
+
 E     A    B       G#
 C#m   F#m  G#sus4  G#7
 
+
 [Chorus]
+
 Db                        Gbmaj7
 Nothing's gonna change my love for you
     Ab                        F7
@@ -180,130 +195,237 @@ Nothing’s gonna change my love for you.
 
 Can't Take My Eyes Off You - Frankie Valli
 
-Capo 5th fret
+Tuning: E A D G B E Capo: 2nd fret
 
-[Intro]
- D  Dm  C  x2
+Capo 2nd fret
 
 [Verse 1]
-                C
-You're just too good to be true.
-              Cmaj7
-Can't take my eyes off you.
-              C7
-You'd be like heaven to touch.
-        F
-I wanna hold you so much.
-        Fm
-At long last love has arrived.
-            C
-And I thank God I'm alive.
+
                 D
-You're just too good to be true.
- Dm            C
-Can't take my eyes off you.
+You're just too good to be true
+              Dmaj7
+Can't take my eyes off you
+              D7sus4
+You'd be like heaven to touch
+        G
+I wanna hold you so much
+              Gm
+At long last love has arrived
+            D
+And I thank God I'm alive
+                E              Em
+You're just too good to be true
+              D
+Can't take my eyes off you
 
 [Verse 2]
-           C
-Pardon the way that I stare.
-                Cmaj7
-There's nothing else to compare.
-             C7
-The sight of you leaves me weak.
-             F
-There are no words left to speak.
-           Fm
-But if you feel like I feel.
-            C
-please let me know that it's real.
-                D
-You're just too good to be true.
- Dm            C
-Can't take my eyes off you.
+
+           D
+Pardon the way that I stare
+                Dmaj7
+There's nothing else to compare
+             D7sus4
+The sight of you leaves me weak
+                   G
+There are no words left to speak
+          Gm
+So if you feel like I feel
+              D
+Please let me know that it's real
+                E              Em
+You're just too good to be true
+              D
+Can't take my eyes off of you
 
 [Bridge]
- Dm              G
-Duh duh duh duh duh dup dup duh
- C               Am
-Duh duh duh duh duh dup dup duh
- Dm              G
-Duh duh duh duh duh dup dup duh
- C               A
-Duh duh duh duh duuuuuh
+
+ Em                A
+Daa da daa da Daa da da da da
+ D                 Bm
+Daa da daa da Daa da da da da
+ Em                A
+Daa da daa da Daa da da da da
+ D           Bm
+Daa da daa da Daa
 
 [Chorus]
-           Dm7               G
-I love you baby  and if it's quite all right,
-           Em               Am7
-I need you baby to warm the lonely night
-           Dm7   G                  C
-I love you baby, Trust in me when I say
- A          Dm7                G
- Oh pretty baby, don't let me down, I pray.
-          Em               Am7
-Oh pretty baby, now that I found you, stay.
-           Dm7                       Bb7
-And let me love you, oh baby. Let me love you.
+
+           Em                A7
+I love you baby, and if it's quite alright
+           F#m7              Bm7
+I need you baby, to warm the lonely nights
+           Em    A7                 D   B7#9
+I love you baby, trust in me when I say
+          Em                   A7
+Oh pretty baby, don't bring me down I pray
+          F#m7                Bm7
+Oh pretty baby, now that I've found you stay
+           Em               C6
+And let me love you, let me love you
 
 [Verse 3]
-                Eb
-You're just too good to be true.
-              Ebmaj7
-Can't take my eyes off you.
-              Eb7
-You'd be like heaven to touch.
-        Ab
-I wanna hold you so much.
-        Abm
-At long last love has arrived.
-            Eb
-And I thank God I'm alive.
+
                 F
-You're just too good to be true.
- Fm            Eb
-Can't take my eyes off you.
+You're just too good to be true
+              Fmaj7
+Can't take my eyes off you
+              F7
+You'd be like heaven to touch
+        Bb
+I wanna hold you so much
+        Bbm
+At long last love has arrived
+            F
+And I thank God I'm alive
+                G              Gm
+You're just too good to be true
+              F
+Can't take my eyes off you
 
 [Bridge]
- Dm              G
-Duh duh duh duh duh dup dup duh
- C               A
-Duh duh duh duh duuuuuh
+
+Em
+Daa da daa da Daa da da da da
+Bm7           Bm
+Daa da daa da Daa
 
 [Chorus]
-           Dm7               G
-I love you baby  and if it's quite all right,
-           Em               Am7
-I need you baby to warm the lonely night
-           Dm7   G                  C         A
-I love you baby, Trust in me when I say
-A         Dm7                G
-Oh pretty baby, don't let me down, I pray.
-          Em               Am7
-Oh pretty baby, now that I found you, stay.
-           Dm7                       Fm
-And let me love you, oh baby. Let me love you.
+
+           Em                A7
+I love you baby, and if it's quite alright
+           F#m7              Bm7
+I need you baby, to warm the lonely nights
+           Em    A7                 D       B7#9
+I love you baby, trust in me when I say
+          Em                   A7
+Oh pretty baby, don't bring me down I pray
+          F#m7                Bm7
+Oh pretty baby, now that I've found you stay
+          Em      A7                 D        Bm7
+Oh pretty baby, trust in me when I say
+           Em                A7
+I need you baby, oh when you come my way
+          F#m7                Bm7
+Oh pretty baby, now that I've found you stay
+           Em                     A7
+And let me love you, baby, let me love you
 
 ## When You Say Nothing at All - Ronan Keating
 
 When You Say Nothing at All - Ronan Keating
 
+Tuning: E A D G B E Key: G Capo: No capo
+
 [Intro]
+
  G  D  C  D   x2
 
 [Verse 1]
+
  G        D        Cadd9        D           G      D   Cadd9   D
 It's amazing how you can speak right to my heart
- G
+ G         D      Cadd9          D           G      D   Cadd9   D
+Without saying a word, you can light up the dark
+ Cadd9                D
+Try as I may, I can never explain
+ G      D             Cadd9        D
+What I hear when you don't say a thing
+
+[Chorus]
+
+     G             D            Cadd9         D
+The smile on your face lets me know that you need me
+          G              D           Cadd9       D
+There's a truth in your eyes saying you'll never leave me
+    G       D                      Cadd9                  D       Em  D/F#
+The touch of your hand says you'll catch me where ever I fall
+ Cadd9             D                       G   D   Cadd9   D
+You say it best,  when you say nothing at all
+
+[Interlude]
+
+ G   D   C    D
+
+[Verse 2]
+
+ G       D          Cadd9       D           G      D   Cadd9   D
+All day long I can hear people talking out loud
+ Em       Bm          Cadd9     D              G      D   Cadd9   D
+But when you hold me near, you drown out the crowd
+ Cadd9                     D
+Try as they may, they can never define
+ G             D           Cadd9         D
+What's been said between your heart and mine
+
+[Chorus]
+
+    G              D            Cadd9         D
+The smile on your face lets me know that you need me
+          G              D           Cadd9       D
+There's a truth in your eyes saying you'll never leave me
+    G              D               Cadd9                 D        Em  D/F#
+The touch of your hand says you'll catch me where ever I fall
+ Cadd9            D                        ( E )
+You say it best,  when you say nothing at all
+
+[Interlude]
+
+ E B Asus2 B  x3
+ Asus2  B
+
+[Chorus]
+
+    G              D            Cadd9         D
+The smile on your face lets me know that you need me
+          G              D           Cadd9                Cadd9
+There's a truth in your eyes saying you'll never leave me
+
+(softer)
+
+    G              D                Cadd9                D      Em  D/F#
+The touch of your hand says you'll catch me where ever I fall
+ Cadd9             D                        G   D   Cadd9   D
+You say it best,  when you say nothing at all
+
+[Interlude]
+
+ G  D  Cadd9 D
+
+[Outro]
+
+ G           D               Cadd9       D
+(You say it best,  when you say nothing at all)
+ G           D                  Cadd9       D
+(You say it best,  when you say nothing at all)
+ G                 D         Cadd9         D
+ The smile on your face, The truth in your eyes
+
+(You say it best,  when you say nothing at all)
+     G             D             Cadd9         D
+ The touch of your hand, lets me know that you need me
+
+(You say it best,  when you say nothing       at all)
+ G           D                  Cadd9       D
+(You say it best,  when you say nothing at all)
+ G           D                  Cadd9       D
+(You say it best,  when you say nothing at all)
 
 ## Till There Was You - The Beatles
 
 Till There Was You - The Beatles
 
+Tuning: E A D G B E Key: F Capo: No capo
+
+Till There Was You chords
+The Beatles  1963  (Meredith Willson 1957)
+
 [Intro]
+
  F  Gm  C  C7
  F  Gm  C  C7
 
 [Verse]
+
            F
 There were bells on a hill
       Gm               Bbm
@@ -323,12 +445,14 @@ No I never saw them at all
 Till there was you
 
 [Pre-Chorus]
+
                Bb         Bbm       F
 Then there was music, and wonderful roses
-     D7          Gm             G7         C         Caug
+     D7          Gm             G7         C         Caug *
 They tell me, in sweet fragrant meadows of dawn, and you
 
 [Chorus]
+
           F
 There was love, all around
       Gm             Bbm
@@ -339,12 +463,14 @@ No I never heard it at all
 Till there was you
 
 [Pre-Chorus]
+
                Bb         Bbm       F
 Then there was music, and wonderful roses
-     D7          Gm             G7         C        Caug
+     D7          Gm             G7         C        Caug *
 They tell me, in sweet fragrant meadows of dawn and you
 
 [Chorus]
+
           F
 There was love, all around
       Gm             Bbm
@@ -2695,59 +2821,126 @@ Tell me right now baby,
 
 ## If I Ain't Got You - Alicia Keys
 
+If I Ain't Got You - Alicia Keys
+
+Tuning: E A D G B E Key: G Capo: No capo
+
 [Intro]
-Cmaj7  Bm7  Am7  Gmaj7
-Cmaj7  Bm7  Am7  Gmaj7
+
+ Cmaj7      Bm7      Am7      Gmaj7    Am7 Bm7
+ Cmaj7      Bm7     Bbm7 Am7      Gmaj7
 
 [Verse 1]
-[Gmaj7]Some people live for the [Em7]fortune
-[Am7]Some people live just for the [D9]fame
-[Gmaj7]Some people live for the [G#dim7]power, yeah
-[Am7]Some people live just to play the [D9]game
+
+ Am7 Gmaj7                     Em7
+          Some people live for the fortune
+ Am7                               D9
+    Some people live just for the fame
+ Am7 Gmaj7                          G#dim7
+          Some people live for the power, yeah
+ Am7                                   D9
+    Some people live just to play the game
 
 [Pre-Chorus]
-[Gmaj7]Some people think that the [Am7]physical things
-De[Bm7]fine what's with[Am7]in
-And [Gmaj7]I've been there be[Am7]fore
-But [Bm7]that life's a [Am7]bore
-So [Gmaj7]full of the [Am7]super[Bm7]ficial
+
+ Gmaj7       Am7            Bm7      Am7
+Some people think that the physical things
+  Gmaj7  Am7      Bm7    Cmaj7
+Define   what's within
+ Bm7 Am7  Gmaj7        Am7
+And I've been there before
+    Bm7           Am7
+But that life's a bore
+   Gmaj7       Am7    Bm7
+So full of the superficial
 
 [Chorus]
-[Cmaj7]Some people want it all
-[Bm7]But I don't want nothing at all
-[Am7]If it ain't you baby
-[Gmaj7]If I ain't got you baby
-[Cmaj7]Some people want diamond rings
-[Bm7]Some just want everything
-[Am7]But everything means nothing
-[Gmaj7]If I ain't got you, yeah
+
+            Cmaj9
+Some people want it all
+                 Bm7
+But I don't want nothing at all
+            Am7
+If it ain't you baby
+               Gmaj7
+If I ain't got you baby
+ Gmaj7 Am7        Bm7 Cmaj7
+Some  people want        diamond rings
+               Bm7
+Some just want everything
+               Bbm7  Am7
+But everything means nothing
+              Gmaj7
+If I ain't got you
 
 [Verse 2]
-[Gmaj7]Some people search for a [Em7]fountain
-[Am7]That promises forever [D9]young
-[Gmaj7]Some people need three dozen [G#dim7]roses
-[Am7]And that's the only way to prove you [D9]love them
+
+ Am7 Gmaj7                       Em7
+          Some people search for a fountain
+ Am7                       D9
+    That promises forever young (you know)
+ Am7 Gmaj7                              G#dim7
+          Some people need three dozen roses
+ Am7                                      D9
+    And that's the only way to prove you love them
 
 [Pre-Chorus]
-[Gmaj7]Hand me the world on a [Am7]silver platter
-And [Bm7]what good would it [Am7]be
-With [Gmaj7]no one to [Am7]share
-With [Bm7]no one who truly [Am7]cares for [Gmaj7]me [Am7] [Bm7]
+
+ Gmaj7       Am7        Bm7       Am7
+Hand me the world on a silver plater
+    Gmaj7  Am7           Bm7   Cmaj7  Bm7  Am7
+And what   good would it be
+     Gmaj7     Am7
+With no one to share
+     Bm7        Am7   Gmaj7 Am7 Bm7
+With no one who truly cares for me
 
 [Chorus]
-[Cmaj7]Some people want it all
-[Bm7]But I don't want nothing at all
-[Am7]If it ain't you baby
-[Gmaj7]If I ain't got you baby
-[Cmaj7]Some people want diamond rings
-[Bm7]Some just want everything
-[Am7]But everything means nothing
-[Gmaj7]If I ain't got you, yeah
+
+            Cmaj9
+Some people want it all
+                 Bm7
+But I don't want nothing at all
+            Am7
+If it ain't you baby
+               Gmaj7
+If I ain't got you baby
+ Gmaj7 Am7        Bm7 Cmaj9
+Some  people want        diamond rings
+               Bm7
+Some just want everything
+               Bbm7  Am7
+But everything means nothing
+               Gmaj7  Gmaj7  Gmaj7
+If I ain't got you    you    you
+
+Gmaj7 Am7 Bm7 Cmaj9
+Some  peo-ple want it all
+                 Bm7
+But I don't want nothing at all
+            Am7
+If it ain't you baby
+               Gmaj7
+If I ain't got you baby
+Gmaj7 Am7    Bm7  Cmaj9
+Some  people want diamond rings
+               Bm7
+Some just want everything
+               Bbm7  Am7
+But everything means nothing
+               Gmaj7
+If I ain't got you
 
 [Outro]
-[Cmaj7]  [Bm7]  [Am7]  [Gmaj7]
-[Cmaj7]  [Bm7]  [Am7]  [Gmaj7]
-Gmaj7
+
+   Cmaj7    Bm7                            Am7   Gmaj7
+Yeahhhhhh      If I ain't got you with me, baby, ooh
+             Am7   Bm7 Cmaj7                          Bm7
+Said nothing in this   whole wide world don't mean a thing
+                   Bbm7 Am7    Gmaj7        D (high range)
+if I ain't got you with me, baby
+
+B chromatic scale up an octave, G note in the bass.
 
 ## In My Life - The Beatles
 
@@ -3572,15 +3765,16 @@ C   G   Am   F
 
 ## La Vie en Rose - Louis Armstrong
 
-La Vie En Rose - Louis Armstrong
+La Vie en Rose - Louis Armstrong
 
-Key: D
-Capo: No capo
+Tuning: E A D G B E Key: D Capo: No capo
 
 [Intro]
+
  D  D
 
 [Verse 1]
+
  D       D                 F#m7
 Hold me close and hold me fast,
      F#m7            G
@@ -3595,10 +3789,11 @@ And though I close my eyes,
 I see La Vie En Rose
 
 [Verse 2]
+
  D        D                F#m7
 When you press me to your heart,
     F#m7        Em
-I'm in a world apart,
+I’m in a world apart,
   Em                G      G
 A world where roses bloom
 
@@ -3608,6 +3803,7 @@ A world where roses bloom
 Every day words seem to      turn into love songs
 
 [Verse 3]
+
  D         D                 F#m7
 Give your heart and soul to me,
     F#m7             G
@@ -3626,104 +3822,182 @@ I played F#m7 as (x04222)
 
 ## Cheek to Cheek - Tony Bennett & Lady Gaga
 
-Cheek to Cheek - Ella Fitzgerald & Louis Armstrong
+Cheek to Cheek - Tony Bennett & Lady Gaga
 
-Capo: No capo
+Tuning: E A D G B E Key: G Capo: No capo
 
 [Intro]
- A6   A  Edim  Bm7-5  E7     A6   A  Edim  Bm7-5
-Heaven,              I'm in Heaven,
- E7      A          Amaj7  F#m   C#m7-5    F#7
-And my heart beats so that I can hardly speak;
-      D        D9     Cdim       Bm7-5    A   C#m7-5  F#7
-And I seem to find the hap - pi - ness I seek
-           D9       Cdim       E7      E7#9  E7   A    Edim  E7
-When we're out to - geth - er dancing, cheek to cheek.
+N.C.  A7 Am7  B7        A7  Am7
+Heaven......, I'm in heaven...
+ D7     Am7                  A7    G7     B7
+And my heart beats so, that I can hardly speak.
+ E7      D7                       C7   B7    E7
+  And I seem to find the happiness, I seek..
+     Am7                Dm7 D7                   Dm7   G7
+When we're out together dancing cheek to cheek.               (andante)
 
-[Verse]
- A6   A  Edim  Bm7-5  E7     A6   A  Edim  Bm7-5
-Heaven,              I'm in Heaven,
- E7       A         Amaj7  F#m     C#m7-5      F#7
-And the cares that hang around me through the week
-        D       D9    Cdim      Bm7-5    A   C#m7-5  F#7
-Seem to vanish like a gambler's lucky streak
-           D9       Cdim       E7      E7#9  E7   A
-When we're out to - geth - er dancing, cheek to cheek.
+[Verse 1]
+ C7      F7       C7      A7
+Heaven,   I'm in heaven.
+ C7                         F7       E7             A7
+  And the cares that hung around me through the week.
+ G7                                     E7
+Seem to vanish, like a gambler's lucky streak.
+ A7           Dm7                   G7           C7
+  When we're out together dancing, cheek to cheek.
 
-[Bridge]
- A7     D9      E7      A        A7       D9       E7        A   A7
-Oh! I love to climb a mountain,  and to reach the highest peak,
-       D9      E7        A       F#7      D9      E7        A
-But it doesn't thrill me half as much as dancing cheek to cheek.
- A7     D9     E7      A      A7       D9   E7     A   A7
-Oh! I love to go out fishing    in a river or a creek,
-       D9      E7      A      F#7     D9      E7        A
-But I don't enjoy it half as much as dancing cheek to cheek.
- Bbm7                       Gm7
-Dance with me -- I want my arm about you;
-     F#m7                           Fm7   E7
-The charm about you will carry me through to
+[Verse 2]
+ C7      G7              C7
+  Oh, I love to climb a mountain.
+    Dm7       G7      C7
+And reach the highest peak. (Me too)
+       Dm7     G7        C7            D7 Dm7              D7
+But it doesn't thrill me half as much, as dancing cheek to cheek.
 
-[Verse]
- A6   A  Edim  Bm7-5  E7     A6   A  Edim  Bm7-5
-Heaven,              I'm in Heaven,
- E7      A 
+[Verse 3]
+      Dm7     G7     C7
+And I love to go out fishing.
+     Dm7   G7   C7
+In a river or a creek.
+      Dm7     G7     C7
+But I don't enjoy it half as much.
+   Dm7     G7           C7
+As dancing cheek to cheek.
+
+[Chorus]
+ Cm7                      D#7
+Dance with me, I want my arm about you.
+ G7
+ The charm about you.
+     Am7   Dm7
+Will carry me through.
+   C7      Dm7
+To heaven. (Heaven)
+     G7     C7     Dm7
+Yes, I'm in heaven (I'm in heaven..)
+ G7     Cmaj7       D7            Em7    E7     A7
+And my heart beats so that I can hardly speak...
+ D7    G7                    F7     E7
+And I seem to find the happiness I seek.
+ A7           Dm7          D7
+  When we're out together dancing cheek to cheek.
+
+[Break]
+| D7 G7 | C7 Am7 | Dm7 | G7 |
+  Go               Whoo    uhu
+| G7 | C7 G7 | C7 | C7 A7 |
+| A7 | G7 | G7 D7 | E7 |
+| A7 | Dm7 | Dm7 | Dm7 |
+| D7 G7 |
+
+[Chorus]
+ Cm7                      C7   F7
+Dance with me, I want my arm about you.
+ D7  G7
+The charm about you.
+     Am7   Dm7
+Will carry me through.
+ G7  C7    Dm7
+ To heaven.
+    C7      D7
+I'm in heaven.
+ G7     C7          D7            C7     A#7     A7
+And my heart beats so that I can hardly speak...
+ D7    G7                           E7
+And I seem to find the happiness I seek.
+   A7               Dm7          D7
+Oh baby, when we're out together dancing..
+ G7
+Out together dancin'.
+
+[Outro]
+ D7           F                C7     F7  E7
+Out together dancing cheek to cheek...
+| Am7 | A Am | Am D7 | G C |
+Parroopap,parroopap,parroopap,parroopap, paroopappa,papperoopap, pap..
 
 ## Dream a Little Dream of Me - Ella Fitzgerald
 
 Dream a Little Dream of Me - Ella Fitzgerald
 
-Capo: No capo
+Tuning: E A D G B E Capo: No capo
 
 Dream a Little Dream of Me
 Music by Fabian Andre and Wilbur Schwandt
 Lyrics by Gus Kahn  (1931)
 
-[Verse]
- C        B7             Ab    G
-   Stars shining bright above you
- C        B7              A         A7
+[1st verse]
+
+ C  /     B7        /     Ab  / G7  /
+   Stars shining bright above  you
+ C  /     B7      /       A     /        A7  /
    Night breezes seem to whisper I love you
- Dm                       Fm
-    Birds singing in the sycamore tree
- C              D9       G7
+ Dm   /     /       /      Fm  /    /    /
+     Birds singing in the sycamore tree
+ C       /      D9    /  G7  /  /  /
 Dream a little dream of me
 
- C       B7                Ab   G
-    Say nighty- night and kiss me
- C        B7                A              A7
-    Just hold me tight and tell me you'll miss me
- Dm                     Fm
-    While I'm alone as blue as can be
- C              Fm    G7  C      Eb7
-Dream a little dream of  me
+[2nd verse]
+
+ C  /   B7      /         Ab  /    G7  /
+   Say nighty- night and kiss     me
+ C  /    B7      /         A        /     A7   /
+   Just hold me tight and tell me you’ll miss me
+ Dm   /     /    /       Fm     /    /   /
+     While I’m alone as blue as can be
+ C       /       Fm   G7    C   /   Eb7   /
+Dream a little dream of    me      (to bridge)
 
 [Bridge]
- Ab        Fm        Bbm7    Eb7
-    Stars fading but I linger on dear
- Ab        Fm        Bbm7    Eb7
-  Still craving your kiss
- Ab        Fm        Bbm7    Eb7
-   I'm longing to linger til dawn dear
- Ab      Fm     G7
-   Just saying this
 
- C        B7                  Ab7   G7
-   Sweet dreams til sunbeams find  you
- C        B7                    A         A7
-   Sweet dreams that leave all worries behind you
- Dm                         Fm
-    And in your dreams whatever they be
- C              Fm    G7   C
+ Ab   /     Fm    /    Bbm7  /  Eb7  /  /  /
+     Stars fading but I linger on dear
+ Ab   /     Fm    /    Bbm7  /  Eb7  /  /  /
+     Still craving your kiss
+ Ab   /     Fm    /    Bbm7  /  Eb7  /  /  /
+     I’m longing to linger til dawn dear
+ Ab   /    Fm    /   G7   /   /   /
+     Just say - ing this
+
+[3rd verse]
+
+ C   /     B7         /        Ab7   /   G7   /
+    Sweet dreams til sunbeams find      you
+ C   /     B7          /         A       /    A7    /
+    Sweet dreams that leave all worries be - hind you
+ Dm   /   /       /             Fm   /    /   /
+     And in your dreams what - ever they be
+ C       /      Fm    G7   C   /   /   /
 Dream a little dream of   me
 
-[Instrumental]
+[Instrumental or scat melody]
+
  C  /  B7  /  Ab7  /  G7  /
  C  /  B7  /  A  /   A7  /
  Dm  /  /  /  Fm  /  /  /
- C  /  Fm  G7  C  /  Eb7  /
+ C  /  Fm  G7  C   /   Eb7   /
 
-Repeat bridge and 3rd verse
+[Bridge]
+
+ Ab   /     Fm    /    Eb7  /   /  /
+     Stars fading but I linger on dear
+ Ab  /     Fm     /     Eb7   /   /   /
+     Still craving your kiss
+ Ab  /   Fm    /    Eb7   /    /    /
+     I’m longing to linger til dawn dear
+ Ab   /    Fm    /   G7   /   /   /
+     Just say - ing this
+
+[3rd verse]
+
+ C   /     B7         /        Ab7   /   G7   /
+    Sweet dreams til sunbeams find      you
+ C   /     B7          /         A       /    A7    /
+    Sweet dreams that leave all worries be - hind you
+ Dm   /   /       /             Fm   /    /   /
+     And in your dreams what - ever they be
+ C       /      Fm    G7   C   /   /   /
+Dream a little dream of   me
 
 ## Yesterday - The Beatles
 
@@ -3948,9 +4222,9 @@ fade out on C - F/C
 
 ## Lay All Your Love on Me - ABBA
 
-Lay All Your Love On Me Chords by ABBA
+Lay All Your Love on Me - ABBA
 
-Capo: No capo
+Tuning: E A D G B E Key: Dm Capo: No capo
 
 ORDER: I V1 PC1 C1 INT1 V2 PC2 C2 INT2 V3 PC3 FC O
 
@@ -3973,7 +4247,6 @@ ORDER: I V1 PC1 C1 INT1 V2 PC2 C2 INT2 V3 PC3 FC O
                                               C
    You've heard me saying that smoking was my only vice
 
-
 [PRE-CHORUS 1]
     Dm
 But now it isn't true
@@ -3984,17 +4257,14 @@ And all I've learned has o  -  verturned
   Dm/F      G | |
 I beg of you
 
-
 [CHORUS 1]
  Dm    A/D Dm A/D  Dm   Dsus4 Bb   A
 Don't go  wasting your e  -  mo - tion
  Dm  C/E F    Bb6  C7 F
 Lay all your love on me
 
-
 [INTERLUDE 1]
  Dm | |
-
 
 [VERSE 2]
  Dm
@@ -4006,7 +4276,6 @@ Lay all your love on me
                                          C
    A grown-up woman should never fall so easily
 
-
 [PRE-CHORUS 2]
   Dm
 I feel a kind of fear
@@ -4016,7 +4285,6 @@ When I don't have you near
 Unsatisfied, I skip  my pride
   Dm/F        G
 I beg you dear
-
 
 [CHORUS 2]
  Dm    A/D Dm A/D  Dm   Dsus4 Bb   A
@@ -4028,10 +4296,8 @@ Don't go  sharing your de  -  vo - tion
  Dm  C/E F    Bb6  C7 F
 Lay all your love on me
 
-
 [INTERLUDE 2]
  Dm | | | |
-
 
 [VERSE 3]
  Dm
@@ -4043,17 +4309,15 @@ Lay all your love on me
                                         C
    It makes the truth even more incomprehensible
 
-
 [PRE-CHORUS 3]
        Dm
 'Cause everything is new
      A7/C#
  And everything is you
      Dm                   A7-9/E
- And all I've learned has o  -  verturned
+ And all I've learned has o  -  overtu rned
       Dm/F    G
  What can I do
-
 
 [FINAL CHORUS]
 Dm    A/D Dm A/D  Dm   Dsus4 Bb   A
@@ -4064,7 +4328,6 @@ Dm    A/D Dm A/D  Dm   Dsus4  Bb   A
 Don't go  sharing your de  -  vo - tion
 Dm  C/E F    Bb6  C7 F
 Lay all your love on me
-
 
 [OUTRO] (repeat to fade)
 Dm    A/D Dm A/D  Dm   Dsus4 Bb   A
@@ -5070,96 +5333,340 @@ Find a way to bring myself back home to you
 
 ## She Will Be Loved - Maroon 5
 
+She Will Be Loved - Maroon 5
+
+Tuning: E A D G B E Key: Cm Capo: 3rd fret
+
+Tab by: GoneRockin54
+Email: ilovepie22@live.com.au
+
+Tuning: Standard EADGBe
+Capo: 3rd Fret
+
 [Intro]
-Bm  A
+
+ Am G Am G
 
 [Verse 1]
-[Bm]Beauty queen of only eigh[A]teen
-[Bm]She had some trouble with her[A]self
-[Bm]He was always there to help [A]her
-[Bm]She always belonged to someone [A]else
-[Bm]I drove for miles and [A]miles
-[Bm]And wound up at your [A]door
-[Bm]I've had you so many times but [A]somehow
-[Bm]I want [A]more
+
+ Am                G
+  Beauty queen of only eighteen
+  Am                 G
+She had some trouble with herself
+ Am              G
+  He was always there to help her
+   Am                  G
+She always belonged to someone else
+
+ Am            G
+  I drove for miles and miles
+    Am               G
+And wound up at your door
+ Am             G                 Am
+  I’ve had you so many times but somehow
+       G
+I want more
 
 [Chorus]
-[D]I don't mind spending every [A]day
-[Bm]Out on your corner in the pouring [G]rain
-[D]Look for the girl with the broken [A]smile
-[Bm]Ask her if she wants to stay a[G]while
-And she will be [D]loved [A]
-She will be [Bm]loved [G]
+
+ C                       G
+  I don’t mind spending everyday
+ Am                          G
+  Out on your corner in the pouring rain
+ C                            G
+  Look for the girl with the broken smile
+ Am                        F
+  Ask her if she wants to stay awhile
+        C       G
+And she will be loved
+        Am      F
+And she will be loved
 
 [Verse 2]
-[Bm]Tap on my window, knock on my [A]door
-[Bm]I want to make you feel beau[A]tiful
-[Bm]I know I tend to get so inse[A]cure
-[Bm]It doesn't matter any[A]more
-[Bm]It's not always rainbows and [A]butterflies
-[Bm]It's compromise that moves us a[A]long
-[Bm]My heart is full and my door's always [A]open
-[Bm]You can come anytime you [A]want
+
+ Am                 G
+  Tap on my window knock on my door
+ Am                     G
+I want to make you feel beautiful
+ Am                 G
+  I know I tend to get so insecure
+ Am                  G
+  It doesn’t matter anymore
+
+ Am                G
+  It’s not always rainbows and butterflies
+     Am                        G
+It’s compromise that moves us along, yeah
+ Am                        G
+  My heart is full and my door’s always open
+        Am               G
+You can come anytime you want
 
 [Chorus]
-[D]I don't mind spending every [A]day
-[Bm]Out on your corner in the pouring [G]rain
-[D]Look for the girl with the broken [A]smile
-[Bm]Ask her if she wants to stay a[G]while
-And she will be [D]loved [A]
-She will be [Bm]loved [G]
+
+ C                       G
+  I don’t mind spending everyday
+ Am                          G
+  Out on your corner in the pouring rain
+ C                            G
+  Look for the girl with the broken smile
+ Am                        F
+  Ask her if she wants to stay awhile
+        C       G
+And she will be loved
+    Am      F
+She will be loved
+        C       G
+And she will be loved
+        Am      F
+And she will be loved
+
+[Bridge]
+
+Am                 G
+  I know where you hide
+              Am
+Alone in your car
+                G                              Am
+Know all of the things that make you who you are
+                G                    Am
+I know that goodbye means nothing at all
+                       G                       F
+Comes back and begs me catch her every time she falls... yeah
+
+[Break]
+
+Am                 G
+  Tap on my window knock on my door
+  Am                    G
+I want to make you feel beautiful
+
+*short pause*
+
+[Chorus]
+
+C                       G
+  I don’t mind spending everyday
+Am                          G
+  Out on your corner in the pouring rain, oh
+C                            G
+  Look for the girl with the broken smile
+Am                        F
+  Ask her if she wants to stay awhile
+        C       G
+And she will be loved
+        Am      G
+And she will be loved
+        C       G
+And she will be loved
+        Am      F
+And she will be loved
+
+[Outro]
+C G Am G
+C G Am F
 
 ## Sugar - Maroon 5
 
-Capo di fret 1 (bunyi aslinya Db)
+Sugar - Maroon 5
+
+Tuning: E A D G B E Capo: No capo
 
 [Intro]
-Fmaj7  Am7  Dm  C
 
-[Verse 1]
-[Fmaj7]I'm hurting baby, I'm [Am7]broken down
-I [Dm]need your loving, loving
-I [C]need it now
-[Fmaj7]When I'm without you
-I'm [Am7]something weak
-You got me [Dm]begging, begging
-I'm on my [C]knee
+ Db   Bbm7   Ebm7   Db
 
-[Pre-Chorus]
-[Fmaj7]I don't wanna be needing your love
-[Am7]I just wanna be deep in your love
-And it's [Dm]killing me when you're a[C]way
-Ooh baby, [Fmaj7]cause I really don't care where you are
-[Am7]I just wanna be there where you are
-And I [Dm]gotta get one little [C]taste
+[Verse]
 
-[Chorus]
-[Fmaj7]Sugar, [Am7]yes please
-Won't you [Dm]come and put it down on [C]me
-I'm right [Fmaj7]here, cause I [Am7]need
-Little [Dm]love and little sympa[C]thy
-Yeah you [Fmaj7]show me good loving, [Am7]make it alright
-[Dm]Need a little sweetness in my [C]life
-[Fmaj7]Sugar, [Am7]yes please
-Won't you [Dm]come and put it down on [C]me
+ Db                Bbm7
+I'm hurting baby, I'm broken down
+ Ebm7                  Db
+I need your loving, loving
 
-[Verse 2]
-[Fmaj7]My broken pieces, [Am7]you pick them up
-Don't leave me [Dm]hanging, hanging
-Come get me [C]some
-[Fmaj7]When I'm without ya, I'm [Am7]so insecure
-You are the [Dm]one thing, one thing
-I'm living [C]for
+I need it now
+ Db
+When I'm without you
+ Bbm7
+I'm something weak
+ Ebm7                  Db
+You got me begging, begging
+
+I'm on my knee
+ Gb                                Bbm7
+I don't wanna be needing your love
+                                 Ebm7
+I just wanna be deep in your love
+                                  Db
+And it's killing me when you're away
+          Gb                                     Bbm7
+Ooh baby, cause I really don't care where you are
+                                  Ebm7
+I just wanna be there where you are
+                              Db
+And I gotta get one little taste
 
 [Chorus]
-[Fmaj7]Sugar, [Am7]yes please
-Won't you [Dm]come and put it down on [C]me
-I'm right [Fmaj7]here, cause I [Am7]need
-Little [Dm]love and little sympa[C]thy
-Yeah you [Fmaj7]show me good loving, [Am7]make it alright
-[Dm]Need a little sweetness in my [C]life
-[Fmaj7]Sugar, [Am7]yes please
-Won't you [Dm]come and put it down on [C]me
+
+   Gb
+Sugar
+      Bbm7
+Yes please
+           Ebm7                   Db
+Won't you come and put it down on me
+           Gb             Bbm7
+I'm right here, cause I need
+        Ebm7                  Db
+Little love and little sympathy
+            Gb
+Yeah you show me good loving
+       Bbm7
+Make it alright
+  Ebm7                      Db
+Need a little a sweetness in my life
+   Gb
+Sugar
+      Bbm7
+Yes please
+           Ebm7                   Db
+Won't you come and put it down on me
+
+[Verse]
+
+ Db
+My broken pieces
+ Bbm7
+You pick them up
+ Ebm7                          Db
+Don't leave me hanging, hanging
+
+Come get me some
+ Db
+When I'm without ya
+ Bbm7
+So insecure
+ Ebm7                       Db
+You are the one thing, one thing
+
+I'm living for
+ Gb
+I don't wanna be needing your love
+ Bbm7
+I just wanna be deep in your love
+ Ebm7                               Db
+And it's killing me when you're away
+           Gb                                  Bbm7
+Ooh baby, cause I really don't care where you are
+                                Ebm7
+I just wanna be there where you are
+                                Db
+And I gotta get one little taste
+
+[Chorus]
+
+   Gb
+Sugar
+      Bbm7
+Yes please
+           Ebm7                   Db
+Won't you come and put it down on me
+           Gb             Bbm7
+I'm right here, cause I need
+        Ebm7                  Db
+Little love and little sympathy
+            Gb
+Yeah you show me good loving
+       Bbm7
+Make it alright
+  Ebm7                      Db
+Need a little a sweetness in my life
+   Gb
+Sugar
+      Bbm7
+Yes please
+           Ebm7                   Db
+Won't you come and put it down on me
+
+[Bridge]
+
+Yeah
+Db
+I want that red velvet
+Bbm7
+I want that sugar sweet
+Ebm7
+Don't let nobody touch it
+  Db
+Unless that somebody is me
+Db
+I gotta be a man
+Bbm7
+There ain't no other way
+Ebm7                            Db
+Cause girl you're hotter than a Southern California day
+Db
+I don't wanna play no games
+Bbm7
+I don't gotta be afraid
+Ebm7
+Don't give all that shy shit
+Db
+No make up on
+
+That's my
+
+[Chorus]
+
+   Gb
+Sugar
+      Bbm7
+Yes please
+           Ebm7                   Db
+Won't you come and put it down on me
+           Gb             Bbm7
+I'm right here, cause I need
+        Ebm7                  Db
+Little love and little sympathy
+            Gb
+Yeah you show me good loving
+       Bbm7
+Make it alright
+  Ebm7                      Db
+Need a little a sweetness in my life
+   Gb
+Sugar
+      Bbm7
+Yes please
+           Ebm7                   Db
+Won't you come and put it down on me
+
+[Chorus]
+
+   Gb
+Sugar
+      Bbm7
+Yes please
+           Ebm7                   Db
+Won't you come and put it down on me
+           Gb             Bbm7
+I'm right here, cause I need
+        Ebm7                  Db
+Little love and little sympathy
+            Gb
+Yeah you show me good loving
+       Bbm7
+Make it alright
+  Ebm7                       Db
+Need a little a sweetness in my life
+   Gb
+Sugar
+      Bbm7
+Yes please
+           Ebm7                    Db
+Won't you come and put it down on me
+
+[Outro]
+
+Db  Bbm7  Ebm7  Db
 
 ## Hey There Delilah - Plain White T's
 
@@ -6902,6 +7409,10 @@ And I say  it's all   right
 
 ## Let It Be - The Beatles
 
+Let It Be - The Beatles
+
+Tuning: E A D G B E Key: C Capo: No capo
+
 [Intro]
  C    G    Am   Fmaj7 F6
  C    G    F   C/E Dm7 C
@@ -6985,237 +7496,221 @@ Whisper words of wisdom, let it be eeeeeee
 
 ## Hey Jude - The Beatles
 
-[Verse 1]
-    F                   C
-Hey Jude, don't make it bad
-     F/C C7  C7sus4   C7      F
-Take a   sad song and make it better
-  Bb                          F
-Remember to let her into your heart
-                 C                F
-and then you can start to make it better
+Hey Jude - The Beatles
 
-[Verse 2]
-    F               C
-Hey Jude, don't be afraid
-    F/C  C7   C7sus4 C7      F
-You were made to  go out and get her
-    Bb                            F
-The minute you let her under your skin
-           C              F        Fmaj7 F7
-then you begin to make it better
+Tuning: E A D G B E Key: F Capo: 3rd fret
+
+Capo III **
+
+[Verse]
+    D                   A           A7  Asus4 *   A       D *
+Hey Jude, don’t make it bad, take a sad song and make it better
+  G                           D                   A        A7      D
+Remember to let her into your heart, then you can start to make it better
+
+    D               A               A7   Asus4   A       D
+Hey Jude, don’t be afraid, you were made to   go out and get her
+    G                             D                A      A7      D
+The minute you let her under your skin, then you begin to make it better
 
 [Chorus]
-                         Bb        Bb/A    Gm
-And anytime you feel the pain, hey Jude, refrain
-      Bb/F      C/E    C        F         Fmaj7 F7
-Don't carry the world upon your shoulders
-                              Bb       Bb/A     Gm
-For well you know that it's a fool who plays it cool
-   Bb/F       C/E     C      F
-by making his world a little colder
+ D7                         G         Bm      Em           G         A
+  And anytime you feel the pain, hey Jude, refrain, don’t carry the world
+ A7       D
+upon your shoulders
+ D7                              G        Bm       Em      G          A
+  For well you know that it's a fool who plays it cool by making his world a
+ A7     D
+little colder
 
 [Interlude]
- F         F7      C      C7        C  F  C7
-Na na na  na na   na na  na naa
+ D        D7    A7
+Da da da da da da da da
 
-[Verse 3]
-    F                  C
-Hey Jude, don't let me down
-    F/C  C7    C7sus4   C7     F
-You have found her, now go and get her
-  Bb                         F
-Remember to let her into you heart
-             C                F       Fmaj7  F7
-then you can start to make it better
+[Verse]
+    D                  A              A7    Asus4     A      D
+Hey Jude, don’t let me down, you have found her,  now go and get her
+  G                           D                   A        A7      D
+Remember to let her into your heart, then you can start to make it better
 
 [Chorus]
-                         Bb      Bb/A    Gm
-So let it out and let it in, hey Jude, begin
-       Bb/F        C/E     C     F            Fmaj7  F7
-You're waiting for someone to perform with
-                                  Bb       Bb/A         Gm
-And don't you know that it's just you, hey Jude, you'll do
-    Bb/F         C/E     C       F
-The movement you need is on your shoulders
+ D7                         G       Bm      Em          G           A       A7
+  So let it out and let it in, hey Jude, begin, you're waiting for someone to
+    D
+ perform with
+ D7                                  G        Bm           Em      G
+  And don’t you know that it's just you, hey Jude, you'll do, the movement
+    A       A7      D
+you need is on your shoulders
 
 [Interlude]
- F         F7      C      C7        C  F  C7
-Na na na  na na   na na  na naa    yeah
+ D        D7    A7
+Da da da da da da da da
 
-[Verse 4]
-    F                   C
-Hey Jude, don't make it bad
-     F/C C7  C7sus4   C7      F
-Take a   sad song and make it better
-  Bb                           F
-Remember to let her under your skin
-                C                F
-and then you'll begin to make it better, better, better, better, better,
-better, ahhhhhh!
+[Verse]
+    D                   A           A7  Asus4     A       D
+Hey Jude, don’t make it bad, take a sad song  and make it better
+  G                            D                A      A7      D
+Remember to let her under your skin, then you begin to make it better
 
 [Outro]
- F          Eb
-Na na na   na na na na
- Bb
-Na na na na
-    F
-Hey Jude
-
- F          Eb
-Na na na   na na na na
- Bb
-Na na na na
-    F
-Hey Jude
-
-(Repeat and fade)
+ D        C           G                D
+Na na na na na na na na na na na, hey Jude
+ D        C           G                D
+Na na na na na na na na na na na, hey Jude
+ D        C           G                D
+Na na na na na na na na na na na, hey Jude
+ D        C           G                D
+Na na na na na na na na na na na, hey Jude
+ D        C           G                D
+Na na na na na na na na na na na, hey Jude
+ D        C           G                D
+Na na na na na na na na na na na, hey Jude
+ D        C           G                D
+Na na na na na na na na na na na, hey Jude
+ D        C           G                D
+Na na na na na na na na na na na, hey Jude
+ D        C           G                D
+Na na na na na na na na na na na, hey Jude
+ D        C           G                D
+Na na na na na na na na na na na, hey Jude . . . . .
 
 ## Imagine - John Lennon
 
-[Intro]
- C   CM7 F
- C   CM7 F
+Imagine - John Lennon
 
-[Verse 1]
- C                 CM7     F
-  Imagine there's no Heaven
- C               CM7  F
-  It's easy if you try
- C         CM7   F
-  No hell below us
- C          CM7   F
-  Above us only sky
+Tuning: E A D G B E Key: C Capo: No capo
 
-[Chorus]
- F         Am         Dm   F
-  Imagine all the people
- G       C     G
-Living for today
+ C  Cmaj7 F  x2
 
-[Verse 2]
- C                 CM7     F
-  Imagine there's no countries
- C               CM7  F
-  It isn't hard to do
- C                 CM7   F
-  Nothing to kill or die for
- C              CM7  F
-  And no religion too
+ C        Cmaj7      F
+ Imagine there's no heaven
+ C          Cmaj7  F
+ It's easy if you try
+ C   Cmaj7  F
+ No hell below us
+ C         Cmaj7 F
+ Above us only  sky
+ F       Am      Dm
+Imagine all the people
+ G             G7
+ Living for today,  ah-ha
 
-[Chorus]
- F         Am         Dm   F
-  Imagine all the people
- G       C       G      ( C = x32013)
-Living life in peace
+ C        Cmaj7      F
+ Imagine there's no countries
+ C         Cmaj7   F
+ It isn't hard to do
+ C           Cmaj7   F
+ Nothing to kill or die for
+ C         Cmaj7  F
+ And no religion too
+ F       Am      Dm
+Imagine all the people
+ G               G7
+ Living life in peace , you - oo
 
-[Bridge]
- F         G         C     CM7 E E7
-  You may say I'm a dreamer
- F         G              C CM7 E E7
-  But I'm not the only one
- F            G          C     CM7 E E7
-  I hope someday you'll join us
- F         G          C
-  And the world will be as one
+ F         G         C       E7
+ You  may say I'm a dreamer
+ F        G            C   E7
+ But I'm not the only one
+ F           G          C      E7
+ I hope someday you'll join us
+ F        G          C
+ And the world will be as one
 
-[Verse 3]
- C            CM7    F
-  Imagine no possessions
- C              CM7  F
-  I wonder if you can
- C                   CM7   F
-  No need for greed or hunger
- C               CM7  F
-  A brotherhood of man
+ C       Cmaj7 F
+Imagine no possessions
+ C         Cmaj7  F
+ I wonder if you can?
+ C            Cmaj7    F
+ No need for greed or hunger
+ C         Cmaj7   F
+ A brotherhood of man
+ F       Am      Dm
+Imagine all the people
+ G                G7
+ Sharing all the world , you - oo
 
-[Chorus]
- F         Am         Dm   F
-  Imagine all the people
- G       C        G     ( C = x32013)
-Sharing all the world
-
-[Outro]
- F         G         C     CM7 E E7
-  You may say I'm a dreamer
- F         G              C CM7 E E7
-  But I'm not the only one
- F            G          C     CM7 E E7
-  I hope someday you'll join us
- F         G          C
-  And the world will live as one
+ F         G         C      E7
+ You  may say I'm a dreamer
+ F        G            C   E7
+ But I'm not the only one
+ F           G          C      E7
+ I hope someday you'll join us
+ F        G          C
+ And the world will live as one
 
 ## Top of the World - Carpenters
 
-[Intro]
- D    G    D   A   D
+Top of the World - Carpenters
 
- D  G  D  G  D  G  D  A
+Tuning: E A D G B E Capo: No capo
 
 [Verse 1]
- D                A      G    D            F#m            Em    A7      D
-Such a feeling's coming over me, there is wonder in most every thing I see
-      G            A            F#m       B7
-Not a cloud in the sky, got the sun in my eyes
-      Em7                   Em7-5  A7sus4  A7
+ C               G      F     C
+Such a feelin's comin' over me
+         Em             Dm  G7        C C7
+There is wonder in most everything I see
+      F            G
+Not a cloud in the sky
+        Em        A7
+Got the sun in my eyes
+      Dm                            G7
 And I won't be surprised if it's a dream
- D            A        G        D          F#m         Em       A7     D
-Everything I want the world to be, is now coming true especial ly for me
-        G         A           F#m             B7
-And the reason is clear, it's because you are here
-           Em7              Em7-5            A7sus4  A7
+
+ C            G        F         C
+Everything I want the world to be
+        Em          Dm G7         C C7
+Is now coming true especially for me
+        F         G
+And the reason is clear
+      Em             A7
+It's because you are here
+           Dm                                 G7
 You're the nearest thing to heaven that I've seen
 
 [Chorus]
-       D                        G
-I'm on top of the world looking down on creation
-        D          Em     A     D     D7
-And the only expla nation I can find
-       G              A7          D                   G
-Is the love that I've found, ever since you've been a round
-            D             Em  A7     D
+           C                        F
+I'm on the top of the world lookin' down on creation
+        C        Dm G7            C  C7
+And the only explanation I can find
+       F              G          C                 F
+Is the love that I've found ever since you've been around
+            C             Dm  G7        C
 Your love's put me at the top of the world
 
- D  G  D  G  D  G  D  A
-
 [Verse 2]
- D                A        G          D
+ C                 G       F           C
 Something in the wind has learned my name
-         F#m             Em         A7      D
-And it's telling me that things are not the same
-       G             A             F#m          B7
-In the leaves on the trees and the touch of the breeze
-          Em7               Em7-5         A7sus4  A7
-There's a pleasing sense of happiness for me
- D             A        G     D
+         Em              Dm         G7      C   C7
+And it's tellin' me that things are not the same
+       F             G
+In the leaves on the trees
+         Em          A7
+and the touch of the breeze
+          Dm                              G7
+There's a pleasin' sense of happiness for me
+
+ C             G        F      C
 There is only one wish on my mind
-          F#m              Em        A7     D
+          Em               Dm        G7       C C7
 When this day is through I hope that I will find
-       G           A           F#m              B7
-That tomorrow will be just the same for you and me
-      Em7          Em7-5           A7sus4  A7
+     F             G
+That tomorrow will be
+          Em              Am
+just the same for you and me
+      Dm                            G7
 All I need will be mine if you are here
 
 [Chorus]
-           D                        G
-I'm on the top of the world looking down on creation
-        D          Em     A     D     D7
-And the only expla nation I can find
-       G              A           D                   G
-Is the love that I've found, ever since you've been a round
-            D             Em  A7     D
+           C                        F
+I'm on the top of the world lookin' down on creation
+        C       Dm  G7           C C7
+And the only explanation I can find
+       F              G          C                 F
+Is the love that I've found ever since you've been around
+            C              Dm  G7      C
 Your love's put me at the top of the world
-
-           D                        G
-I'm on the top of the world looking down on creation
-        D          Em     A7    D     D7
-And the only expla nation I can find
-       G              A           D                   G
-Is the love that I've found, ever since you've been a round
-            D             Em  A7     D
-Your love's put me at the top of the world
-
- D  G  D  G  D  G  D A D
 
 ## Paint My Love - Michael Learns to Rock
 
@@ -7776,281 +8271,792 @@ I'm flying without wings
 
 ## Payphone - Maroon 5
 
+Payphone - Maroon 5
+
+Tuning: E A D G B E Key: B Capo: 4th fret
+
+Standard Tuning: Capo 4
+
 [Intro]
-C  G  Am  F
+         C                  G
+I'm at a payphone trying to call home
+          Em                D
+All of my change I spent on you
+               C
+Where have the times gone
+          G                        Em                D
+Baby it's all wrong, where are the plans we made for two?
 
-[Verse 1]
-[C]I'm at a payphone trying to call [G]home
-All of my change I spent on [Am]you
-Where have the times gone, baby it's [F]all wrong
-Where are the plans we made for [C]two
+[Verse 1: Adam Levine]
+       C
+Yeah, I, I know it's hard to remember
+ G
+The people we used to be
+ Em
+It's even harder to picture
+ D
+That you're not here next to me
+ C
+You say it's too late to make it
+ G
+But is it too late to try?
+ Em
+And in our time that you wasted
+ D                           C
+All of our bridges burned down
 
-[Chorus]
-[C]Yeah, I, I know it's hard to re[G]member
-The people we used to [Am]be
-It's even harder to [F]picture
-That you're not here next to [C]me
-[C]You say it's too late to make it [G]
-But is it too late to [Am]try
-And I know that you don't [F]care
-But I just wanna see you [C]again
+[Pre-Hook]
+ C              G
+I've wasted my nights
+                   Em
+You turned out the lights
+            D
+Now I'm paralyzed
+                    C                      G
+Still stuck in that time when we called it love
+             Em              D
+But even the sun sets in paradise
 
-[Verse 2]
-[C]I've wasted my nights, you turned [G]out the lights
-Now I'm paralyzed, still stuck in that [Am]time
-When we called it love but [F]even the sun
-Goes down with the [C]pain
+[Hook]
+         C                  G
+I'm at a payphone trying to call home
+          Em                D
+All of my change I spent on you
+               C
+Where have the times gone?
+           G                       Em                D
+Baby it's all wrong, where are the plans we made for two?
 
-[Chorus]
-[C]I'm at a payphone trying to call [G]home
-All of my change I spent on [Am]you
-Where have the times gone, baby it's [F]all wrong
-Where are the plans we made for [C]two
+              C           G
+If happy ever after did exist
+                 Em                 D
+I would still be holding you like this
+                C                   G
+All those fairy tales are full of shit
+                 Em                  D
+One more fucking love song I'll be sick
+
+[Verse 2: Adam Levine]
+   C
+Oh, you turned your back on tomorrow
+ G
+Cause you forgot yesterday
+ Em
+I gave you my love to borrow
+ D
+But you just gave it away
+ C
+You can't expect me to be fine
+ G
+I don't expect you to care
+ Em
+I know I've said it before, but
+ D                         C
+All of our bridges burned down
+
+[Pre-Hook]
+C              G
+I've wasted my nights
+                   Em
+You turned out the lights
+            D
+Now I'm paralyzed
+                    C                      G
+Still stuck in that time when we called it love
+             Em              D
+But even the sun sets in paradise
+
+[Hook]
+         C                       G
+I'm at a payphone trying to call home
+          Em                D
+All of my change I spent on you
+               C
+Where have the times gone
+           G                       Em                D
+Baby it's all wrong, where are the plans we made for two?
+
+              C            G
+If happy ever after did exist
+                 Em                 D
+I would still be holding you like this
+                C                   G
+All those fairy tales are full of shit
+                 Em                 D
+One more fucking love song I'll be sick
+             C
+Now I'm at a payphone...
+
+[Verse 3: Wiz Khalifa]
+N.C.
+Man, fuck that shit
+G
+I'll be out spending all this money while you sitting 'round
+Em
+Wondering why it wasn't you who came up from nothing
+D
+Made it from the bottom  Now when you see me I'm stunning
+C
+And all of my cars start with the push up a button
+G
+Telling me I changed since I blew up or whatever you call it
+Em
+Switched the number to my phone  So you never could call it
+D
+Don't need my name on my show  You can tell it I'm ballin'
+C
+Swish, what a shame could have got picked
+G                                                 Em
+Had a really good game but you missed your last shot
+Em
+So you talk about who you see at the top
+D
+Or what you could've saw  But sad to say it's over for
+C
+Phantom pulled up valet open doors
+G
+Wished I'd go away, got what you was looking for
+Em
+Now it's me who they want
+                            D
+So you can go and take that little piece of shit with you
+
+[Hook]
+         C                  G
+I'm at a payphone trying to call home
+          Em                D
+All of my change I spent on you
+               C
+Where have the times gone?
+          G                        Em                D
+Baby it's all wrong, where are the plans we made for two?
+
+              C           G
+If happy ever after did exist
+                 Em                 D
+I would still be holding you like this
+                C                   G
+All those fairy tales are full of shit
+                 Em                 D
+One more fucking love song I'll be sick
+             C
+Now I'm at a payphone...
 
 ## When I Was Your Man - Bruno Mars
 
+When I Was Your Man - Bruno Mars
+
+Tuning: E A D G B E Key: C Capo: No capo
+
 [Intro]
-C  Dm  G  C
+ D7  Dm7  C
+ D7  Dm7  C   G/B
 
 [Verse 1]
-[C]Same bed but it feels just a little bit [Dm]bigger now
-[G]Our song on the radio but it don't [C]sound the same
-[C]When our friends talk about you all it does is [Dm]just tear me down
-[G]'Cause my heart breaks a little when I [C]hear your name
+ Am                 C                       Dm
+  Same bed, but it feels just a little bit bigger now
+ G                 G7                  C              Em/B
+  Our song on the radio, but it don't sound the same
+ Am                       C                            Dm
+  When our friends talk about you all it does is just tear me down
+ G                                       C
+  Cause my heart breaks a little when I hear your name
 
-[Pre-Chorus]
-[Am]It all just sounds [Em]like, uh
-[Bb]Mmm, too young, too [Dm]dumb to [G]realize
-That [Am]I should have bought you [Em]flowers
-And held your [F]hand
-[C]Should have gave you all my [Dm]hours
-[G]When I had the [C]chance
-Take you to every [Dm]party
-'Cause all you wanted to [G]do was [C]dance
-Now my baby's [Dm]dancing
-But she's dancing with a[G]nother [C]man
+[Pre-chorus]
+   Em/B                 Am              Em
+It all just sounds like ooh, ooh, oooh, oooh
+ Bb                             C/G
+Mmm too young, too dumb to realize
+
+[Chorus]
+     G                      F      G              C
+That I should've bought you flowers and held your hand
+                        F    G          C
+Shoulda gave you all my hours when I had the chance
+                  F                   G                Am
+Take you to every party cause all you wanted to do was dance
+ D7            F                  Fm                   C     F C   Em/B
+Now my baby's dancing, but she's dancing with another man
 
 [Verse 2]
-[C]My pride, my ego, my needs and my [Dm]selfish ways
-Caused a good strong woman like you to [G]walk out of my [C]life
-Now I never, never get to clean up the [Dm]mess I made
-And it [G]haunts me every time I close my [C]eyes
+ Am             C                    Dm
+  My pride, my ego, my needs and my selfish ways
+ G                      G7                     C           Em/B
+  Caused a good strong woman like you to walk out my life
+         Am     C                         Dm
+Now I'll never, never get to clean up the mess I made ooh
+ G                                      C
+  And that haunts me every time I close my eyes
+
+[Pre-chorus]
+   Em/B                 Am              Em
+It all just sounds like ooh, ooh, oooh, oooh
+ Bb                             C/G
+Mmm too young, too dumb to realize
+
+[Chorus]
+     G                      F      G              C
+That I should've bought you flowers and held your hand
+                        F    G          C
+Shoulda gave you all my hours when I had the chance
+                  F                   G                Am
+Take you to every party cause all you wanted to do was dance
+ D7            F                  Fm                   C
+Now my baby's dancing, but she's dancing with another man
+
+[Bridge]
+            F                 G                       C G/B Am Em/G
+Although it hurts I'll be the first to say that I was wrong
+      D7
+Oh, I know I'm probably much too late
+            Dm7
+To try and apologize for my mistakes
+           G
+But I just want you to know
+
+[Chorus]
+                   F      G                      C
+I hope he buys you flowers, I hope he holds your hand
+                 F    G           C
+Give you all his hours when he has the chance
+                  F               G                   Am
+Take you to every party cause I remember how much you love to dance
+ D7                  F             Fm               C
+Do all the things I should've done when I was your man
+ D7                  F             Fm               C
+Do all the things I should've done when I was your man
 
 ## Talking to the Moon - Bruno Mars
 
+Talking to the Moon - Bruno Mars
+
+Tuning: E A D G B E Key: C Capo: 4th fret
+
 [Intro]
-C  Em  Am  F
+ | C   | C   |
 
 [Verse 1]
-[C]I know you're somewhere out there
-Some[Em]where far away
-I want you [Am]back, I want you [F]back
-[C]My neighbors think I'm crazy
-But they [Em]don't understand
-At night when the [Am]stars light up my room
-I sit by my[F]self
+ C
+  I know you're somewhere out there
+ E7
+Somewhere far away
+  Am           G
+I want you back
+  F
+I want you back
+
+ C
+  My neighbors think I'm crazy
+    E7
+But they don't understand
+       Am        G
+You're all I had
+       F
+You're all I had
+
+[Pre-Chorus]
+ Dm                      G
+   At night when the stars
+               Dm
+light up my room
+            G
+I sit by myself
 
 [Chorus]
-[C]Talking to the moon
-[Em]Trying to get to you
-In [Am]hopes you're on the other side
-[F]Talking to me too
-[C]Oh, am I a fool
-[Em]Who sits alone
-[Am]Talking to the moon
+               F G Am
+Talking to the moon
+              F G Am
+Tryna get to you
+   F                    G         C       G/B   Am
+In hopes you're on the other side talking to me too
+   G      F              G
+Or am I a fool who sits alone
+                Am  G
+Talking to the moon
+     D
+Ohhhhhhhhhhhhhhhhhhhhhh
 
 [Verse 2]
-[C]Do you ever hear me calling
-[Em]'Cause every night
-I'm [Am]talking to the moon [F]
-[C]Still trying to get to you
-[Em]In hopes you're on the other side
-[Am]Talking to me too
-[F]Or am I a fool
-Who sits alone
-[Dm]Talking to the [G]moon
+ C
+  I'm feelin' like I'm famous
+    E7
+The talk of the town
+         Am           G
+They say I've gone mad
+      F
+Yeah, I've gone mad
+
+ C
+  But they don't know what I know
+      E7
+Cause when the sun goes down
+          Am           G
+Someone's talkin' back
+              F
+Yeah, they're talkin' back, ohhh
+
+[Pre-Chorus]
+ Dm                      G
+   At night when the stars
+               Dm
+light up my room
+            G
+I sit by myself
 
 [Chorus]
-[C]Talking to the moon
-[Em]Trying to get to you
-In [Am]hopes you're on the other side
-[F]Talking to me too
+               F G Am
+Talking to the moon
+              F G Am
+Tryna get to you
+   F                    G         C       G/B   Am
+In hopes you're on the other side talking to me too
+   G      F              G
+Or am I a fool who sits alone
+
+Talking to the moon
+
+[Interlude]
+Dm      C      Dm
+  Ahh... ahh... ahh...
+G
+Do you ever hear me calling?
+Dm      C      Dm
+  (Ahh... ahh... ahh...)
+
+[Chorus]
+      G                              F G Am
+Cause every night I'm talking to the moon
+                       F G Am
+Still tryna to get to you
+   F                    G         C       G/B   Am
+In hopes you're on the other side talking to me too
+   G      F              G                     Am   G    D
+Or am I a fool who sits alone talking to the moon?     Ohoooo...
+
+[Outro]
+C
+  I know you're somewhere out there
+  E7
+Somewhere far away
 
 ## What a Wonderful World - Louis Armstrong
 
+What a Wonderful World - Louis Armstrong
+
+Tuning: E A D G B E Key: F Capo: No capo
+
 [Intro]
-F  Am  Bb  F
+ | F       | Gm7/F      | F       | Gm7/F       |
 
 [Verse 1]
-[F]I see trees of [Am]green, red roses [Bb]too
-I see them [F]bloom for me and [Am]you
-And I think to my[Gm7]self, what a wonderful [F]world [Am] [Bb] [F]
+      F        Am    Bb            Am
+I see trees of green,    red roses too
+ Gm7           F      A7             Dm
+   I see them bloom,     for me and you,
+      Db              Gm7         C7        F      B7-5   Bbmaj7   C7
+And I think to myself,    what a  wonderful world.
 
 [Verse 2]
-[F]I see skies of [Am]blue and clouds of [Bb]white
-The bright blessed [F]day, the dark sacred [Am]night
-And I think to my[Gm7]self, what a wonderful [F]world [Bb] [F]
+      F        Am     Bb               Am
+I see skies of blue      and clouds of white,
+ Gm7                   F     A7                 Dm
+   The bright blessed day,     the dark sacred night,
+      Db              Gm7           C7        F         Gm/F   F
+And I think to myself,       what a wonderful world
 
 [Bridge]
-The [C7]colors of the rainbow, so [F]pretty in the sky
-Are [C7]also on the faces of [F]people going by
-I see [Dm]friends shaking hands, saying [Gm7]"How do you do?"
-They're really [Dm]saying, "I love [Gm7]you" [C7]
+    Gm/C               C7     F/C           F6/C
+The colors of the rainbow, so pretty in the sky
+    Gm          C7          F             F6
+Are also on the faces    of people goin' by
+      Dm              C/E             F6         C
+I see friends shaking hands, saying, "How do you do?"
+ Dm                F#dim7   Gm7          C7
+   They're really saying,  "I   love    you."   I hear
 
 [Verse 3]
-[F]I hear babies [Am]cry, I watch them [Bb]grow
-They'll learn much [F]more than I'll ever [Am]know
-And I think to my[Gm7]self, what a wonderful [F]world [Bb] [F]
+ F          Am    Bb              Am
+Babies cry,         I watch them grow
+ Gm7                    F     A7                 Dm
+    They'll learn much more      than I'll ever know
+      Db              Gm7         C7        F       Eb9  D9
+And I think to myself      what a wonderful world
+   D7b9   Gm7               C7b9                           F     Bb6     F
+Yes     I think to myself,        what a wonderful world.                   ooh Yeah!
 
 ## All of Me - John Legend
 
-Capo di fret 1 (bunyi aslinya Ab)
+All of Me - John Legend
+
+Tuning: E A D G B E Key: Fm Capo: 1st fret
 
 [Intro]
-G  Em  C  D
+ Em  C  G  D  x2
 
 [Verse 1]
-[G]What would I do without your smart mouth
-[Em]Drawing me in, and you kicking me out
-[C]You've got my head spinning, no kidding
-[D]I can't pin you down
-[G]What's going on in that beautiful mind
-[Em]I'm on your magical mystery ride
-[C]And I'm so dizzy, don't know what hit me
-[D]But I'll be alright
+ Em           Cmaj7                  G
+What would I do without your smart mouth
+           D                      Em
+Drawing me in, and you kicking me out
+          C            G               D          Em
+Got my head spinning, no kidding, I can't pin you down
+             Cmaj7                 G
+What's going on in that beautiful mind
+                D             Em
+I'm on your magical mystery ride
+        Cadd9             G                     D         Amadd9
+And I'm so   dizzy, don't know what hit me, but I'll be alright
 
-[Verse 2]
-[Am]My head's under[Em]water
-But I'm [D]breathing fine
-[Am]You're crazy and I'm [Em]out of my [D]mind
+[Pre-Chorus A]
+   Am             G
+My head's under water
+    D              Amadd9
+But I'm breathing fine
+                 G              D
+You're crazy and I'm out of my mind
 
 [Chorus]
-'Cause all of [G]me loves all of [Em]you
-Love your curves and all your [C]edges
-All your perfect imper[D]fections
-Give your [G]all to me, I'll give my [Em]all to you
-You're my end and my be[C]ginning
-Even when I lose I'm [D]winning
-'Cause I give you [G]all of [Em]me
-And you give me [C]all of [D]you, oh [G]oh
+       G
+Cause all of me
+       Emadd9
+Loves all of you
+          Am/C
+Love your curves and all your edges
+           C/D        D
+All your perfect imperfections
+           G
+Give your all to me
+             Emadd9
+I'll give my all to you
+          Am/C
+You're my end and my beginning
+     C/D             D
+Even when I lose I'm winning
+                  Em   C      G   Dadd9
+Cause I give you all, all of me
+                 Em   C      G    Dadd9
+And you give me all, all of you, oh
 
-[Verse 3]
-[G]Cards on the table, we're both showing hearts
-[Em]Risking it all, though it's hard
-[C]'Cause all of me loves all of [D]you
-Love your curves and all your [G]edges
+[Verse 2]
+ Em       C                       G
+How many times do I have to tell you
+                 D                       Em
+Even when you're crying you're beautiful too
+              C           G          D                  Em
+The world is beating you down, I'm around through every mood
+             C                 G
+You're my downfall, you're my muse
+             D                        Em
+My worst distraction, my rhythm and blues
+                C             G        D            Am
+I can't stop singing, it's ringing, in my head for you
+
+[Pre-Chorus A]
+   Am             G
+My head's under water
+    D              Amadd9
+But I'm breathing fine
+                 G              D
+You're crazy and I'm out of my mind
+
+[Chorus]
+       G
+Cause all of me
+       Emadd9
+Loves all of you
+          Am/C
+Love your curves and all your edges
+           C/D        D
+All your perfect imperfections
+           G
+Give your all to me
+             Emadd9
+I'll give my all to you
+          Am/C
+You're my end and my beginning
+     C/D             D
+Even when I lose I'm winning
+                  Em   C      G   Dadd9
+Cause I give you all, all of me
+                 Em   C      G    Dadd9
+And you give me all, all of you, oh
+                Am
+Give me all of you
+
+[Pre-Chorus B]
+(Am)          G
+Cards on the table
+       D             Amadd9
+We're both showing hearts
+Am          G                D
+Risking it all, though it's hard
+
+[Chorus]
+       G
+Cause all of me
+       Emadd9
+Loves all of you
+          Am/C
+Love your curves and all your edges
+           C/D        D
+All your perfect imperfections
+           G
+Give your all to me
+             Emadd9
+I'll give my all to you
+          Am/C
+You're my end and my beginning
+     C/D             D
+Even when I lose I'm winning
+                  Em   C      G   Dadd9
+Cause I give you all, all of me
+                 Em   C      G    Dadd9
+And you give me all, all of you
+
+[Outro]
+            Em   C      G   D
+I give you all, all of me
+                 Em   C      G    D
+And you give me all, all of you, oh
 
 ## A Thousand Years - Christina Perri
 
-Capo di fret 3 (bunyi aslinya Bb)
+A Thousand Years - Christina Perri
+
+Tuning: E A D G B E Key: Bb Capo: 3rd fret
 
 [Intro]
-C  G  Am  F
+ G   D/F# * Em7   Dsus4 * Cadd9   Em7 * G  D
 
 [Verse 1]
-[C]Heart beats fast, colors and [G]promises
-How to be brave, how can I [Am]love when I'm afraid to fall
-But [F]watching you stand alone
-[C]All of my doubt suddenly [G]goes away somehow
-[Am]One step [F]closer
+ Cadd9
+Heart beats fast
+           G
+Colors and promises
+          Em7
+How to be brave
+          Dsus4     D/F#
+How can I love when I'm
+ Cadd9
+Afraid to fall
+                 G
+But watching you stand alone
+          Em7            Dsus4 G       A7sus4
+All of my doubt suddenly goes away somehow
+         Em7   D
+One step clo - ser
 
 [Chorus]
-[C]I have died every [G]day waiting for you
-[Am]Darling, don't be a[F]fraid
-I have loved you for a [C]thousand years
-[G]I'll love you for a [Am]thousand [F]more
+ G                     Dsus4   D/F#
+I have died every day waiting for you
+ Em7                       Dsus4  D/F#
+Darling, don't be afraid, I have loved you
+      Cadd9
+For a thousand years
+                 Dsus4    D/F#
+I love you for a thousand more
 
 [Verse 2]
-[C]Time stands still, beauty in [G]all she is
-I will be brave, I will not [Am]let anything take away
-What I'm [F]standing for
-[C]Every breath, every [G]hour has come to this
-[Am]One step [F]closer
+ Cadd9
+Time stands still
+          G
+Beauty in all she is
+          Em7
+I will be brave
+           Dsus4  G
+I will not let   anything
+ Cadd9
+Take away
+                   G
+What's standing in front of me
+      Em7
+Every breath
+      Dsus4    G       A7sus4
+Every hour has come to this
+         Em7   D
+One step clo - ser
 
 [Chorus]
-[C]I have died every [G]day waiting for you
-[Am]Darling, don't be a[F]fraid
-I have loved you for a [C]thousand years
-[G]I'll love you for a [Am]thousand [F]more
+ G                     Dsus4   D/F#
+I have died every day waiting for you
+ Em7                       Dsus4  D/F#
+Darling, don't be afraid, I have loved you
+      Cadd9
+For a thousand years
+                 Dsus4    D/F#
+I love you for a thousand more
+
+    G                    Dsus4   D/F#
+And all along I believed I would find you
+ Em7
+Time has brought your heart to me
+ Dsus4  D/F#            Cadd9
+I have loved you for a thousand years
+                    Dsus4    D
+I'll love you for a thousand more
+
+[Interlude]
+G    Em7    Cadd9    G  Dsus4
+
+[Bridge]
+Cadd9            Em7   Dsus4
+        One step clo - ser
+A7sus4           Em7   D*
+        One step clo - ser
+
+[Chorus]
+G                     Dsus4   D/F#
+I have died every day waiting for you
+Em7                       Dsus4  D/F#
+Darling, don't be afraid, I have loved you
+      Cadd9
+For a thousand years
+                 Dsus4     D/F#
+I love you for a thousand more
+
+    G                    Dsus4   D/F#
+And all along I believed I would find you
+Em7
+Time has brought your heart to me
+Dsus4  D/F#            Cadd9
+I have loved you for a thousand years
+                    Dsus4    D
+I'll love you for a thousand more
+
+[Outro]
+Cadd9  Cadd9   G   G
+Cadd9  Cadd9   Em7  Dsus4  Cadd9*
 
 ## Someone Like You - Adele
 
+Someone Like You - Adele
+
+Tuning: E A D G B E Key: A Capo: 2nd fret
+
 [Intro]
-A  E  F#m  D
+ G   Bm/F#   Em   C
 
 [Verse 1]
-[A]I heard that you're [E]settled down
-[F#m]That you found a girl and you're [D]married now
-[A]I heard that your [E]dreams came true
-[F#m]Guess she gave you things I [D]didn't give to you
+ G                   Bm/F#
+I heard that you're       settled down
+         Em                         C
+That you    found a girl and you're   married now
+ G                 Bm/F#
+I heard that your dreams came true
+          Em                       C
+Guess she gave you things I didn't give to you
+ G                       Bm/F#
+Old friend, why are you so shy?
+           Em                  C
+Ain't like you to hold back or hide from the light
 
-[Verse 2]
-[A]Old friend, why are you so [E]shy
-[F#m]Ain't like you to hold back or [D]hide from the light
-[A]I hate to turn up out of the [E]blue uninvited
-[F#m]But I couldn't stay away, I [D]couldn't fight it
-[F#m]I had hoped you'd see my face
-And [D]that you'd be reminded that for [E]me it isn't over
-
-[Chorus]
-[A]Never mind, I'll find [E]someone like you
-I wish [F#m]nothing but the best for [D]you too
-[A]Don't forget me, I [E]beg, I remember you [F#m]said
-Sometimes it lasts in love but [D]sometimes it hurts in[A]stead
-[E]Sometimes it lasts in love but [F#m]sometimes it hurts [D]instead, yeah
-
-[Verse 3]
-[A]You know how the [E]time flies
-[F#m]Only yesterday was the [D]time of our lives
-[A]We were born and [E]raised in a summer haze
-[F#m]Bound by the surprise of our [D]glory days
-
-[Chorus]
-[A]Never mind, I'll find [E]someone like you
-I wish [F#m]nothing but the best for [D]you too
-[A]Don't forget me, I [E]beg, I remember you [F#m]said
-Sometimes it lasts in love but [D]sometimes it hurts in[A]stead
+[Pre-Chorus]
+  Dadd9                      Em7
+I hate to turn up out of the blue uninvited
+     C
+But I couldn't stay
 
 ## You Are the Reason - Calum Scott
 
-Capo di fret 3 (bunyi aslinya Bb)
+You Are the Reason - Calum Scott
+
+Tuning: E A D G B E Key: Bb Capo: 3rd fret
 
 [Intro]
-G  Em  C  D
+ G Em C D G
 
 [Verse 1]
-[G]There goes my heart [Em]beating
-[C]'Cause you are the [D]reason
-[G]I'm losing my [Em]sleep
-[C]Please come back [D]now
+              G
+There goes my heart beating
+                  Em
+Cause you are the reason
+              C      D
+I'm losing my sleep
+                 G
+Please come back now
 
 [Verse 2]
-[G]There goes my [Em]hands shaking
-[C]There goes my [D]hopes breaking
-[G]I need you to [Em]see
-[C]That you are the [D]reason
+              G
+There goes my mind racing
+                Em
+And you are the reason
+               C         D
+That I'm still breathing
+             Em
+I'm hopeless now
 
 [Chorus]
-[G]I'd climb every mountain
-[Em]And swim every ocean
-[C]Just to be with you
-[D]And fix what I've broken
-[C]Oh, 'cause I need you to [D]see
-That you are the [G]reason
+                C          D
+I'd climb every mountain
+                Em
+And swim every ocean
+           C            D
+Just to be with you
+                  G      D
+And fix what I've broken
+          Em D   G   D   C    Cm
+Oh, cause I need you to see
+                    G
+That you are the reason
 
 [Verse 3]
-[G]There goes my [Em]life dreaming
-[C]There goes the [D]good old days
-[G]And you are the [Em]reason
-[C]That I'm [D]still going
+              G
+There goes my hands shaking
+                Em
+And you are the reason
+               C         D
+My heart keeps bleeding
+           G
+I need you now
+
+[Verse 4]
+           G
+If I could turn back the clock
+                  Em
+I'd make sure the light defeated the dark
+                C              D
+I'd spend every hour, of every day
+            Em
+Keeping you safe
 
 [Chorus]
-[G]I'd climb every mountain
-[Em]And swim every ocean
-[C]Just to be with you
-[D]And fix what I've broken
-[C]Oh, 'cause I need you to [D]see
-That you are the [G]reason
+                C         D
+I'd climb every mountain
+               Em
+And swim every ocean
+           C         D
+Just to be with you
+                  G      D
+And fix what I've broken
+          Em D   G   D   C   Cm
+Oh, cause I need you to see
+                 C
+That you are the reason
+
+[Bridge]
+( C )                         D                          Em              D
+I don't wanna fight no more, I don't wanna hide no more, I don't wanna cry no more
+G                        C
+Come back, I need you to hold me
+            (you are the reasooooon)
+                    D                        Em              D
+A little closer now, just a little closer now, come a little closer
+  G                     C        D
+I need you to hold me tonight...
+
+[Outro]
+                C         D
+I'd climb every mountain
+               Em
+And swim every ocean
+           C        D
+Just to be with you
+                  G    D
+And fix what I've broken
+      Em D   G   D  C    Cm
+Cause I need you to see
+                 G
+That you are the reason
 
 ## I'm Not the Only One - Sam Smith
 
@@ -8663,90 +9669,196 @@ You change my world
 
 ## Wonderwall - Oasis
 
-Capo di fret 2
+Wonderwall - Oasis
+
+Tuning: E A D G B E Key: F Capo: 2nd fret
 
 [Intro]
-Em7  G  Dsus4  A7sus4
+ Em   G   D   A7sus4
+ Em   G   D   A7sus4
+ Em   G   D   A7sus4
+ Em   G   D   A7sus4
 
 [Verse 1]
-[Em7]Today is gonna be the day
-That they're gonna [G]throw it back to you
-[Dsus4]By now you should've somehow
-[A7sus4]Realized what you gotta do
-[Em7]I don't believe that anybody
-[G]Feels the way I [Dsus4]do about you [A7sus4]now
+ Em       G
+Today is gonna be the day
+              D                  A7sus4
+That they're gonna throw it back to you
+ Em          G
+By now you should've somehow
+    D                A7sus4
+Realised what you gotta do
+ Em                   G
+I don't believe that anybody
+ D           A7sus4              C D  A7sus4  A7sus4
+Feels the way I do about you now
 
 [Verse 2]
-[Em7]Backbeat, the word was on the street
-That the [G]fire in your heart is out
-[Dsus4]I'm sure you've heard it all before
-But you [A7sus4]never really had a doubt
-[Em7]I don't believe that anybody
-[G]Feels the way I [Dsus4]do about you [A7sus4]now
+ Em            G
+Backbeat, the word is on the street
+          D                 A7sus4
+That the fire in your heart is out
+ Em              G
+I'm sure you've heard it all before
+          D             A7sus4
+But you never really had a doubt
+ Em                   G       D
+I don't believe that anybody feels
+           A7sus4            Em  G  D  A7sus4
+The way I do about you now
 
-[Bridge]
-[C]And all the roads we [D]have to walk are [Em]winding
-[C]And all the lights that [D]lead us there are [Em]blinding
-[C]There are many things that [D]I would like to
-[Em]Say to you, but I [G]don't know [A7sus4]how
+[Pre-Chorus]
+     C                D            Em
+And all the roads we have to walk are winding
+     C                D                Em
+And all the lights that lead us there are blinding
+ C              D
+There are many things that I would
+ G       D      Em
+Like to say to you
+       D      A7sus4
+But I don't know how
 
 [Chorus]
-Because [C]maybe [Em] [G]
-You're gonna be the one that [Em]saves me
-And [C]after [Em]all [G]
-You're my [Em]wonder[D]wall
+         C    Em  G
+Because maybe
+        Em                   C        Em  G
+You're gonna be the one that saves me
+     Em   C  Em  G
+And after all
+           Em   C   Em  G  Em
+You're my wonderwall
+
+[Verse 3]
+ Em        G
+Today was gonna be the day
+             D                  A7sus4
+But they'll never throw it back to you
+ Em         G
+By now you should've somehow
+    D                    A7sus4
+Realised what you're not to do
+ Em                   G
+I don't believe that anybody
+ D            A7sus4
+Feels the way I do
+           Em  G  D  A7sus4
+About you now
+
+[Pre-Chorus]
+     C                  D               Em
+And all the roads that lead you there were winding
+     C                   D             Em
+And all the lights that light the way are blinding
+ C              D                  G       D      Em
+There are many things that I would like to say to you
+       D      A7sus4
+But I don't know how
+
+[Chorus]
+        C    Em  G
+I said maybe
+        Em                   C        Em  G
+You're gonna be the one that saves me
+     Em   C  Em  G
+And after all
+           Em   C   Em  G  Em
+You're my wonderwall
+        C             Em   G
+I said maybe (I said maybe)
+        Em                   C        Em  G
+You're gonna be the one that saves me
+     Em   C  Em  G
+And after all
+           Em   C   Em  G  Em
+You're my wonderwall
+        C             Em   G
+I said maybe (I said maybe)
+        Em                   C              Em      G
+You're gonna be the one that saves me (that saves me)
+        Em                   C              Em      G
+You're gonna be the one that saves me (that saves me)
+        Em                   C              Em      G  Em
+You're gonna be the one that saves me (that saves me)
+
+[Solo]
+e|--------3-0----|
+B|-1-0-1---------|
+G|---------------|
+D|---------------|
+A|---------------|
+E|---------------|
 
 ## Take Me Home, Country Roads - John Denver
 
-[Intro]
-A  F#m  E  D  A
+Take Me Home Country Roads - John Denver
+
+Tuning: E A D G B E Key: A Capo: 2nd fret
 
 [Verse 1]
-[A]Almost heaven, [F#m]West Virginia
-[E]Blue Ridge Mountains, [D]Shenandoah [A]River
-[A]Life is old there, [F#m]older than the trees
-[E]Younger than the mountains, [D]blowing like a [A]breeze
+ G             Em             D                         C         G
+ Almost Heaven; West Virginia, Blue Ridge Mountains, Shenandoah River.
+ G                   Em                     D
+ Life is old there, older than the trees, younger than the mountains,
+  C              G
+Growin' like a breeze.
 
 [Chorus]
-[A]Country roads, take me [E]home
-To the [F#m]place I be[D]long
-West [A]Virginia, mountain [E]mama
-Take me [D]home, country [A]roads
+         G              D            Em         C
+Country Roads, take me home, to the place, I belong,
+         G               D             C             G
+West Virginia, mountain mama, take me home, country roads.
 
 [Verse 2]
-[A]All my memories [F#m]gather 'round her
-[E]Miner's lady, [D]stranger to blue [A]water
-[A]Dark and dusty, [F#m]painted on the sky
-[E]Misty taste of moonshine, [D]teardrop in my [A]eye
+ G               Em                 D                 C              G
+ All my memories gather 'round her, miner's lady, stranger to blue water.
+ G                 Em                  D
+ Dark and dusty, painted on the sky, misty taste of moonshine,
+  C            G
+Teardrop in my eye.
 
 [Chorus]
-[A]Country roads, take me [E]home
-To the [F#m]place I be[D]long
-West [A]Virginia, mountain [E]mama
-Take me [D]home, country [A]roads
+         G              D            Em         C
+Country Roads, take me home, to the place, I belong,
+         G               D             C             G
+West Virginia, mountain mama, take me home, country roads.
 
 [Bridge]
-[F#m]I hear her voice in the [E]morning hour, she [A]calls me
-The [D]radio reminds me of my [A]home far away
-[F#m]And driving down the road, I get a [E]feeling that I
-[D]Should have been home yester[A]day, yester[E]day
+ Em             D            G
+   I hear her voice in the morning hour she calls me,
+    C        G             D
+The radio reminds me of my home far away.
+    Em                F            C
+And driving down the road I get a feeling
+       G                     D                 D7
+That I should have been home yesterday, yesterday.
 
 [Chorus]
-[A]Country roads, take me [E]home
-To the [F#m]place I be[D]long
-West [A]Virginia, mountain [E]mama
-Take me [D]home, country [A]roads
+N.C.     G              D            Em         C
+Country Roads, take me home, to the place, I belong,
+         G               D             C             G
+West Virginia, mountain mama, take me home, country roads.
+         G              D            Em         C
+Country Roads, take me home, to the place, I belong,
+         G               D             C             G
+West Virginia, mountain mama, take me home, country roads.
+         D                  G              D                  G
+Take me home, down country roads; take me home, down country roads
 
 ## Raindrops Keep Fallin' on My Head - B.J. Thomas
 
+Raindrops Keep Fallin' on My Head - B.J. Thomas
+
+Tuning: E A D G B E Key: F Capo: No capo
+
 [Intro]
-F  C  Bb  C
+ F  C  Bb  C
 
 [Verse 1]
-F                            Fmaj7
+ F                            Fmaj7
 Raindrops keep falling on my head
     F7                               Bb              Am
-And just like the guy whose feet are too big for his bed
+And just like the guy whose feet are too big for his bed,
  D7               Am   D7    Gm7
 Nothing seems to fit, those raindrops are fallin' on my head, they keep
      Bb   C
@@ -8754,7 +9866,7 @@ fallin'
 
 [Verse 2]
           F                          Fmaj7
-So I just did me some talkin' to the sun
+So I just did me some talkin' to the sun,
     F7                        Bb                 Am
 And I said I didn't like the way he got things done
   D7             Am   D7   Gm7
@@ -8764,297 +9876,463 @@ fallin'
 
 [Bridge]
             C   F       Fmaj7
-But there's one thing I know
+But there's one thing I know,
     Bb                 C              Am7
 The blues they send to meet me, won't defeat me
                       D7              Gm7            Bb/C C Bb/C C
 It won't be long till happiness steps up to greet me
 
 [Verse 3]
- F        Fmaj7
-Raindrops keep fallin' on my head
-    F7                               Bb              Am
-But that doesn't mean my eyes will soon be turnin' red
- D7               Am   D7    Gm7
-Cryin's not for me, 'cause I'm never gonna stop the rain by
-     Bb   C
-complainin'
+ F                            Fmaj7
+Raindrops keep fallin' on my head,
+    F7                             Bb              Am
+But that doesn't mean my eyes will soon be turnin' red,
+ D7              Am  D7    Gm7
+Cryin's not for me, cause I'm never gonna stop the rain by complainin'
+  C          F     Gm7               F
+Because I'm free, nothing's worryin' me
+
+[Solo]
+ F   C   Bb   C   Am
+
+[Verse 4]
+ F                            Fmaj7
+Raindrops keep fallin' on my head,
+    F7                             Bb              Am
+But that doesn't mean my eyes will soon be turnin' red,
+ D7              Am  D7    Gm7
+Cryin's not for me, cause I'm never gonna stop the rain by complainin'
+            F     Gm7                F
+Because I'm free, nothing's worryin' me
 
 [Outro]
-F  C  Bb  C
-Because I'm free, nothing's worrying me
+ F  Eb  F  Eb
+(fade)
 
 ## Everything - Michael Buble
 
+Everything - Alanis Morissette
+
+Tuning: E A D G B E Key: Bb Capo: No capo
+
 [Intro]
-D  Bm7  E/G#  G  A7(4/9)
-D  Bm7  E/G#  G  A7(4/9)
-D  E/G#  Gm6  D  A7(4/9)
+ Bb -- Eb --
 
 [Verse 1]
-D                         E
-You're a falling star, you're the get away car
-G           A           D
-You're the line in the sand when I go too far
-D                    E
-You're the swimming pool, on an August day
-G       A        D
-And you're the perfect thing to say
-
-[Pre-Chorus]
-D                    E
-And you play it coy, but it's kinda cute
-G                A            D
-Ah, when you smile at me you know exactly what you do
-D                             E
-Baby don't pretend, that you don't know it's true
-G              A              D
-Cause you can see it when I look at you
-
-[Chorus]
-G  A  D                       G  A  D
-And in this crazy life, and through these crazy times
-                    G   A       D
-It's you, it's you, you make me sing
-E7                  G            A    D
-You're every line, you're every word, you're everything
+ Bb
+I can be an asshole
+       Bbaug
+of the grandest kind
+ Bb
+I can withhold like
+           Bbaug
+it's going out of style
+ Bb                    Bbaug
+I can be the moodiest baby
+and you've never met anyone
+ Bb                        Bbaug
+  Who is as negative as I am sometimes
 
 [Verse 2]
-D                         E
-You're a carousel, you're a wishing well
-G           A           D
-And you light me up when you ring my bell
-D                    E
-You're a mystery, you're from outer space
-G       A        D
-You're every minute of my every day
-
-[Pre-Chorus]
-D                    E
-And I can't believe, uh, that I'm your man
-G              A              D
-And I get to hold you in the palm of my hand
+ Bb
+I am the wisest woman
+       Bbaug
+you've ever met
+ Bb
+I am the kindest soul
+                 Bbaug
+with whom you've connected
+ Bb
+I have the bravest heart
+            Bbaug
+that you've ever seen
+And you've never met anyone
+ Bb
+  Who's as positive
+     Bbaug
+as I am sometimes.
 
 [Chorus]
-G  A  D                       G  A  D
-And in this crazy life, and through these crazy times
-                    G   A       D
-It's you, it's you, you make me sing
-E7                  G            A    D
-You're every line, you're every word, you're everything
+        Bb
+You see everything you
+    Eb
+see every part
+        Bb
+You see all my light and
+    Eb
+you love my dark
+        Bb
+You dig everything of
+      Eb
+which I'm ashamed
+            Bb
+There's not anything to
+          Eb
+which you can't relate
+And you're still here
 
-[Outro]
-D  Bm7  E/G#  G  A7(4/9)
+[Post Chorus]
+Bb (hold)
+
+[Verse 3]
+ Bb
+I blame everyone else
+       Bbaug
+not me
+ Bb
+I am the smartest woman
+       Bbaug
+you've ever met
+ Bb
+I am the kindest soul
+       Bbaug
+you've ever met
+ Bb
+I have the bravest heart
+       Bbaug
+you've ever seen
+And you've never met anyone
+ Bb
+  Who's as positive as I am
+       Bbaug
+sometimes
+
+[Chorus]
+        Bb
+You see everything you
+    Eb
+see every part
+        Bb
+You see all my light and
+    Eb
+you love my dark
+        Bb
+You dig everything of
+      Eb
+which I'm ashamed
+            Bb
+There's not anything to
+          Eb
+which you can't relate
+And you're still here
 
 ## Saving All My Love for You - Whitney Houston
 
+Saving All My Love for You - Whitney Houston
+
+Tuning: E A D G B E Key: A Capo: No capo
+
 [Intro]
-Amaj7  F#m7  Bm7  E11
-Amaj7  F#m7  Bm7  E11
+ Amaj7    F#m7    Bm7    E11
 
 [Verse 1]
-Amaj7      F#m7       Bm7         E11
+  Amaj7      F#m7       Bm7         E11
 A few stolen moments is all that we share
-Amaj7    F#m7            Bm7       E11
-You've got your family and they need you there
-F#m7        B7           F#m7        B7
-Though I try to resist being last on your list
-A  E/G#  F#m7  A/E   G#m7  C#7
-But no other man's gonna do
-Dmaj7  C#m7   Bm7  E11  Amaj7  F#m7  Bm7  E11
-So I'm saving all my love for you
+       Amaj7    F#m7       Bm7           E11
+You've got your family and they need you there.
+         F#m7   B7           F#m7         B7
+Though I try to resist being last on your list.
+    A  E/G#  F#m7  A/E   G#m7  C#7
+But no other man's gonna do.
+       Dmaj7  C#m7   Bm7  E11 Amaj7  F#m7 Bm7 E11
+So I'm saving all my love for you.
 
 [Verse 2]
-Amaj7    F#m7  Bm7    E11
-It's not very easy living alone
-Amaj7           F#m7            Bm7       E11
-My friends try and tell me: find a man of my own
-F#m7        B7           F#m7          B7
-But each time I try I just break down and cry
-A  E/G#  F#m7  A/E   G#m7  C#7
-'Cause I'd rather be home feeling blue
-Dmaj7  C#m7   Bm7  E11  Amaj7
-So I'm saving all my love for you
+     Amaj7    F#m7 Bm7    E11
+It's not very easy living alone.
+   Amaj7           F#m7            Bm7       E11
+My friends try and tell me: Find a man of my own.
+    F#m7        B7         F#m7           B7
+But each time I try I just break down and cry.
+           A      E/G#  F#m7 A/E     G#m7  C#7
+'Cause I'd rather be    home feeling blue.
+       Dmaj7  C#m7   Bm7  E11 Amaj7
+So I'm saving all my love for you.
 
 [Bridge]
-G#m7  C#7  F#m7
-You used to tell me we'd run away together
-Bm7  E11  A  Amaj7
-Love gives you the right to be free
-D#m7  G#7  C#  C#maj7
-You said be patient, just wait a little longer
-F#m7  B9  Bm7  E11  E
-But that's just an old fantasy
+ G#m7        C#7          F#m7
+You used to tell me we'd run away together.
+ Bm7                E11         A    Amaj7
+Love gives you the right to be free.
+ D#m7         G#7           C#            C#maj7
+You said, be patient, just wait a little longer.
+    F#m7           B9     Bm7   E11 E
+But that's just an old fantasy.
 
 [Verse 3]
-Amaj7  F#m7  Bm7  E11
-I've got to get ready, just a few minutes more
-Amaj7  F#m7  Bm7  E11
-Gonna get that old feeling when you walk through that door
-F#m7  B7  F#m7  B7
-'Cause tonight is the night for feeling alright
-A  E/G#  F#m7  A/E  G#m7  C#7
-We'll be making love the whole night through
-Dmaj7  C#m7  Bm7
+     Amaj7      F#m7          Bm7         E11
+I've got to get ready, just a few minutes more.
+      Amaj7        F#m7             Bm7               E11
+Gonna get that old feeling when you walk through that door.
+       F#m7           B7        F#m7      B7
+'Cause tonight is the night for feeling alright.
+         A      E/G#       F#m7  A/E   G#m7   C#7
+We'll be making love  the  whole night through
+
+       Dmaj7  C#m7   Bm7
 So I'm saving all my love
-Dmaj7  C#m7  Bm7
+        Dmaj7  C#m7   Bm7
 Yes I'm saving all my love
-Dmaj7  C#m7  Bm7  E11  Amaj7
-Yes I'm saving all my love for you
+        Dmaj7  C#m7   Bm7  E11 Amaj7  F#m7  Bm7  E11
+Yes I'm saving all my love for you.
+
+[Verse 4]
+ Amaj7    F#m7     Bm7            E11
+No other woman is gonna love you more.
+       F#m7           B7             F#m7    B7
+'Cause tonight is the night that I'm feeling alright.
+         A      E/G#       F#m7  A/E   G#m7   C#7
+We'll be making love  the  whole night through
+
+       Dmaj7  C#m7   Bm7
+So I'm saving all my love
+         Dmaj7  C#m7   Bm7
+Yeah I'm saving all my loving
+                  Dmaj7  C#m7   Bm7  E11 Amaj7  F#m7  Bm7  E11
+Darlin', yes, I'm saving all my love for you.
+    Amaj7  F#m7  Bm7  E11
+For you.
+   
 
 ## Un-Break My Heart - Toni Braxton
 
+Un-Break My Heart - Toni Braxton
+
+Tuning: E A D G B E Capo: No capo
+
 [Intro]
-Bm  Em  A  F#
+ F#7
+ Bm    Em7    A     F#7
+ G     A/G    F#7   F#7
 
 [Verse 1]
-Bm               Em             A
-Don't leave me in all this pain, don't leave me out in the rain
-Bm                 Em                        A                  F#
-Come back and bring back this smile, come and take these tears away
-Bm                Em               A
-I need your arms to hold me now, the nights are so unkind
-Bm                     Em                  A
-Bring back those nights when I held you beside me
+ Bm               Em7             A
+Don't leave me in all this pain,   don't leave me out in the rain.
+ Bm                 Em7                        A                  F#7
+Come back and bring back this smile, come and take these tears away.
+   Bm               Em7              A
+I need your arms to hold me now, the nights are so unkind.
+ Bm                     Em7                  A
+Bring back those nights when I held you beside me.
 
 [Chorus]
-A7           Dm    Gm7                   C
-Un-break my heart, say you'll love me again
-A7            Dm                         Gm7
+ A7           Dm    Gm7                   C
+Un-break my heart, say you'll love me again.
+ A7            Dm                         Gm7
 Undo this hurt you caused when you walked out the door and
           C
-walked out of my life
-A7              Dm       Gm7              C
-Un-cry these tears, I've cried so many nights
-A7          C/Bb  Bb     A7       F#
-Un-break my heart... My heart
+walked out of my life.
+ A7              Dm       Gm7              C
+Un-cry these tears, I've cried so many nights.
+ A7          C/Bb  Bb     A7       F#7
+Un-break my heart..... My heart.
 
 [Verse 2]
-Bm             Em7               A
-Take back that sad word goodbye, bring back the joy to my life
-Bm                 Em7                         A                F#
-Don't leave me here with these tears, come and kiss this pain away
-Bm               Em7             A
-I can't forget the day you left, time is so unkind
-Bm                  Em7                  A
-And life is so cruel without you here beside me
+ Bm             Em7               A
+Take back that sad word goodbye,   bring back the joy to my life.
+ Bm                 Em7                         A                F#7
+Don't leave me here with these tears, come and kiss this pain away.
+  Bm               Em7             A
+I can't forget the day we laughed, time is so unkind.
+ Bm                  Em7                  A
+And life is so cruel without you here beside me.
 
 [Chorus]
-A7            Dm   Gm7                   C
-Un-break my heart, say you'll love me again
-A7            Dm                         Gm7
+ A7            Dm   Gm7                   C
+Un-break my heart, say you'll love me again.
+ A7            Dm                         Gm7
 Undo this hurt you caused when you walked out the door and
           C
-walked out of my life
-A7              Dm       Gm7              C
-Un-cry these tears, I've cried so many nights
-A7          C/Bb  Bb     A7       F#
-Un-break my heart... My heart
+walked out of my life.
+ A7              Dm       Gm7               C
+Un-cry these tears, I've cried so many nights.
+ A7          C/Bb  Bb   D#
+Un-break my heart..... Ahhhhh hooooooo
 
-[Bridge]
-Dm  Am  Dm  Am
-Don't leave me in all this pain, don't leave me out in the rain
-Dm  Am  Dm  Am
-Bring back those nights when I held you beside me
-Dm  Am  Dm  Am
-Oh, un-break my heart
-A7  Dm  Gm7  C
-Say you'll love me again
+[Guitar Solo]
+ G#m   C#m7   F#    D#7
+ G#m   C#m7   F#7   F#7
+
+[Verse 3]
+ Bm               Em7             A
+Don't leave me in all this pain,  don't leave me out in the rain.
+ Bm              Em7                         A
+Bring back the nights when I held you beside me.
 
 [Chorus]
-A7            Dm   Gm7                   C
-Un-break my heart, say you'll love me again
-A7            Dm                         Gm7
+ A7          Dm     Gm7                   C
+Un-break my heart, say you'll love me again.
+ A7            Dm                         Gm7
 Undo this hurt you caused when you walked out the door and
           C
-walked out of my life
-A7              Dm       Gm7              C
-Un-cry these tears, I've cried so many nights
-A7          C/Bb  Bb     A7       F#
-Un-break my heart... My heart
+walked out of my life.
+ A7             Dm        Gm7                C
+Un-cry these tears, I've cried so many, many nights.
+ A7
+Un-break my.......
+ Dm               Gm7       C                 A7
+Un-break my heart oh baby,  come back and say you love me.
+Dm               Gm7             C             A7
+Un-break my heart sweet darling,  without you I just can't go on.....
+
+[Outro]
+Dm                    Gm7                   C                    A7
+Say that you love me, say that you love me, tell me you love me, un-break
+            Dm
+my………………………
+Dm                    Gm7                   C                    A7
+Say that you love me, say that you love me, tell me you love me, un-break
+            Dm
+my………………………
+Dm                    Gm7                   C                    A7
+Say that you love me, say that you love me, tell me you love me, un-break
+            Dm
+my………………………
+Dm                    Gm7                   C                    A7
+Say that you love me, say that you love me, tell me you love me, un-break
+            Dm
+my………………………
 
 ## Uptown Girl - Westlife
 
+Uptown Girl - Billy Joel
+
+Tuning: E A D G B E Key: E Capo: 2nd fret
+
 [Intro]
-D  Em  F#m  G  A
+ D            Em
+ Oh, oh, oh, oh, oh, oh, oh
+ D/F#         G       A
+ Oh, oh, oh, oh, oh, oh, oh
 
 [Verse 1]
-D
+ D
 Uptown girl
-Em                       F#m
-She's been living in her uptown world
-G         A           D
-I bet she never had a back street guy
-Em                   F#m
-I bet her mama never told her why
-G         A          D
-I'm gonna try for an uptown girl
-Em                       F#m
-She's been living in her white bread world
-G          A           D
-As long as anyone with hot blood can
-Em                          F#m
-And now she's looking for a downtown man
-G             A
-That's what I am
-
-[Chorus]
-Bb           Gm             Cm             F
-And when she knows what she wants from her time
-Bb           Gm           Cm           D
-And when she wakes up and makes up her mind
-G              Em
-She'll see I'm not so tough
-Am           A
-Just because I'm in love with an
+ Em                        D/F#
+ She's been living in her uptown world
+ G          A           D
+ I bet she never had a back street guy
+ Em                    D/F#
+ I bet her mama never told her why
+ G          A
+ I'm gonna try for an
 
 [Verse 2]
-D
+ D
 Uptown girl
-Em                            F#m
-You know I've seen her in her uptown world
-G             A        D
-She's getting tired of high class toys
-Em                            F#m
-And all her presents from her uptown boys
-G           A
-She's got a choice
+ Em                        D/F#
+ She's been living in her white bread world
+ G           A           D
+ As long as anyone with hot blood can
+ Em                           D/F#
+ And now she's looking for a downtown man
+ G              A
+ That's what I am
 
-[Interlude]
-F  G  E  Am  G
-F  G  E  Am  A
-
-[Verse 3]
-D
-Uptown girl
-Em                            F#m
-You know I can't afford to buy her pearls
-G             A        D
-But maybe someday when my ship comes in
-Em                            F#m
-She'll understand what kind of guy I've been
-G           A
-And then I'll win
+[Bridge]
+ Bb           Gm
+And when she knows what
+    Cm             F
+She wants from her time
+ Bb           Gm
+And when she wakes up
+    Am7-5        D7
+And makes up her mind
+ G              Em
+She'll see I'm not so tough
+ Am
+Just because
+ A
+I'm in love with an
 
 [Chorus]
-Bb           Gm             Cm             F
-And when she's walking she's looking so fine
-Bb           Gm           Cm           D
-And when she's talking she'll say that she's mine
+ D
+Uptown girl
+ Em                             D/F#
+ You know I've seen her in her uptown world
+ G              A            D
+ She's getting tired of her high class toys
+ Em                             D/F#
+ And all the presents from her uptown boys
+ G            A
+ She's got a choice
+
+[Interlude]
+ F            G               E               Am      G
+ Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh
+ F            G               E               A
+ Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh
+
+[Verse 3]
+ D
+Uptown girl
+ Em                          D/F#
+ You know I can't afford to buy her pearls
+ G          A               D
+ But maybe someday when my ship comes in
+Em                              D/F#
+ She'll understand what kind of guy I've been
+G              A
+ And then I'll win
+
+[Bridge]
+Bb             Gm
+And when she's walking
+      Cm         F
+She's looking so fine
+Bb             Gm
+And when she's talking
+       Am7-5          D7
+She'll say that she's mine
 G              Em
 She'll say I'm not so tough
-Am           A
-Just because I'm in love with an
+Am
+Just because
+A
+I'm in love with an
+
+[Verse 4]
+D
+Uptown girl
+Em                         D/F#
+ She's been living in her white bread world
+G           A           D
+ As long as anyone with hot blood can
+Em                           D/F#
+ And now she's looking for a downtown man
+G              A
+ That's what I am
+
+[Interlude]
+ F            G               E               Am      G
+ Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh
+ F            G               E               A
+ Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh
 
 [Outro]
 D
 Uptown girl
-Em  F#m  G  A
-She's my uptown girl
-E  F#m  G#m  A  B
-You know I'm in love with an
-E
-Uptown girl
+Em               D/F#
+ She's my uptown girl
+    G           A
+You know I'm in love
+        D
+With an uptown girl
+Em          D/F#
+My uptown girl
+    G           A
+You know I'm in love
+        D
+With an uptown girl
+Em          D/F#
+My uptown girl
+    G           A
+You know I'm in love
+        D
+With an uptown girl
+Em          D/F#
+My uptown girl
+(repeat and fade)
 
 ## You're Beautiful - James Blunt
 
@@ -9696,538 +10974,770 @@ And I have no choice, 'cause I won't say goodbye anymore
 
 ## Lucky - Jason Mraz & Colbie Caillat
 
-[Intro]
-C
+Lucky - Jason Mraz & Colbie Caillat
 
-[Verse 1]
-C                     Am
-Do ya hear me, I'm talking to you
-Dm7               G         E7
+Tuning: E A D G B E Capo: No capo
+
+[Intro]
+ C
+
+[Verse]
+      C                  Am
+Do ya hear me talking to you
+           Dm7               G         E7
 Across the water, across the deep blue ocean
-Am           Dm7
+          Am           Dm7
 Under the open sky, oh my
-G
+          G
 Baby, I'm trying
 
-[Verse 2]
-C              Am
+[Verse]
+      C              Am
 Boy I hear you in my dreams
-Dm7                  G
+            Dm7                G
 I feel your whisper across the sea
-E7            Am
+           E7            Am
 I keep you with me in my heart
-Dm7         G         G#dim
+            Dm7         G         G#dim
 You make it easier when life gets hard
 
 [Chorus]
-Am        Dm7                  G
-Lucky I'm in love with my best friend
-C         C/B    Am
+ Am          Dm7                  G
+  Lucky I'm in love with my best friend
+         C               C/B    Am
 Lucky to have been where I have been
-Dm7         Gsus4  G
+            Dm7         Gsus4  G
 Lucky to be coming home again
-C      Am     Em     G
-Ooooh ooh-oooooh ooh-ooooooh
+
+[Interlude]
+ C     Am         Em      G
+Ooooh ooh-oooooh ooh-oooooh
 
 [Bridge]
-Dm7            Am
+ Dm7                 Am      G
 They don't know how long it takes
-G             Dm7
+              Dm7
 Waiting for a love like this
-Am        G        Dm7
+              Am          G              Dm7
 Every time we say goodbye, I wish we had one more kiss
-Am          G        Am7  G/B
+                     Am             G   Am7 G/B
 I'll wait for you, I promise you, I will
 
 [Chorus]
-Am        Dm7                  G
+ Am            Dm7                 G
 I'm lucky I'm in love with my best friend
-C         C/B    Am
+         C               C/B    Am
 Lucky to have been where I have been
-Dm7         Gsus4  G
+            Dm7         Gsus4  G
 Lucky to be coming home again
-Am        Dm7                  G
-Lucky we're in love in every way
-C         C/B    Am
+ Am             Dm7             G
+  Lucky we're in love in every way
+         C                 C/B     Am
 Lucky to have stayed where we have stayed
-Dm7         Gsus4  G
+            Dm7           Gsus4  G
 Lucky to be coming home someday
 
-[Verse 3]
-C              Am
-And so I'm sailing through the sea
-Dm7                  G
-To an island where we'll meet
-E7            Am
-You'll hear the music fill the air
-Dm7         G
+[Verse]
+           C                 Am
+And so I'm sailing, through the sea
+      Dm7             G
+To an island, where we'll meet
+                E7           Am
+You'll hear the music, fill the air
+           Dm7    G
 I'll put a flower in your hair
 
+[Verse]
+               C                   Am
+And though the breezes through the trees
+        Dm7                G
+Move so pretty, you're all I see
+       E7               Am
+As the world keep spinning round
+    Dm7           G
+You hold me right here, right now
+
 [Chorus]
-Am        Dm7                  G
-Lucky I'm in love with my best friend
-C         C/B    Am
+ Am           Dm7                 G
+  Lucky I'm in love with my best friend
+         C               C/B    Am
 Lucky to have been where I have been
-Dm7         Gsus4  G
+            Dm7         G
 Lucky to be coming home again
+ Am             Dm7             G
+  Lucky we're in love in every way
+         C                 C/B     Am
+Lucky to have stayed where we have stayed
+            Dm7         G
+Lucky to be coming home someday
+
+[Outro]
+ C      Am            Em       G
+Oooooh oooh-oooooooh ooooh-ooooh
+ C      Am            Em       G    C
+Oooooh oooh-oooooooh ooooh-ooooh
 
 ## A Thousand Miles - Vanessa Carlton
 
-[Intro]
-E  F#  B/D#  E   x4
+A Thousand Miles - Vanessa Carlton
 
-[Verse 1]
-E      F#          B/D#
+Tuning: E A D G B E Capo: No capo
+
+[Verse]
+ G               D
 Making my way downtown
-E       E
+        A
 Walking fast
-F#    B/D#
+ A
 Faces pass
-        E         E  F#  B/D#  E  E  F#  B/D#  E
+              G  D
 And I'm home bound
-E      F#       B/D#
+
+ G               D
 Staring blankly ahead
-E         E
+            A
 Just making my way
-F#       B/D#
+         A
 Making a way
-E                E  F#  B/D#  E  E  F#  B/D#  E
+            G  D
 Through the crowd
 
 [Pre-Chorus]
-E  F#  B/D#
-And I need you
-E  F#  B/D#
-And I miss you
-E  F#  B/D#          E  F#
-And now I wonder
+ G D A
+      And I need you
+ G D A
+      And I miss you
+ G D A           G  A
+      And now I wonder....
 
-[Chorus]
-E       F#
+[Hook]
+  G        D
 If I could fall
-D#m     E
+ A        G
 Into the sky
-E         F#
+ G             D
 Do you think time
-D#m     E
+      A       G
 Would pass me by
-E        F#
-'Cause you know I'd
-D#m      E
-Walk a thousand miles
-G#m       F#/A#  F#
-If I could just see you tonight
+       A         G
+'Cause you know I'd walk
+  G         D
+A thousand miles
 
-[Post Chorus]
-E  F#  B/D#  E   x2
+If I could
+ G     D   A
+Just see you
+ G   D
+Tonight
 
-[Verse 2]
-E
-It's always
-F#         B/D#
-Times like these
-E        E
+[Verse]
+ G                      D
+It's always times like these
+                A
 When I think of you
-F#
-And I wonder
-B/D#   E
-If you ever
-E        F#  B/D#  E  E  F#  B/D#  E
+
+And I wonder if you ever
+ G        D
 Think of me
-E    F#
-'Cause everything's
-B/D#
-So wrong
-E       E
+
+ G                     D
+'Cause everything's so wrong
+             A
 And I don't belong
-F#     B/D#
-Living in
-E        E  F#  B/D#  E  E  F#  B/D#  E
-Your precious memory
+
+Living in your
+          G    D
+Precious memories
 
 [Pre-Chorus]
-E  F#  B/D#
-'Cause I need you
-E  F#  B/D#
-And I miss you
-E  F#  B/D#          E  F#
-And now I wonder
+ G D A
+      Cause I'll need you
+ G D A
+      Cause I'll miss you
+ G D A           G  A
+      And now I wonder....
 
-[Chorus]
-E       F#
+[Hook]
+  G        D
 If I could fall
-D#m     E
+ A        G
 Into the sky
-E         F#
+ G             D
 Do you think time
-D#m     E
+      A       G
 Would pass me by
-E        F#
-'Cause you know I'd
-D#m      E
-Walk a thousand miles
-G#m       F#/A#  F#
-If I could just see you tonight
+       A         G
+'Cause you know I'd walk
+  G         D
+A thousand miles
+
+If I could
+G     D   A
+Just see you
+G   D
+Tonight
+
+[Bridge]
+    G  D
+And I, I
+A
+Don't want to let you know
+G  D
+I, I
+A
+Drown in your memory
+G  D
+I, I
+A
+Don't want to let this go
+G  D
+I, I
+G
+Don't....
+
+[Verse]
+G               D
+Making my way downtown
+        A
+Walking fast
+A
+Faces pass
+              G  D
+And I'm home bound
+
+G               D
+Staring blankly ahead
+            A
+Just making my way
+         A
+Making a way
+            G  D
+Through the crowd
+
+[Pre-Chorus]
+G D A
+      And I still need you
+G D A
+      I still miss you
+G D A           G  A
+      And now I wonder....
+
+[Hook]
+ G        D
+If I could fall
+A        G
+Into the sky
+G             D
+Do you think time
+      A       G
+Would pass us by
+       A         G
+'Cause you know I'd walk
+  G         D
+A thousand miles
+
+If I could
+G     D   A
+Just see you...
+
+ G        D
+If I could fall
+A        G
+Into the sky
+G             D
+Do you think time
+      A       G
+Would pass me by
+       A         G
+'Cause you know I'd walk
+  G         D
+A thousand miles
+
+If I could
+G     D   A
+Just see you
+
+If I could
+G     D   A
+just hold you
+G   D
+tonight
 
 ## I Don't Love You - My Chemical Romance
 
+I Don't Love You - My Chemical Romance
+
+Tuning: E A D G B E Key: C Capo: No capo
+
 [Intro]
-C  C  C  C  Am  Am  G  G  F  G
+| C   | C   |
+| C   | C   | Am  | Am  |
+| G   | G   | F   | G
 
 [Verse 1]
-C
+                C
 Well, when you go
-Am
-Don't ever think I'll make you try to stay
-G
-And maybe when you get back
-C
+                               Am
+don't ever think I'll make you try to stay
+                        G
+and maybe when you get back
+                             C
 I'll be off to find another way
-
-[Pre-Chorus]
-C
+                   C
 And after all this time that you still owe
-Am
-You're still a good-for-nothing, I don't know
-G
-So take your gloves and get out
-C
-Better get out while you can
+                          Am
+you're still the good for nothing I don't know
+                             G
+so take your gloves and get out, better get out
+            C
+while you can
 
 [Chorus]
-F        G       E         Am   Em      Dm
-When you go, would you even turn to say
-F               G         C
-"I don't love you like I did yesterday?"
+ F         G
+When you go
+ G/G#       A5    G5       F5
+would you even turn to say
+ F/E      F
+I don't love you
+         G
+like I did
+       C
+yesterday
 
 [Verse 2]
-C
-Sometimes I cry so hard from pleading
-Am
-So sick and tired of all the needless beating
-G  G7
-But baby when they knock you down and out
-G  G7
-That's where you oughta stay
-
-[Pre-Chorus]
-C
-And after all this blood that you still owe
-Am
-You're still a good-for-nothing, I don't know
-G
-So take your gloves and get out
-C
-Better get out while you can
+             C
+sometimes I cry so hard from pleading
+                      Am
+so sick and tired of all the needless beating
+                     G
+but baby when they knock you down and out
+                        C
+it's where you oughta stay
+                    C
+and after all the blood that you still owe
+                  Am
+another dollar's just another blow
+                      G
+so fix your eyes and get up, better get up
+           C
+while you can
 
 [Chorus]
-F        G       E         Am   Em      Dm
-When you go, would you even turn to say
-F               G         C
-"I don't love you like I did yesterday?"
-
-[Bridge]
-F  G  E  Am  Em  Dm
+ F         G
+When you go
+ G/G#       A5    G5       F5
+would you even turn to say
+ F/E      F
 I don't love you
-F  G  C
-Like I did yesterday
+         G
+like I did
+       C
+yesterday
 
-[Outro]
-C  Am  G  F  G
-C
+[Solo]
+ G/G#      A5    G5       F5
+ F/E       F
+ G         C
+
+[Chorus]
+F         G
+When you go
+G/G#       A5        G5        F5
+would you have the guts to say
+F/E      F
+I don't love you
+         G
+like I loved you
+        C  C/B  Am   G
+yesterday
+         F
+I don't love you
+          G
+like I loved you
+      C   C/B   Am   G
+yesterday
+         F
+I don't love you
+          G
+like I loved you
+       C
+yesterday
 
 ## The Man Who Can't Be Moved - The Script
 
+The Man Who Can't Be Moved - The Script
+
+Tuning: E A D G B E Key: G Capo: 3rd fret
+
 [Intro]
-G  D/F#  C
+ G  D/F#  C
 
 [Verse 1]
-G                         D/F#
-Going back to the corner where I first saw you
-Am                               C
-Gonna camp in my sleeping bag, I'm not gonna move
-G                       D/F#
-Got some words on cardboard got your picture in my hand
-Am                               C
-Saying if you see this girl can you tell her where I am
-G                       D/F#
-Some try to hand me money they don't understand
-Am                               C
-I'm not broke, I'm just a broken hearted man
-G                       D/F#
-I know it makes no sense, but what else can I do
-Am                               C
-How can I move on when I'm still in love with you
+     G                         D/F#
+Going back to the corner where I first saw you,
+     Am                               C
+Gonna camp in my sleeping bag, no I'm not gonna move,
+      G                       D/F#
+Got some words on cardboard got your picture in my hand,
+     Am                               C
+Saying if you see this girl can you tell her where I am,
+           G                       D/F#
+Some try to hand me money they don't understand,
+            Am                               C
+I'm not... broke I'm just a broken hearted man,
+            G                       D/F#
+I know it makes no sense, but what else can I do,
+     Am                               C
+How can I move on when I'm still in love with you...
 
 [Pre-Chorus]
-G                                 D
-'Cause if one day you wake up and find that you're missing me
-Am                                   C
-And your heart starts to wonder where on this earth I could be
-G                                 D
-Thinking maybe you'd come back here to the place that we'd meet
-Am                             C
-And you'd see me waiting for you on the corner of the street
-
-[Chorus]
-G       D
-So I'm not moving
-Am      C
-I'm not moving
-
-[Interlude]
-G  D/F#  C
-
-[Verse 2]
-G                      D/F#
-Policeman says "Son, you can't stay here"
-Am                               C
-I said "There's someone I'm waiting for if it's a day, a month, a year"
-G                       D/F#
-Got to be strong if I'm hoping to last
-Am                               C
-How can I move on when I'm still in love with you
-
-[Pre-Chorus]
-G                                 D
-'Cause if one day you wake up and find that you're missing me
-Am                                   C
-And your heart starts to wonder where on this earth I could be
-G                                 D
-Thinking maybe you'd come back here to the place that we'd meet
-Am                             C
-And you'd see me waiting for you on the corner of the street
-
-[Chorus]
-G       D
-So I'm not moving
-Am      C
-I'm not moving
-
-[Outro]
-G  D/F#  C
-G  D/F#  C
+           G                                 D
+'Cause if one day you wake up and find that y
 
 ## Grenade - Bruno Mars
 
-[Verse 1]
-Am
-Easy come, easy go
-Am
-That's just how you live, oh
-Em
-Take, take, take it all
-Em
-But you never give
-Am
-Should've known you was trouble
-Am
-From the first kiss
-Em
-Had your eyes wide open
-Em
-Why were they open?
+Grenade - Bruno Mars
 
-[Pre-Chorus]
-Am
-Gave you all I had and you tossed it in the trash
-Em
-You tossed it in the trash, you did
-Am
+Tuning: E A D G B E Key: Dm Capo: No capo
+
+[Verse 1]
+ Dm
+Easy come, easy go,
+ Dm
+That's just how you live, oh,
+ Am
+Take, take, take it all,
+ Am
+But you never give.
+ Dm
+Should've known you was trouble
+ Dm
+From the first kiss,
+         Am
+Had your eyes wide open.
+ A7 N.C.
+  Why were they open?
+
+[Refrain]
+ Dm
+Gave you all I had and you tossed it in the trash,
+     Am
+You tossed it in the trash, you did.
+    Dm
 To give me all your love is all I ever asked, 'cause
-F                     E
-What you don't understand is
+ Bb                    A N.C.
+  What you don't understand is
 
 [Chorus]
-Am      F        C
-I'd catch a grenade for ya (yeah, yeah)
-G             Am       F        C
-Throw my hand on a blade for ya (yeah, yeah)
-G            Am       F        C
-I'd jump in front of a train for ya (yeah, yeah)
-G         Am      F         C
-You know I'd do anything for ya (yeah, yeah)
-G           F                       G
-Oh, oh, I would go through all of this pain
-C                 E         Am
-Take a bullet straight through my brain
-G             F              E
-Yes, I would die for ya, baby
-But you won't do the same
+                Dm         Bb    F
+I'd catch a grenade for ya yeah, yeah
+         C         Dm           Bb    F
+Throw my hand on a blade for ya yeah, yeah
+            C            Dm         Bb    F
+I'd jump in front of a train for ya yeah, yeah
+             C       Dm         Bb    F
+You know I'd do anything for ya yeah, yeah
+    C           Bb                  C
+Oh, oh, I would go through all this pain,
+       F               A           Dm
+Take a bullet straight through my brain!
+ C               Bb
+Yes, I would die for ya, baby,
+ A N.C.
+   But you won't do the same.
 
 [Interlude]
-Am  Am  Em  Em
-No, no, no
+ Dm  Dm  Am  Am
+          No, no no
 
 [Verse 2]
-Am
-Black, black, black and blue
-Em
-Beat me 'til I'm numb
-Am
-Tell the devil I said "hey" when you get back to where you're from
-Am
-Mad woman, bad woman, that's just what you are
-Em
+ Dm
+Black, black, black and blue, beat me 'til I'm numb,
+          Am
+Tell the devil I said "hey" when you get back to where you're from.
+ Dm
+Mad woman, bad woman, that's just what you are,
+               Am                            A7 N.C.
 Yeah, you'll smile in my face then rip the brakes out my car
 
-[Pre-Chorus]
-Am
-Gave you all I had and you tossed it in the trash
-Em
-You tossed it in the trash, yes you did
-Am
+[Refrain]
+ Dm
+Gave you all I had and you tossed it in the trash,
+     Am
+You tossed it in the trash, yes you did.
+    Dm
 To give me all your love is all I ever asked, 'cause
-F                     E
-What you don't understand is
+ Bb                    A N.C.
+  What you don't understand is
 
 [Chorus]
-Am      F        C
-I'd catch a grenade for ya (yeah, yeah)
-G             Am       F        C
-Throw my hand on a blade for ya (yeah, yeah)
-G            Am       F        C
-I'd jump in front of a train for ya (yeah, yeah)
-G         Am      F         C
-You know I'd do anything for ya (yeah, yeah)
-G           F                       G
-Oh, oh, I would go through all of this pain
-C                 E         Am
-Take a bullet straight through my brain
-G             F              E
-Yes, I would die for ya, baby
-But you won't do the same
+                Dm         Bb    F
+I'd catch a grenade for ya yeah, yeah
+         C         Dm           Bb    F
+Throw my hand on a blade for ya yeah, yeah
+            C            Dm         Bb    F
+I'd jump in front of a train for ya yeah, yeah
+             C       Dm         Bb    F
+You know I'd do anything for ya yeah, yeah
+    C           Bb                  C
+Oh, oh, I would go through all this pain,
+       F               A           Dm
+Take a bullet straight through my brain!
+ C               Bb
+Yes, I would die for ya, baby,
+ A N.C.
+   But you won't do the same.
+
+[Bridge]
+ Gm
+  If my body was on fire,
+Dm
+  Ooh, you'd watch me burn down in flames.
+Gm
+  You said you loved me, you're a liar,
+            A
+'cause you never, ever, ever did, baby!
+
+Dm  Dm  Bb      A N.C.
+           But, darling
+
+[Chorus]
+                      Dm         Bb    F
+I'd still catch a grenade for ya yeah, yeah
+         C         Dm           Bb    F
+Throw my hand on a blade for ya yeah, yeah
+            C            Dm         Bb    F
+I'd jump in front of a train for ya yeah, yeah
+             C       Dm         Bb    F
+You know I'd do anything for ya yeah, yeah
+    C           Bb                  C
+Oh, oh, I would go through all this pain,
+F               A                   Dm
+  Take a bullet straight through my brain!
+C               Bb
+Yes, I would die for ya, baby,
+A N.C.
+   But you won't do the same.
+
+[Outro]
+Dm  Dm
+       No, you won't do the same
+Am  Am
+       You wouldn't do the same
+Dm  Dm
+  Ooh, you'd never do the same
+Am  Am
+   No no no no
 
 ## It's My Life - Bon Jovi
 
+It's My Life - Bon Jovi
+
+Tuning: E A D G B E Capo: No capo
+
 [Intro]
-Em  C  D   x2
+| C5    | Ab5 G5 |
+| C5    | Ab5 G5 |
 
 [Verse 1]
-Em                                       Em  C  D
-This ain't a song for the broken-hearted
-Em                               Em  C  D
-No silent prayer for faith departed
-Em                      C
+ C5           N.C.                       C5   Ab5 G5
+This ain't a song for the broken hearted
+  C5                C5            C5   Ab5 G5
+A silent prayer for faith departed
+ C5                      C5
 I ain't gonna be just a face in the crowd
-G
-You're gonna hear my voice
-D
-When I shout it out loud
+             F5                   F5                F5
+You're gonna hear my voice when I shout it out loud
 
 [Chorus]
-Em
-It's my life
-C
-It's now or never
-G             D
-I ain't gonna live forever
-Em           C               D
-I just wanna live while I'm alive
-Em
-(It's my life)
-C            G
+        C5         Ab5
+It's my life, it's now or never
+ Eb5              Bb/D
+   I ain't gonna live forever
+ C5              Ab5             Bb5
+   I just wanna live while I'm alive
+ Bb5 Bdim    C5
+    It's my life
+                    Ab5
 My heart is like an open highway
-D             Em
-Like Frankie said I did it my way
-Em           C               D
-I just wanna live while I'm alive
-Em
-It's my life
+ Eb5                    Bb/D
+   Like Frankie said I did it my way
+ C5              Ab5             Bb5
+   I just wanna live while I'm alive
+ Bb5  Bdim C5
+It's  my  life
 
-[Interlude]
-Em  C  D   x2
+[Link]
+|( C5 )   | Ab5 G5 |
+| C5    | Ab5 G5 |
 
 [Verse 2]
-Em                                          Em  C  D
-This is for the ones who stood their ground
-Em                                   Em  C  D
-For Tommy and Gina who never backed down
-Em                            C
-Tomorrow's getting harder make no mistake
-G
-Luck ain't even lucky
-D
-Got to make your own breaks
+ C5                   C5                C5   Ab5 G5
+This is for ones who stood their ground
+    C5                  C5               C5   Ab5 G5
+for Tommy and Gina, who never backed down
+  C5                            C5
+Tomorrow's getting harder, make no mistake
+  F5                          F5                  F5
+Luck ain't even lucky, got to make your own breaks
 
 [Chorus]
-Em
-It's my life
-C
-It's now or never
-G             D
-I ain't gonna live forever
-Em           C               D
-I just wanna live while I'm alive
-Em
-(It's my life)
-C            G
+        C5            Ab5
+It's my life and it's now or never
+ Eb5              Bb/D
+   I ain't gonna live forever
+ C5              Ab5             Bb5
+   I just wanna live while I'm alive
+ Bb5 Bdim    C5
+    It's my life
+                    Ab5
 My heart is like an open highway
-D             Em
-Like Frankie said I did it my way
-Em           C               D
-I just wanna live while I'm alive
-Em
-It's my life
+ Eb5                    Bb/D
+   Like Frankie said I did it my way
+ C5              Ab5             Bb5
+   I just wanna live while I'm alive
+ Bb5  Bdim Ab5
+It's  my  life
 
-[Outro]
-Em  C  D
-It's my life
+[Solo]
+|( Ab5 ) | Ab5  | Bb5  | Bb5  |
+| C5   | C5   | F5   | F5   |
+
+[Bridge]
+    C5
+You better stand tall when they're calling you out
+                                              C5
+Don't bend, don't break, baby don't back down
+
+[Chorus]
+        C5            Ab5
+It's my life and it's now or never
+ Eb5              Bb/D
+   I ain't gonna live forever
+ C5              Ab5             Bb5
+   I just wanna live while I'm alive
+ Bb5 Bdim    C5
+    It's my life
+                    Ab5
+My heart is like an open highway
+ Eb5                    Bb/D
+   Like Frankie said I did it my way
+ C5              Ab5             Bb5
+   I just wanna live while I'm alive
+ Bb5  Bdim C5
+It's  my  life
+
+             Ab5
+... and it's now or never
+Eb5              Bb/D
+   I ain't gonna live forever
+C5              Ab5             Bb5
+   I just wanna live while I'm alive
+Bb5 Bdim    C5
+    It's my life
+                    Ab5
+My heart is like an open highway
+Eb5                    Bb/D
+   Like Frankie said I did it my way
+C5              Ab5             Bb5
+   I just wanna live while I'm alive
+Bb5  Bdim C5
+It's  my  life
 
 ## You'll Be in My Heart - Phil Collins
 
+You'll Be in My Heart - Phil Collins
+
+Tuning: E A D G B E Key: Eb Capo: 1st fret
+
 [Intro]
-F
+ F
 
-[Verse 1]
-F                        C   F
+[Verse]
+ F                             C    F
 Come stop your cryin' it will be alright
-F              C      F
+ F                  C       F
 Just take my hand, hold it tight
-Bmaj7
+ Bb
 I will protect you from all around you
-Abm7                        C
+ Gm                         C
 I will be here, don't you cry
-
-[Verse 2]
-F                C       F
+ F                    C        F
 For one so small, you seem so strong
-F                          C       F
+ F                              C        F
 My arms will hold you keep you safe and warm
-Bmaj7
+ Bb
 This bond between us, can't be broken
-Abm7                        C    Bb7
+ Gm                         C     A
 I will be here, don't you cry
 
 [Chorus]
-Ebmaj7            Abmaj7      Bb7         Gm7
-You'll be in my heart, yes, you'll be in my heart
-Cm7    Abmaj7          C   Bb7
+ D                G          A          F#m
+You'll be in my heart, Yes, you'll be in my heart
+      Bm          G              C      A
 From this day on, now and forever more
-Ebmaj7           Abmaj7     Bb7            Gm7
+ D                G         A               F#m
 You'll be in my heart, no matter what they say
-Cm7             Abmaj7    C   Bb7
+      Bm              G        C    A
 You'll be here in my heart, always
 
-[Verse 3]
-F                             C   F
+[Verse]
+ F                             C       F
 Why can't they understand the way we feel?
-F                              C       F
+ F                               C       F
 They just don't trust what they can't explain
-Bmaj7
-I know we're different, but deep inside us
-Abm7                        C   Bb7
-We're not that different at all
+ Bb
+I know we're different but deep inside us
+ Gm                            C     A
+ We're not that different at all
 
 [Chorus]
-Ebmaj7            Abmaj7      Bb7         Gm7
-You'll be in my heart, yes, you'll be in my heart
-Cm7    Abmaj7          C   Bb7
+ D                G     A                F#m
+You'll be in my heart, you'll be in my heart
+      Bm          G              C      A
 From this day on, now and forever more
-Ebmaj7           Abmaj7     Bb7            Gm7
+
+[Bridge]
+      Gadd11    G     Gadd9        G
+Don't listen to them, what do they know?
+   C                  Em
+We need each other to have, to hold
+ Bm                     C    A
+They'll see in time. I know
+     Gadd11  G              Gadd9   G
+When destiny calls you, you must be strong
+  C                            Em
+I may not be with you, but you got to hold on
+ Bm                     C
+They'll see in time. I know
+       D           A       E
+We'll show them together
+
+[Chorus]
+       E              A                B               G#m
+Cause You'll be in my heart,Believe me, you'll be in my heart
+      C#m         A               D   B
+From this day on, now and forever more
+ E                 A       B                G#m
 You'll be in my heart, no matter what they say
-Cm7             Abmaj7    C   Bb7
+      C#m             A       D   B
 You'll be here in my heart, always
+
+[Ending]
+ A                E
+Always, I'll be with you
+         A
+I'll be there for you always
+            E
+Always and always
+          A
+Just look over your shoulder
+          E
+Just look over your shoulder
+          A
+Just look over your shoulder
+                    E
+And I'll be there always
 
 ## A Whole New World - Peabo Bryson
 
@@ -12885,108 +14395,202 @@ Your dre-ams co-me tru-e.
 
 ## Beauty and the Beast - Celine Dion & Peabo Bryson
 
-[Intro]
-[F]  [Bb]  [F]  [Bb]
+Beauty and the Beast - Celine Dion & Peabo Bryson
+
+Tuning: E A D G B E Key: G Capo: 3rd fret
 
 [Verse 1]
-[F]Tale as old as [Bb]time
-[F]True as it can [Bb]be
-[F]Barely even [Am]friends
-[Bb]Then somebody bends
-[C]Unexpectedly
+ F              Bb
+Tale as old as time
+ F              Bb
+True as it can be
+ F                 Am
+Barely even friends
+               Bb
+Then somebody bends
+           C
+Unexpectedly
 
 [Verse 2]
-[D]Just a little [G]change
-[D]Small to say the [Am]least
-[D]Both a little [G]scared
-[Em]Neither one prepared
-[A]Beauty and the [D]beast
+ D                  G
+Just a little change
+ D                A
+Small to say the least
+                  G
+Both a little scared
+                   Em
+Neither one prepared
+ A                         D
+Beauty and the Beast
 
 [Bridge]
-[F#m]Ever just the [G]same
-[F#m]Ever a sur[G]prise
-[F#m]Ever as be[Bm]fore and ever just as sure
-[C]As the sun will rise
+               F#m    G
+Ever just the same
+            F#m       G
+Ever a surprise
+           F#m
+Ever as before
+              Bm
+Ever just as sure
+                  C      A
+As the sun will rise
+
+[Instrumental]
+ D G/D D G/D
+ Bm F#m G A
+
+[Bridge]
+               F#m    G
+Ever just the same
+            F#m       G
+Ever a surprise
+           F#m
+Ever as before
+              Bm
+Ever just as sure
+                  C      A
+As the sun will rise
 
 [Verse 3]
-[G]Tale as old as [C]time
-[G]Tune as old as [C]song
-[G]Bittersweet and strange
-[Baug]Finding you can [Em]change
-[C]Learning you were [D]wrong
+ G                     C
+Tale as old as time
+ G                     C
+Tune as old as song
+                G
+Bittersweet and strange
+ B                          Em
+Finding you can change
+     C             D
+Learning you were wrong
 
 [Verse 4]
-[E]Certain as the [A]sun
-[E]Rising in the east
-[E]Tale as old as [A]time
-[F#m]Song as old as rhyme
-[B]Beauty and the [E]beast
-
-[Outro]
-[E]  [A]  [F#m]  [B]  [E]
+ E                A
+Certain as the sun (certain as the sun)
+ E                   Bm7 E7
+Rising in the east
+                        A
+Tale as old as time
+                   F#m
+Song as old as rhyme
+ B                       E
+Beauty and the Beast
+                   A
+Tale as old as time
+                   F#m
+Song as old as rhyme
+ B                       E
+Beauty and the Beast
 
 ## Reflection - Christina Aguilera
 
-[Intro]
-[E]  [C#m]  [A]  [A]
+Reflection - Christina Aguilera
+
+Tuning: E A D G B E Capo: No capo
 
 [Verse 1]
-[E]Look at me
-[C#m]You may think you see
-[F#m]Who I really am
-[B]But you'll never know me
-[E]Every day
-[C#m] [F#m]It's as if I play a part
-[G]Now I see
-[Em]If I wear a mask
-[F]I can fool the world
-[C] [Cm] [G]But I cannot fool my heart
+ F
+Look at me
+    Dm7
+You may think you see
+   Gm
+Who I really am
+                  F/C C7
+But you'll never know me
+ F
+Every day
+     Dm7             Eb7
+It's as if I play a part
+ Ab
+Now I see
+    Fm
+If I wear a mask
+      Bbm7
+I can fool the world
+ Dbm6/9                Ab
+But I cannot fool my heart
 
 [Chorus]
-[G]Who is that girl I [Em]see
-[D] [C] [Cm]Staring straight back at me?
-[G] [D] [Em] [C]When will my reflection show
-[Cm] [G] [C]Who I am inside?
+ Ab          Fm7
+Who is that girl I see
+ Eb/Db     Db     Dbm6/9
+Staring straight back at me
+ Ab   Eb/G  Fm7 Ab/Eb   Dbmaj7  Db6
+When will  my       reflection show
+ Dbm6/9      Ab
+Who I am inside
 
 [Verse 2]
-[E]I am now
-[C#m]In a world where I
-[D]Have to hide my heart
-[B]And what I believe in
-[G]But somehow
-[Em]I will show the world
-[Am]What's inside my heart
-[Cm] [G]And be loved for who I am
+ F
+I am now
+     Dm7
+In a world where I
+        Gm7
+Have to hide my heart
+             C7
+And what I believe in
+ Ab
+But somehow
+        Fm
+I will show the world
+         Bbm7
+What's inside my heart
+ Dbm6/9                 Ab
+And be loved for who I am
 
 [Chorus]
-[G]Who is that girl I [Em]see
-[D] [C] [Cm]Staring straight back at me?
-[G] [D] [Em] [C]Why is my reflection
-[F] [D]Someone I don't know?
-[G] [Em]Must I pretend that I'm
-[D] [C]Someone else for all time?
-[G] [D] [Em] [C]When will my reflection show
-[Cm]Who I am inside?
+ Ab          Fm7
+Who is that girl I see
+ Eb/Db     Db     Dbm6/9
+Staring straight back at me
+ Ab   Eb/G  Fm7 Ab/Eb   Dbmaj7
+When will  my       reflection
+ Db6     Gb       Eb
+Someone I don't know
+
+ Ab        Fm7
+Must I pretend that I'm
+ Eb/Db   Db
+Someone else
+ Dbm6/9
+For all time
+ Ab   Eb/G  Fm7 Ab/Eb   Dbmaj7  Db6
+When will  my       reflection show
+ Dbm6/9      Db
+Who I am inside
 
 [Bridge]
-[C] [Bm]There's a heart that must be
-[Am] [D]Free to fly
-[Em] [Bm]That burns with a need to know
-[Am] [Cm]The reason why
+          Fm7                Bbm7    Eb7sus
+There's a heart that must be free to fly
+     Fm7          Cm7              Bbm7   Dbm6/9
+That burns with a need to know the reason why
 
 [Chorus]
-[G] [Em]Why must we all conceal
-[D] [C]What we think,
-[Cm]and how we feel?
-[G] [D] [Em] [C]Must there be a secret me
-[F] [D]I'm forced to hide
-[G] [Em]I won't pretend that I'm
-[D] [C] [Cm]Someone else for all time
-[G] [D] [Em] [C]When will my reflection show
-[Cm] [G]Who I am inside
+ Ab          Fm7
+Why must we all conceal
+ Eb/Db    Db
+What we think
+ Dbm6/9
+How we feel
+ Ab    Eb/G  Fm7 Ab/Eb   Dbmaj7  Db6
+Must there  be   a      secret  me
+     Gb        Eb
+I'm forced to hide
+ Ab       Fm7
+I won't pretend that I'm
+ Eb/D    Db
+Someone else
+ Dbm6/9
+For all time
 
-[Outro]
-[G]  [D]  [Em]  [C]  [C7]  [G]  [D]  [Em]  [C]  [Cm]  [G]
+ Ab   Eb/G  Fm7 Ab/Eb   Dbmaj7  Db6
+When will  my       reflection show
+ Dbm6/9      Ab
+Who I am inside
+
+ Ab   Eb/G  Fm7 Ab/Eb   Dbmaj7  Db6
+When will  my       reflection show
+ Dbm6/9      Ab
+Who I am inside
 
 ## Remember Me - Miguel / Benjamin Bratt
 
