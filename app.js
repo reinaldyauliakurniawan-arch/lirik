@@ -53,7 +53,7 @@
     tpUp: document.getElementById('transpose-up')
   };
 
-  var SEED_VERSION = 9;
+  var SEED_VERSION = 10;
   var PER_PAGE = 20;
 
   /* Gulir: satu level = 7 px/s, 20 level (0-140 px/s). Nilai yang disimpan tetap
@@ -128,7 +128,7 @@
           title: song.title || '',
           artist: song.artist || '',
           text: song.text,
-          video: (current && current.video) || '',
+          video: song.video || (current && current.video) || '',
           semitones: (current && typeof current.semitones === 'number') ? current.semitones : 0,
           createdAt: (current && current.createdAt) || now,
           updatedAt: now - index
@@ -139,7 +139,7 @@
           title: song.title || '',
           artist: song.artist || '',
           text: song.text,
-          video: '',
+          video: song.video || '',
           semitones: 0,
           createdAt: now,
           updatedAt: now - index
@@ -184,7 +184,7 @@
           title: song.title || '',
           artist: song.artist || '',
           text: song.text || '',
-          video: '',
+          video: song.video || '',
           semitones: 0,
           createdAt: now,
           updatedAt: now - index
