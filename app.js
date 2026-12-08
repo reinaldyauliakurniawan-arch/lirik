@@ -37,6 +37,10 @@
     navCount: document.getElementById('nav-count'),
     title: document.getElementById('title'),
     artist: document.getElementById('artist'),
+    video: document.getElementById('video-url'),
+    songBody: document.getElementById('song-body'),
+    videoPanel: document.getElementById('video-panel'),
+    videoFrame: document.getElementById('video-frame'),
     reader: document.getElementById('reader'),
     editor: document.getElementById('editor'),
     deleteSong: document.getElementById('delete-song'),
@@ -124,6 +128,7 @@
           title: song.title || '',
           artist: song.artist || '',
           text: song.text,
+          video: (current && current.video) || '',
           semitones: (current && typeof current.semitones === 'number') ? current.semitones : 0,
           createdAt: (current && current.createdAt) || now,
           updatedAt: now - index
@@ -134,6 +139,7 @@
           title: song.title || '',
           artist: song.artist || '',
           text: song.text,
+          video: '',
           semitones: 0,
           createdAt: now,
           updatedAt: now - index
@@ -173,16 +179,17 @@
     var seeded = bundled.length ? bundled : [];
     var now = Date.now();
     store.songs = seeded.map(function (song, index) {
-      return {
-        id: song.id,
-        title: song.title || '',
-        artist: song.artist || '',
-        text: song.text || '',
-        semitones: 0,
-        createdAt: now,
-        updatedAt: now - index
-      };
-    });
+              return {
+          id: song.id,
+          title: song.title || '',
+          artist: song.artist || '',
+          text: song.text || '',
+          video: '',
+          semitones: 0,
+          createdAt: now,
+          updatedAt: now - index
+        };
+      });
     store.seedVersion = SEED_VERSION;
     saveNow();
   }
@@ -228,6 +235,59 @@
 
   function currentSong() {
     return ui.songId ? findSong(ui.songId) : null;
+  }
+
+  function youtubeId(value) {
+    var raw = String(value == null ? '' : value).trim();
+    if (!raw) return '';
+    if (/^[A-Za-z0-9_-]{11}$/.test(raw)) return raw;
+    var match = raw.match(/(?:youtube\.com\/(?:watch\?(?:[^#]*&)?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+    return match ? match[1] : '';
+  }
+
+  function renderVideo() {
+    var song = currentSong();
+    var id = song ? youtubeId(song.video) : '';
+    var body = refs.songBody;
+    var panel = refs.videoPanel;
+    var frame = refs.videoFrame;
+    if (!body || !panel || !frame) return;
+
+    if (id) {
+      panel.hidden = false;
+      body.classList.add('has-video');
+      if (frame.dataset.id !== id) {
+        frame.innerHTML = '';
+        var iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + id +
+          '?enablejsapi=1&origin=' + encodeURIComponent(window.location.origin || '') +
+          '&rel=0&modestbranding=1';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        iframe.title = 'Video YouTube';
+        frame.appendChild(iframe);
+        frame.dataset.id = id;
+      }
+    } else {
+      panel.hidden = true;
+      body.classList.remove('has-video');
+      frame.innerHTML = '';
+      delete frame.dataset.id;
+    }
+  }
+
+  function videoCommand(command) {
+    var frame = refs.videoFrame;
+    if (!frame) return;
+    var iframe = frame.querySelector('iframe');
+    if (!iframe || !iframe.contentWindow) return;
+    try {
+      iframe.contentWindow.postMessage(
+        JSON.stringify({ event: 'command', func: command, args: '' }),
+        '*'
+      );
+    } catch (err) { /* ignore */ }
   }
 
   function snippet(text) {
@@ -821,6 +881,7 @@
       title: '',
       artist: '',
       text: '',
+      video: '',
       semitones: 0,
       createdAt: Date.now(),
       updatedAt: Date.now()
@@ -850,9 +911,11 @@
 
     refs.title.value = song.title || '';
     refs.artist.value = song.artist || '';
+    refs.video.value = song.video || '';
     refs.editor.value = song.text || '';
     syncTranspose();
     renderSongNav();
+    renderVideo();
 
     showView('song');
     setMode(ui.mode, { animate: false, focus: ui.mode === 'edit' });
@@ -923,9 +986,11 @@
 
     if (next) {
       document.body.classList.add('is-scrolling');
+      videoCommand('playVideo');
       rafId = requestAnimationFrame(tick);
     } else {
       document.body.classList.remove('is-scrolling');
+      videoCommand('pauseVideo');
     }
   }
 
@@ -1069,6 +1134,15 @@
     if (!song) return;
     song.artist = refs.artist.value;
     song.updatedAt = Date.now();
+    persist();
+  });
+
+  refs.video.addEventListener('input', function () {
+    var song = currentSong();
+    if (!song) return;
+    song.video = refs.video.value;
+    song.updatedAt = Date.now();
+    renderVideo();
     persist();
   });
 

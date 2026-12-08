@@ -79,10 +79,19 @@
              autocomplete="off" spellcheck="false">
       <input id="artist" class="song-artist" placeholder="Penyanyi (opsional)" aria-label="Penyanyi"
              autocomplete="off" spellcheck="false">
-      <div id="reader" class="reader" role="tabpanel" aria-labelledby="tab-read" tabindex="0"></div>
-      <textarea id="editor" class="editor" aria-labelledby="tab-edit" spellcheck="false"
-                placeholder="Tempel lirik dan akor di sini…" hidden></textarea>
-      <button id="delete-song" class="delete-btn" hidden>Hapus lagu</button>
+      <input id="video-url" class="song-video-url" placeholder="URL video YouTube (opsional)"
+             aria-label="URL video YouTube" autocomplete="off" spellcheck="false">
+      <div class="song-body" id="song-body">
+        <div class="song-lyrics">
+          <div id="reader" class="reader" role="tabpanel" aria-labelledby="tab-read" tabindex="0"></div>
+          <textarea id="editor" class="editor" aria-labelledby="tab-edit" spellcheck="false"
+                    placeholder="Tempel lirik dan akor di sini…" hidden></textarea>
+          <button id="delete-song" class="delete-btn" hidden>Hapus lagu</button>
+        </div>
+        <aside class="song-video" id="video-panel" hidden>
+          <div class="video-frame" id="video-frame"></div>
+        </aside>
+      </div>
     </section>
   </main>
 
