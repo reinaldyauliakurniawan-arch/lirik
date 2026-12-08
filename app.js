@@ -41,6 +41,8 @@
     songBody: document.getElementById('song-body'),
     videoPanel: document.getElementById('video-panel'),
     videoFrame: document.getElementById('video-frame'),
+    videoMinimize: document.getElementById('video-minimize'),
+    videoPill: document.getElementById('video-pill'),
     reader: document.getElementById('reader'),
     editor: document.getElementById('editor'),
     deleteSong: document.getElementById('delete-song'),
@@ -68,7 +70,8 @@
     songs: [],
     settings: { speed: SPEED_DEFAULT * SPEED_STEP, theme: null, chordless: false }
   };
-  var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '', page: 1, reharmKey: null };
+  var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '', page: 1, reharmKey: null, videoMinimized: false };
+try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; } catch (e) {}
 
   var playing = false;
   var rafId = 0;
@@ -254,8 +257,15 @@
     if (!body || !panel || !frame) return;
 
     if (id) {
-      panel.hidden = false;
-      body.classList.add('has-video');
+      if (ui.videoMinimized) {
+        body.classList.remove('has-video');
+        panel.hidden = true;
+        if (refs.videoPill) refs.videoPill.hidden = false;
+      } else {
+        body.classList.add('has-video');
+        panel.hidden = false;
+        if (refs.videoPill) refs.videoPill.hidden = true;
+      }
       if (frame.dataset.id !== id) {
         frame.innerHTML = '';
         var iframe = document.createElement('iframe');
@@ -274,6 +284,7 @@
       body.classList.remove('has-video');
       frame.innerHTML = '';
       delete frame.dataset.id;
+      if (refs.videoPill) refs.videoPill.hidden = true;
     }
   }
 
@@ -1145,6 +1156,23 @@
     renderVideo();
     persist();
   });
+
+  function setVideoMinimized(next) {
+    ui.videoMinimized = !!next;
+    try { localStorage.setItem('lirik:videoMinimized', ui.videoMinimized ? '1' : '0'); } catch (e) {}
+    renderVideo();
+  }
+
+  if (refs.videoMinimize) {
+    refs.videoMinimize.addEventListener('click', function () {
+      setVideoMinimized(true);
+    });
+  }
+  if (refs.videoPill) {
+    refs.videoPill.addEventListener('click', function () {
+      setVideoMinimized(false);
+    });
+  }
 
   refs.editor.addEventListener('input', function () {
     var song = currentSong();
