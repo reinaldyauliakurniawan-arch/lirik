@@ -1168,7 +1168,7 @@ body[data-mode="edit"] .dock {
 /* ---------- Video side panel ---------- */
 
 .song-video-url {
-  display: block;
+  display: none;
   width: 100%;
   margin: 6px 0 10px;
   padding: 8px 10px;
@@ -1283,3 +1283,6 @@ body[data-mode="edit"] .dock {
 }
 .video-pill:hover { transform: translateY(-1px); }
 .video-pill:active { transform: scale(0.97); }
+
+
+body[data-mode="edit"] .song-video-url { display: block; }
