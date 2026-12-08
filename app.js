@@ -55,7 +55,7 @@
     tpUp: document.getElementById('transpose-up')
   };
 
-  var SEED_VERSION = 10;
+  var SEED_VERSION = 11;
   var PER_PAGE = 20;
 
   /* Gulir: satu level = 7 px/s, 20 level (0-140 px/s). Nilai yang disimpan tetap
