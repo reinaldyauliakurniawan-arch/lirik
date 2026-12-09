@@ -985,10 +985,11 @@ body[data-chordless="true"] .chord-row { display: none; }
   bottom: calc(18px + env(safe-area-inset-bottom));
   z-index: 30;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 13px;
+  gap: 10px;
   max-width: calc(100vw - 20px);
-  padding: 9px 14px 9px 9px;
+  padding: 12px 10px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--surface-solid) 74%, transparent);
   -webkit-backdrop-filter: blur(26px) saturate(190%);
@@ -1044,8 +1045,10 @@ body[data-mode="edit"] .dock {
 }
 
 .divider {
-  width: 1px;
-  height: 24px;
+  align-self: stretch;
+  width: auto;
+  height: 1px;
+  margin: 0 2px;
   background: var(--stroke-strong);
 }
 
@@ -1097,8 +1100,8 @@ body[data-mode="edit"] .dock {
 
 @media (max-width: 560px) {
   .control-label { display: none; }
-  .dock { gap: 7px; padding-right: 9px; padding-left: 6px; }
-  .divider { height: 20px; }
+  .dock { gap: 7px; padding: 10px 6px; }
+  .divider { align-self: stretch; width: auto; height: 1px; }
   .control { gap: 4px; }
   .transpose-value { min-width: 1.9rem; font-size: 0.88rem; }
   .brand-word { display: none; }
@@ -1118,7 +1121,7 @@ body[data-mode="edit"] .dock {
 
 /* 320-380px: dua grup stepper harus tetap muat dalam satu kapsul. */
 @media (max-width: 380px) {
-  .dock { gap: 2px; padding: 6px 6px 6px 4px; }
+  .dock { gap: 2px; padding: 6px 4px; }
   .control { gap: 3px; }
   .nav-btn { width: 28px; height: 28px; }
   .play-btn { width: 40px; height: 40px; }
