@@ -55,7 +55,7 @@
     tpUp: document.getElementById('transpose-up')
   };
 
-  var SEED_VERSION = 17;
+  var SEED_VERSION = 18;
   var PER_PAGE = 20;
 
   /* Gulir: satu level = 7 px/s, 20 level (0-140 px/s). Nilai yang disimpan tetap
@@ -1002,11 +1002,9 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
 
     if (next) {
       document.body.classList.add('is-scrolling');
-      videoCommand('playVideo');
       rafId = requestAnimationFrame(tick);
     } else {
       document.body.classList.remove('is-scrolling');
-      videoCommand('pauseVideo');
     }
   }
 

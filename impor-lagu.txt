@@ -9911,110 +9911,96 @@ Because I'm free, nothing's worryin' me
 
 ## Everything - Michael Buble
 
-Everything - Alanis Morissette
+Everything - Michael Buble
 
-Tuning: E A D G B E Key: Bb Capo: No capo
+Tuning: E A D G B E Key: D Capo: No capo
 
 [Intro]
- Bb -- Eb --
+ D  E  G  A   x2
 
 [Verse 1]
- Bb
-I can be an asshole
-       Bbaug
-of the grandest kind
- Bb
-I can withhold like
-           Bbaug
-it's going out of style
- Bb                    Bbaug
-I can be the moodiest baby
-and you've never met anyone
- Bb                        Bbaug
-  Who is as negative as I am sometimes
+            D                         E
+You're a falling star, You're the get away car.
+           G           A           D
+You're the line in the sand when I go too far.
+           D                    E
+You're the swimming pool, on an August day.
+               G       A        D
+And You're the perfect thing to say.
+
+[Pre-Chorus]
+         D                    E
+And you play it coy, but it's kinda cute.
+        G                A            D
+Ah, When you smile at me you know exactly what you do.
+     D                             E
+Baby don't pretend, that you don't know it's true.
+      G              A              D
+Cause you can see it when I look at you.
+
+[Chorus]
+             G  A  D                       G   A D
+And in this crazy life, and through these crazy times
+                E    G   A       D
+It's you, it's you, You make me sing.
+             E                  G            A    D
+You're every line, you're every word, you're everything.
 
 [Verse 2]
- Bb
-I am the wisest woman
-       Bbaug
-you've ever met
- Bb
-I am the kindest soul
-                 Bbaug
-with whom you've connected
- Bb
-I have the bravest heart
-            Bbaug
-that you've ever seen
-And you've never met anyone
- Bb
-  Who's as positive
-     Bbaug
-as I am sometimes.
+         D                          E
+You're a carousel, you're a wishing well,
+        G            A        D
+And you light me up, when you ring my bell.
+         D                    E
+You're a mystery, you're from outer space,
+             G            A    D
+You're every minute of my everyday.
+
+[Pre-Chorus]
+      D                      E
+And I can't believe, uh that I'm your man,
+      G               A           D
+And I get to kiss you baby just because I can.
+         D                       E
+Whatever comes our way, ah we'll see it through,
+        G                    A        D
+And you know that's what our love can do.
 
 [Chorus]
-        Bb
-You see everything you
-    Eb
-see every part
-        Bb
-You see all my light and
-    Eb
-you love my dark
-        Bb
-You dig everything of
-      Eb
-which I'm ashamed
-            Bb
-There's not anything to
-          Eb
-which you can't relate
-And you're still here
+            G  A  D                       G   A D
+And in this crazy life, and through these crazy times
+                E    G   A       D
+It's you, it's you, You make me sing.
+             E                  G            A    D
+You're every line, you're every word, you're everything.
 
-[Post Chorus]
-Bb (hold)
+[Solo]
+ D  E  G  A
 
-[Verse 3]
- Bb
-I blame everyone else
-       Bbaug
-not me
- Bb
-I am the smartest woman
-       Bbaug
-you've ever met
- Bb
-I am the kindest soul
-       Bbaug
-you've ever met
- Bb
-I have the bravest heart
-       Bbaug
-you've ever seen
-And you've never met anyone
- Bb
-  Who's as positive as I am
-       Bbaug
-sometimes
+[Bridge]
+  D       E       G   A   D
+So, La, La, La, La, La, La, La
+    D       E       G   A   D
+So, La, La, La, La, La, La, La
 
 [Chorus]
-        Bb
-You see everything you
-    Eb
-see every part
-        Bb
-You see all my light and
-    Eb
-you love my dark
-        Bb
-You dig everything of
-      Eb
-which I'm ashamed
-            Bb
-There's not anything to
-          Eb
-which you can't relate
-And you're still here
+     G  A  D                       G   A D
+And in this crazy life, and through these crazy times
+                E    G   A       D
+It's you, it's you, You make me sing.
+             E                  G            A    D
+You're every line, you're every word, you're everything.
+
+[Post-Chorus]
+You're every song, and I sing along
+'Cause you're my everything
+Yeah, yeah
+
+[Outro]
+So, la, la, la, la, la, la, la
+So, la, la, la, la, la, la-la, la
+La-la, la
+
 
 ## Saving All My Love for You - Whitney Houston
 
