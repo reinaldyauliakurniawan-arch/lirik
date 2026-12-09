@@ -117,24 +117,32 @@
       </button>
     </nav>
 
+    <div class="divider" aria-hidden="true"></div>
+
     <button id="scroll-toggle" class="play-btn" aria-pressed="false" aria-label="Mulai gulir otomatis">
       <svg class="icon icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6c0-1.1 1.2-1.8 2.2-1.2l8.4 6.4c.8.6.8 1.8 0 2.4l-8.4 6.4C9.2 20.2 8 19.5 8 18.4V5.6Z"/></svg>
       <svg class="icon icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="5" width="3.6" height="14" rx="1.6"/><rect x="13.4" y="5" width="3.6" height="14" rx="1.6"/></svg>
     </button>
 
+    <div class="divider" aria-hidden="true"></div>
+
     <div class="control speed" role="group" aria-label="Kecepatan gulir">
       <span class="control-label" aria-hidden="true">Gulir</span>
-      <button id="speed-down" class="step-btn" aria-label="Perlambat gulir" title="Tahan untuk terus melambat" disabled>&minus;</button>
-      <button id="speed-value" class="transpose-value" aria-label="Kecepatan gulir level 5, ketuk untuk reset" title="Ketuk untuk reset">5</button>
-      <button id="speed-up" class="step-btn" aria-label="Percepat gulir" title="Tahan untuk terus mempercepat">+</button>
+      <div class="stepper-vertical">
+        <button id="speed-up" class="step-btn" aria-label="Percepat gulir" title="Tahan untuk terus mempercepat">+</button>
+        <button id="speed-value" class="transpose-value" aria-label="Kecepatan gulir level 5, ketuk untuk reset" title="Ketuk untuk reset">5</button>
+        <button id="speed-down" class="step-btn" aria-label="Perlambat gulir" title="Tahan untuk terus melambat" disabled>&minus;</button>
+      </div>
     </div>
 
     <div class="divider" aria-hidden="true"></div>
 
-    <div class="control transpose">
-      <button id="transpose-down" class="step-btn" aria-label="Turunkan satu semitone">&minus;</button>
-      <button id="transpose-value" class="transpose-value" aria-label="Reset transposisi ke nol" title="Klik untuk reset">0</button>
-      <button id="transpose-up" class="step-btn" aria-label="Naikkan satu semitone">+</button>
+    <div class="control transpose" role="group" aria-label="Transposisi">
+      <div class="stepper-vertical">
+        <button id="transpose-up" class="step-btn" aria-label="Naikkan satu semitone">+</button>
+        <button id="transpose-value" class="transpose-value" aria-label="Reset transposisi ke nol" title="Klik untuk reset">0</button>
+        <button id="transpose-down" class="step-btn" aria-label="Turunkan satu semitone">&minus;</button>
+      </div>
     </div>
   </footer>
 
