@@ -49,6 +49,7 @@
     play: document.getElementById('scroll-toggle'),
     dockHide: document.getElementById('dock-hide'),
     dockRestore: document.getElementById('dock-restore'),
+    dockResize: document.getElementById('dock-resize'),
     spDown: document.getElementById('speed-down'),
     spValue: document.getElementById('speed-value'),
     spUp: document.getElementById('speed-up'),
@@ -1118,6 +1119,175 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
   refs.dockRestore.addEventListener('click', function () {
     delete document.body.dataset.dock;
     try { localStorage.removeItem('lirik:dockHidden'); } catch (e) {}
+  });
+
+  /* ---------- Draggable + resizable dock ---------- */
+
+  var dock = document.querySelector('.dock');
+  var DOCK_POS_KEY = 'lirik:dockPos';
+  var DOCK_SCALE_KEY = 'lirik:dockScale';
+
+  function clamp(v, min, max) { return Math.max(min, Math.min(max, v)); }
+
+  function applyScale(s) {
+    s = clamp(s, 0.6, 1.6);
+    dock.style.setProperty('--dock-scale', s);
+    try { localStorage.setItem(DOCK_SCALE_KEY, String(s)); } catch (e) {}
+  }
+
+  // Restore persisted position/scale.
+  (function restoreDockGeom() {
+    try {
+      var pos = localStorage.getItem(DOCK_POS_KEY);
+      if (pos) {
+        var p = pos.split(',');
+        var x = parseFloat(p[0]), y = parseFloat(p[1]);
+        if (isFinite(x) && isFinite(y)) {
+          dock.style.right = 'auto';
+          dock.style.bottom = 'auto';
+          dock.style.left = x + 'px';
+          dock.style.top = y + 'px';
+        }
+      }
+      var sc = localStorage.getItem(DOCK_SCALE_KEY);
+      if (sc) {
+        var s = parseFloat(sc);
+        if (isFinite(s)) applyScaleNoPersist(s);
+      }
+    } catch (e) {}
+  })();
+
+  function applyScaleNoPersist(s) {
+    s = clamp(s, 0.6, 1.6);
+    dock.style.setProperty('--dock-scale', s);
+  }
+
+  // --- Drag ---
+  var dragging = false, dragMoved = false;
+  var dragStartX = 0, dragStartY = 0, dragStartLeft = 0, dragStartTop = 0;
+
+  function pointerPos(e) {
+    if (e.touches && e.touches.length) return { x: e.touches[0].clientX, y: e.touches[0].clientY };
+    return { x: e.clientX, y: e.clientY };
+  }
+
+  function isInteractive(target) {
+    return !!(target && target.closest && target.closest('button, a, input, textarea, select, [role="button"]'));
+  }
+
+  function onDragStart(e) {
+    if (isInteractive(e.target)) return;
+    if (e.target === refs.dockResize) return;
+    var p = pointerPos(e);
+    var rect = dock.getBoundingClientRect();
+    dragging = true;
+    dragMoved = false;
+    dragStartX = p.x;
+    dragStartY = p.y;
+    dragStartLeft = parseFloat(dock.style.left) || rect.left;
+    dragStartTop = parseFloat(dock.style.top) || rect.top;
+    dock.style.cursor = 'grabbing';
+    e.preventDefault();
+  }
+
+  function onDragMove(e) {
+    if (!dragging) return;
+    // Convert from CSS right/bottom to left/top on first real move.
+    if (dock.style.right !== 'auto') {
+      var r0 = dock.getBoundingClientRect();
+      dock.style.left = r0.left + 'px';
+      dock.style.top = r0.top + 'px';
+      dock.style.right = 'auto';
+      dock.style.bottom = 'auto';
+      dragStartLeft = r0.left;
+      dragStartTop = r0.top;
+    }
+    var p = pointerPos(e);
+    var dx = p.x - dragStartX;
+    var dy = p.y - dragStartY;
+    if (Math.abs(dx) > 4 || Math.abs(dy) > 4) dragMoved = true;
+    var rect = dock.getBoundingClientRect();
+    var w = rect.width, h = rect.height;
+    var nx = clamp(dragStartLeft + dx, 0, window.innerWidth - w);
+    var ny = clamp(dragStartTop + dy, 0, window.innerHeight - h);
+    dock.style.left = nx + 'px';
+    dock.style.top = ny + 'px';
+  }
+
+  function onDragEnd() {
+    if (!dragging) return;
+    dragging = false;
+    dock.style.cursor = '';
+    if (dragMoved) {
+      try { localStorage.setItem(DOCK_POS_KEY, (parseFloat(dock.style.left)) + ',' + (parseFloat(dock.style.top))); } catch (e) {}
+    }
+  }
+
+  dock.addEventListener('mousedown', onDragStart);
+  dock.addEventListener('touchstart', onDragStart, { passive: false });
+  window.addEventListener('mousemove', onDragMove);
+  window.addEventListener('touchmove', onDragMove, { passive: false });
+  window.addEventListener('mouseup', onDragEnd);
+  window.addEventListener('touchend', onDragEnd);
+
+  // Prevent click-through after a drag.
+  dock.addEventListener('click', function (e) {
+    if (dragMoved) { e.stopPropagation(); e.preventDefault(); dragMoved = false; }
+  }, true);
+
+  // --- Resize ---
+  var resizing = false;
+  var resizeStartX = 0, resizeStartY = 0, resizeStartScale = 1;
+
+  function onResizeStart(e) {
+    e.stopPropagation();
+    e.preventDefault();
+    var p = pointerPos(e);
+    resizing = true;
+    resizeStartX = p.x;
+    resizeStartY = p.y;
+    var sc = parseFloat(localStorage.getItem(DOCK_SCALE_KEY));
+    resizeStartScale = isFinite(sc) ? sc : 1;
+    // read current transform scale
+    var v = dock.style.getPropertyValue('--dock-scale');
+    if (v) resizeStartScale = parseFloat(v);
+    if (!isFinite(resizeStartScale)) resizeStartScale = 1;
+  }
+
+  function onResizeMove(e) {
+    if (!resizing) return;
+    var p = pointerPos(e);
+    var dx = p.x - resizeStartX;
+    var dy = p.y - resizeStartY;
+    var delta = (dx + dy) / 2;
+    var newScale = resizeStartScale + delta / 120;
+    applyScale(newScale);
+  }
+
+  function onResizeEnd() { resizing = false; }
+
+  refs.dockResize.addEventListener('mousedown', onResizeStart);
+  refs.dockResize.addEventListener('touchstart', onResizeStart, { passive: false });
+  window.addEventListener('mousemove', onResizeMove);
+  window.addEventListener('touchmove', onResizeMove, { passive: false });
+  window.addEventListener('mouseup', onResizeEnd);
+  window.addEventListener('touchend', onResizeEnd);
+
+  // Double-click dock background to reset position + scale.
+  dock.addEventListener('dblclick', function (e) {
+    if (isInteractive(e.target)) return;
+    try {
+      localStorage.removeItem(DOCK_POS_KEY);
+      localStorage.removeItem(DOCK_SCALE_KEY);
+    } catch (er) {}
+    dock.style.left = '';
+    dock.style.top = '';
+    dock.style.right = '';
+    dock.style.bottom = '';
+    dock.style.removeProperty('--dock-scale');
+    // restore CSS defaults
+    dock.style.right = 'calc(18px + env(safe-area-inset-right, 0px))';
+    dock.style.bottom = 'calc(18px + env(safe-area-inset-bottom))';
   });
 
   refs.navRandom.addEventListener('click', function () {
