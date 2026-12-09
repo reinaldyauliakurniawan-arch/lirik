@@ -990,7 +990,7 @@ body[data-chordless="true"] .chord-row { display: none; }
   gap: 10px;
   max-width: calc(100vw - 20px);
   padding: 12px 10px;
-  border-radius: 999px;
+  border-radius: 22px;
   background: color-mix(in srgb, var(--surface-solid) 74%, transparent);
   -webkit-backdrop-filter: blur(26px) saturate(190%);
   backdrop-filter: blur(26px) saturate(190%);
