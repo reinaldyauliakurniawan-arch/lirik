@@ -47,6 +47,8 @@
     editor: document.getElementById('editor'),
     deleteSong: document.getElementById('delete-song'),
     play: document.getElementById('scroll-toggle'),
+    dockHide: document.getElementById('dock-hide'),
+    dockRestore: document.getElementById('dock-restore'),
     spDown: document.getElementById('speed-down'),
     spValue: document.getElementById('speed-value'),
     spUp: document.getElementById('speed-up'),
@@ -1109,6 +1111,15 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
 
   refs.theme.addEventListener('click', toggleTheme);
 
+  refs.dockHide.addEventListener('click', function () {
+    document.body.dataset.dock = 'hidden';
+    try { localStorage.setItem('lirik:dockHidden', '1'); } catch (e) {}
+  });
+  refs.dockRestore.addEventListener('click', function () {
+    delete document.body.dataset.dock;
+    try { localStorage.removeItem('lirik:dockHidden'); } catch (e) {}
+  });
+
   refs.navRandom.addEventListener('click', function () {
     var order = navOrder();
     var song = currentSong();
@@ -1287,6 +1298,7 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
   /* ---------- init ---------- */
 
   loadStore();
+  try { if (localStorage.getItem('lirik:dockHidden') === '1') document.body.dataset.dock = 'hidden'; } catch (e) {}
   applyTheme();
   setSpeed(store.settings.speed);
   setChordless(store.settings.chordless);

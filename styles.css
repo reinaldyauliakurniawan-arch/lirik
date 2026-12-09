@@ -864,6 +864,47 @@ body[data-chordless="true"] .chord-row { display: none; }
 /* Hide the divider that follows a hidden nav so no empty gap remains. */
 .dock-nav[hidden] + .divider { display: none; }
 
+/* Hide / restore the dock (mainly useful on small screens). */
+.dock-hide-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ink) 6%, transparent);
+  color: var(--ink-soft);
+  cursor: pointer;
+  flex: none;
+  transition: background 160ms var(--ease), color 160ms var(--ease), transform 120ms ease-out;
+}
+.dock-hide-btn:hover { background: color-mix(in srgb, var(--ink) 10%, transparent); color: var(--ink); }
+.dock-hide-btn:active { transform: scale(0.92); }
+.dock-hide-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.dock-restore {
+  position: fixed;
+  right: calc(18px + env(safe-area-inset-right, 0px));
+  bottom: calc(18px + env(safe-area-inset-bottom));
+  z-index: 30;
+  display: none;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--surface-solid);
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: inset 0 0 0 1px var(--stroke), inset 0 1px 0 var(--edge), var(--shadow);
+  transition: transform 120ms ease-out;
+}
+.dock-restore:active { transform: scale(0.94); }
+.dock-restore:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+body[data-dock="hidden"] .dock { display: none; }
+body[data-dock="hidden"] .dock-restore { display: inline-grid; }
+
 .nav-btn {
   display: inline-grid;
   place-items: center;
