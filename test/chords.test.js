@@ -77,3 +77,28 @@ test('detects chord lines including bracketed ones', () => {
 test('preserves alignment whitespace inside chord lines', () => {
   assert.equal(CH.transpose('C            G', 2), 'D            A');
 });
+
+test('detects chord lines with labels, notes and loose repeat marks', () => {
+  assert.equal(CH.isChordLine('F     C      Bb      (mini-solo 1)'), true);
+  assert.equal(CH.isChordLine('Bbm7 Am7    Gmaj7        D (high range)'), true);
+  assert.equal(CH.isChordLine('Gm      Cm      D7     [ G ]'), true);
+  assert.equal(CH.isChordLine('G     Am    Bm     Am x 2'), true);
+  assert.equal(CH.isChordLine('Intro: Bb'), true);
+  assert.equal(CH.isChordLine('Instrumental: C CM7 F G (2x)'), true);
+  assert.equal(CH.isChordLine('D#--D#7'), true);
+  // chord-shape legends and lyrics stay lyrics
+  assert.equal(CH.isChordLine('A:     x02220'), false);
+  assert.equal(CH.isChordLine('G     3-5-5-4-3-3'), false);
+  assert.equal(CH.isChordLine('Female:'), false);
+  assert.equal(CH.isChordLine("(Ain't nothin' but a heartache)"), false);
+  assert.equal(CH.isChordLine('Tuning: E A D G B E Key: G Capo: No capo'), false);
+});
+
+test('transposes chords joined by dashes', () => {
+  assert.equal(CH.transpose('D#--D#7', 1), 'E--E7');
+});
+
+test('does not treat tuning or key lines as chords', () => {
+  assert.equal(CH.isChordLine('Tuning: E A D G B E'), false);
+  assert.equal(CH.isChordLine('Key: G'), false);
+});

@@ -60,10 +60,17 @@
     return m ? m[1].trim() : token.trim();
   }
 
-  // A chord line contains only chords (bare or bracketed), bar lines and repeat marks.
+  // A chord line contains only chords (bare or bracketed), bar lines and repeat marks,
+  // optionally led by a label ("Intro:") and carrying notes in parentheses ("(mini-solo 1)").
   function isChordLine(line) {
     if (typeof line !== 'string' || !line.trim()) return false;
-    var tokens = line.trim().split(/\s+/);
+    var tokens = line.trim()
+      .replace(/^(?!(?:tuning|key|capo)\s*:)[A-Za-z][A-Za-z -]*:\s+/i, '')
+      .replace(/\([^()]*\s[^()]*\)/g, ' ')
+      .replace(/\[\s+([^\]\s]+)\s+\]/g, '[$1]')
+      .replace(/\bx\s+(\d+)\b/gi, 'x$1')
+      .split(/\s+|-{2,}/)
+      .filter(Boolean);
     var chords = 0;
     for (var i = 0; i < tokens.length; i++) {
       var tok = tokens[i];
@@ -84,9 +91,9 @@
 
   function transposeChordLine(line, shift) {
     return line
-      .split(/(\s+)/)
+      .split(/(\s+|-{2,})/)
       .map(function (part) {
-        if (!part || /^\s+$/.test(part)) return part;
+        if (!part || /^(?:\s+|-{2,})$/.test(part)) return part;
         var bracketed = /^\[/.test(part) && /\]$/.test(part);
         var inner = unwrap(part);
         var out = transposeToken(inner, shift);
