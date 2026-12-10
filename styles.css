@@ -20,8 +20,9 @@
   --stroke-strong: rgba(28, 25, 20, 0.14);
   --ink: #1b1917;
   --ink-soft: #615b53;
-  --accent: #0a6cff;
-  --accent-soft: rgba(10, 108, 255, 0.14);
+  --accent: #8b5e34;
+  --accent-soft: rgba(139, 94, 52, 0.14);
+  --on-accent: #fff;
   --edge: rgba(255, 255, 255, 0.45);
   --shadow: 0 1px 2px rgba(28, 25, 20, 0.05), 0 16px 40px -16px rgba(28, 25, 20, 0.24);
   --ease: cubic-bezier(0.32, 0.72, 0, 1);
@@ -31,8 +32,8 @@
     radial-gradient(70rem 34rem at 94% -8%, rgba(255, 213, 176, 0.45), transparent 60%),
     var(--bg);
   --bg-image-dark:
-    radial-gradient(90rem 40rem at 10% -16%, rgba(58, 86, 140, 0.38), transparent 62%),
-    radial-gradient(70rem 34rem at 94% -6%, rgba(120, 70, 120, 0.26), transparent 60%),
+    radial-gradient(90rem 40rem at 10% -16%, rgba(120, 84, 50, 0.32), transparent 62%),
+    radial-gradient(70rem 34rem at 94% -6%, rgba(90, 62, 48, 0.24), transparent 60%),
     var(--bg);
 }
 
@@ -47,8 +48,9 @@
     --stroke-strong: rgba(255, 255, 255, 0.16);
     --ink: #f4f2ef;
     --ink-soft: #a8a29a;
-    --accent: #6fa8ff;
-    --accent-soft: rgba(111, 168, 255, 0.18);
+    --accent: #d2a679;
+    --accent-soft: rgba(210, 166, 121, 0.18);
+  --on-accent: #0b0c0e;
     --edge: rgba(255, 255, 255, 0.08);
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 20px 44px -18px rgba(0, 0, 0, 0.8);
     --bg-image: var(--bg-image-dark);
@@ -64,8 +66,9 @@
   --stroke-strong: rgba(255, 255, 255, 0.16);
   --ink: #f4f2ef;
   --ink-soft: #a8a29a;
-  --accent: #6fa8ff;
-  --accent-soft: rgba(111, 168, 255, 0.18);
+  --accent: #d2a679;
+  --accent-soft: rgba(210, 166, 121, 0.18);
+  --on-accent: #0b0c0e;
   --edge: rgba(255, 255, 255, 0.08);
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 20px 44px -18px rgba(0, 0, 0, 0.8);
   --bg-image: var(--bg-image-dark);
@@ -180,7 +183,7 @@ body {
   height: 26px;
   border-radius: 9px;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   font-size: 0.9rem;
   box-shadow: 0 2px 8px -2px color-mix(in srgb, var(--accent) 70%, transparent);
 }
@@ -203,6 +206,42 @@ body {
 .icon-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .icon-btn svg { width: 18px; height: 18px; fill: currentColor; }
 .back-btn { margin-right: -2px; }
+
+/* Radio: auto-play random songs. Prev/next appear only while it is on. */
+.radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ink) 7%, transparent);
+  transition: background 200ms var(--ease);
+}
+.radio.is-on { background: color-mix(in srgb, var(--ink) 10%, transparent); }
+.radio-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  transition: transform 120ms ease-out, background 200ms var(--ease), opacity 120ms linear;
+}
+.radio-btn[hidden] { display: none; }
+.radio-btn:hover { background: color-mix(in srgb, var(--ink) 9%, transparent); }
+.radio-btn:active { transform: scale(0.9); }
+.radio-btn:focus-visible { outline: 2px solid var(--ink-soft); outline-offset: 2px; }
+.radio-btn:disabled { opacity: 0.35; cursor: default; }
+.radio-btn svg { width: 15px; height: 15px; fill: currentColor; }
+.radio-main { width: 32px; height: 32px; }
+.radio.is-on .radio-main { background: var(--ink); color: var(--bg); }
+.radio-main .icon-radio-off,
+.radio.is-on .radio-main .icon-radio-on { display: none; }
+.radio.is-on .radio-main .icon-radio-off { display: block; }
 
 .theme-btn .icon { width: 17px; height: 17px; }
 .theme-btn .icon-sun {
@@ -397,7 +436,7 @@ body[data-view="home"] .dock { display: none; }
   border: 0;
   border-radius: 14px;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   cursor: pointer;
   box-shadow: 0 6px 16px -8px color-mix(in srgb, var(--accent) 90%, transparent);
   transition: transform 120ms ease-out, filter 200ms var(--ease);
@@ -518,7 +557,7 @@ body[data-view="home"] .dock { display: none; }
   border: 0;
   border-radius: 999px;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   font: inherit;
   font-size: 0.86rem;
   font-weight: 620;
@@ -568,17 +607,10 @@ body[data-view="home"] .dock { display: none; }
 
 .page-btn.is-current {
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   box-shadow: 0 6px 16px -10px color-mix(in srgb, var(--accent) 90%, transparent);
 }
 .page-btn.is-current:hover { background: var(--accent); filter: brightness(1.04); }
-
-/* The dark palette's accent is a light blue, so white numerals on it would
-   wash out; dark ink reads clearly on the same chip. */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .page-btn.is-current { color: #0b0c0e; }
-}
-:root[data-theme="dark"] .page-btn.is-current { color: #0b0c0e; }
 
 .page-gap {
   display: inline-grid;
@@ -796,7 +828,7 @@ body[data-chordless="true"] .chord-row { display: none; }
   border: 0;
   border-radius: 999px;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   font: inherit;
   font-size: 0.88rem;
   font-weight: 620;
@@ -1034,7 +1066,7 @@ body[data-dock="hidden"] .dock-restore { display: inline-grid; }
   transition: transform 120ms ease-out, filter 200ms var(--ease);
 }
 .sheet-cancel { background: color-mix(in srgb, var(--ink) 8%, transparent); color: var(--ink); }
-.sheet-submit { background: var(--accent); color: #fff; }
+.sheet-submit { background: var(--accent); color: var(--on-accent); }
 .sheet-cancel:active,
 .sheet-submit:active { transform: scale(0.97); }
 .sheet-cancel:focus-visible,
@@ -1087,7 +1119,7 @@ body[data-mode="edit"] .dock {
 
 .play-btn .icon { width: 19px; height: 19px; fill: currentColor; }
 .play-btn .icon-pause { display: none; }
-.play-btn[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.play-btn[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
 .play-btn[aria-pressed="true"] .icon-play { display: none; }
 .play-btn[aria-pressed="true"] .icon-pause { display: block; }
 
@@ -1186,6 +1218,17 @@ body[data-mode="edit"] .dock {
   .bar-right { gap: 8px; }
 
   .nav-btn { width: 30px; height: 30px; }
+
+  /* No room in the header for prev/next: while radio plays it floats below the bar. */
+  .radio.is-on {
+    position: fixed;
+    top: calc(74px + env(safe-area-inset-top, 0px));
+    right: 16px;
+    z-index: 21;
+    background: var(--surface-solid);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--stroke);
+  }
   .dock-nav-count { display: none; }
 
   .pagination { gap: 5px; }
@@ -1397,3 +1440,16 @@ body[data-mode="edit"] .dock {
 
 
 body[data-mode="edit"] .song-video-url { display: block; }
+body[data-mode="edit"] .song-info { display: none; }
+
+.song-info {
+  margin: 2px 0 0;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.9em;
+}
+.song-info[hidden] { display: none; }
+.song-info span { white-space: nowrap; }

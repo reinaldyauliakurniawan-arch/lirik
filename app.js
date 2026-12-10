@@ -43,6 +43,7 @@
     videoFrame: document.getElementById('video-frame'),
     videoMinimize: document.getElementById('video-minimize'),
     videoPill: document.getElementById('video-pill'),
+    songInfo: document.getElementById('song-info'),
     reader: document.getElementById('reader'),
     editor: document.getElementById('editor'),
     deleteSong: document.getElementById('delete-song'),
@@ -79,6 +80,7 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
   /* State tombol "Lagu acak": daftar id lagu yang belum pernah keluar, supaya
      tidak mengulang sampai semua lagu di daftar terlihat sudah pernah keluar. */
   var randomRemaining = null;
+  var radio = { on: false, history: [], pos: -1 };
   var randomOrderKey = null;
 
   var playing = false;
@@ -279,7 +281,11 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
         var iframe = document.createElement('iframe');
         iframe.src = 'https://www.youtube-nocookie.com/embed/' + id +
           '?enablejsapi=1&origin=' + encodeURIComponent(window.location.origin || '') +
-          '&rel=0&modestbranding=1';
+          '&rel=0&modestbranding=1' + (radio.on ? '&autoplay=1' : '');
+        // Ask the player to post state changes back, so radio mode knows when a song ends.
+        iframe.addEventListener('load', function () {
+          try { iframe.contentWindow.postMessage(JSON.stringify({ event: 'listening', id: 'lirik', channel: 'widget' }), '*'); } catch (e) {}
+        });
         iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
         iframe.allowFullscreen = true;
         iframe.referrerPolicy = 'strict-origin-when-cross-origin';
@@ -607,9 +613,36 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
     return bar;
   }
 
+  /* Leading "Title - Artist" / "Title Chords by Artist" and Tuning/Key/Capo lines
+     are song info, not lyrics: show them in the header instead of the reader. */
+  function splitInfo(text, title) {
+    var lines = String(text || '').split('\n');
+    var info = [];
+    var name = String(title || '').trim().toLowerCase();
+    var seen = false;
+    for (var i = 0; i < lines.length; i++) {
+      var t = lines[i].trim();
+      if (!t) continue;
+      if (/^(tuning|key|capo)\s*:/i.test(t)) { info.push(t); seen = true; continue; }
+      if (name && t.toLowerCase().indexOf(name) === 0 && /\s-\s|\bchords\b|\bby\b/i.test(t)) { seen = true; continue; }
+      break;
+    }
+    if (i >= lines.length) return { info: [], rest: text };
+    var parts = info.join(' ').split(/\s*(?=\b(?:Tuning|Key|Capo)\s*:)/i).filter(Boolean);
+    return { info: parts, rest: seen ? lines.slice(i).join('\n') : text };
+  }
+
   function buildReader(animate) {
     var song = currentSong();
-    var source = song ? song.text : '';
+    var split = splitInfo(song ? song.text : '', song && song.title);
+    var source = split.rest;
+    refs.songInfo.textContent = '';
+    split.info.forEach(function (part) {
+      var item = make('span');
+      item.textContent = part;
+      refs.songInfo.appendChild(item);
+    });
+    refs.songInfo.hidden = !split.info.length;
     var transposed = CH.transpose(source, ui.semitones);
     var frag = document.createDocumentFragment();
 
@@ -1309,6 +1342,88 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
     randomRemaining.splice(ri, 1);
     location.hash = '#/song/' + encodeURIComponent(pickId);
   });
+
+  /* ---------- radio: auto-play random songs that have a YouTube video ---------- */
+
+  var radioRefs = {
+    box: document.getElementById('radio'),
+    toggle: document.getElementById('radio-toggle'),
+    prev: document.getElementById('radio-prev'),
+    next: document.getElementById('radio-next')
+  };
+
+  function radioGo(id) {
+    location.hash = '#/song/' + encodeURIComponent(id);
+    if (id !== ui.songId) return;
+    var iframe = refs.videoFrame.querySelector('iframe');
+    if (iframe) delete iframe.dataset.ended;
+    videoCommand('playVideo');
+  }
+
+  function radioRender() {
+    radioRefs.box.classList.toggle('is-on', radio.on);
+    radioRefs.toggle.setAttribute('aria-pressed', String(radio.on));
+    radioRefs.toggle.setAttribute('aria-label', radio.on ? 'Hentikan putar otomatis' : 'Putar lagu otomatis');
+    radioRefs.prev.hidden = radioRefs.next.hidden = !radio.on;
+    radioRefs.prev.disabled = radio.pos <= 0;
+  }
+
+  function radioNext() {
+    if (radio.pos < radio.history.length - 1) return radioGo(radio.history[++radio.pos]);
+    var pool = store.songs.filter(function (s) { return youtubeId(s.video); });
+    if (!pool.length) return;
+    // Avoid repeats until every song with a video has played once.
+    var fresh = pool.filter(function (s) { return radio.history.indexOf(s.id) === -1; });
+    if (!fresh.length) {
+      radio.history = radio.history.slice(-1);
+      fresh = pool.filter(function (s) { return s.id !== radio.history[0]; });
+      if (!fresh.length) fresh = pool;
+    }
+    var pick = fresh[Math.floor(Math.random() * fresh.length)].id;
+    radio.history.push(pick);
+    radio.pos = radio.history.length - 1;
+    radioRender();
+    radioGo(pick);
+  }
+
+  radioRefs.toggle.addEventListener('click', function () {
+    radio.on = !radio.on;
+    if (!radio.on) { videoCommand('pauseVideo'); return radioRender(); }
+    var song = currentSong();
+    if (song && youtubeId(song.video)) {
+      radio.history = [song.id];
+      radio.pos = 0;
+      radioRender();
+      return videoCommand('playVideo');
+    }
+    radio.history = [];
+    radio.pos = -1;
+    radioNext();
+  });
+  radioRefs.next.addEventListener('click', radioNext);
+  radioRefs.prev.addEventListener('click', function () {
+    if (radio.pos <= 0) return;
+    radioGo(radio.history[--radio.pos]);
+    radioRender();
+  });
+
+  window.addEventListener('message', function (event) {
+    if (!radio.on || !/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(event.origin)) return;
+    var iframe = refs.videoFrame && refs.videoFrame.querySelector('iframe');
+    if (!iframe || event.source !== iframe.contentWindow) return;
+    var data;
+    try { data = JSON.parse(event.data); } catch (e) { return; }
+    var state = data.event === 'onStateChange' ? data.info
+      : data.event === 'infoDelivery' && data.info ? data.info.playerState : null;
+    // 0 = ended; onError = video blocked from embedding or removed, so skip it.
+    // The player reports "ended" more than once; advance only on the first.
+    if ((state === 0 || data.event === 'onError') && !iframe.dataset.ended) {
+      iframe.dataset.ended = '1';
+      radioNext();
+    }
+  });
+
+  radioRender();
 
   refs.chordless.addEventListener('click', function () {
     setChordless(!store.settings.chordless);
