@@ -1453,3 +1453,95 @@ body[data-mode="edit"] .song-info { display: none; }
 }
 .song-info[hidden] { display: none; }
 .song-info span { white-space: nowrap; }
+
+/* ---------- Motion: press feedback ----------
+   Feedback lands on pointer-down: the press goes in fast so even a quick tap shows it,
+   then settles back on release with the app's critically damped curve. Each press also
+   tints, so it reads even when the dock is scaled down. */
+:is(.icon-btn, .radio-btn, .new-btn, .ghost-btn, .search-clear, .page-btn, .page-arrow,
+    .nav-btn, .play-btn, .step-btn, .transpose-value, .dock-hide-btn, .dock-restore,
+    .video-pill, .video-minimize, .sheet-cancel, .sheet-submit, .segment, .reharm-key,
+    .reharm-auto, .empty button, .library-empty button, .song-row, .delete-btn) {
+  -webkit-tap-highlight-color: transparent;
+  transition-duration: 280ms;
+  transition-timing-function: var(--ease);
+}
+:is(.icon-btn, .radio-btn, .new-btn, .ghost-btn, .search-clear, .page-btn, .page-arrow,
+    .nav-btn, .play-btn, .step-btn, .transpose-value, .dock-hide-btn, .dock-restore,
+    .video-pill, .video-minimize, .sheet-cancel, .sheet-submit, .segment, .reharm-key,
+    .reharm-auto, .empty button, .library-empty button, .song-row, .delete-btn):active {
+  transition-duration: 60ms;
+  transition-timing-function: ease-out;
+}
+:is(button, a):disabled:active { transform: none; filter: none; }
+
+.segment { transition-property: color, opacity, transform; }
+.segment:active { transform: scale(0.95); }
+.transpose-value { transition-property: opacity, background, transform; }
+.transpose-value:active { opacity: 0.7; transform: scale(0.92); background: color-mix(in srgb, var(--ink) 10%, transparent); }
+.play-btn:active { transform: scale(0.88); filter: brightness(1.25); }
+.play-btn { transition-property: transform, background, filter; }
+.step-btn:active:not(:disabled),
+.nav-btn:active,
+.radio-btn:active:not(:disabled),
+.dock-hide-btn:active { background: color-mix(in srgb, var(--ink) 16%, transparent); }
+.radio.is-on .radio-main:active { filter: brightness(1.2); }
+.radio-btn { transition-property: transform, background, opacity, filter; }
+.icon-btn:active { background: color-mix(in srgb, var(--ink) 16%, transparent); }
+.video-minimize:active { transform: scale(0.88); }
+
+/* ---------- Motion: things that appear and disappear ----------
+   Surfaces materialize (fade + slight scale) instead of popping, and leave the way they came.
+   Browsers without @starting-style simply show and hide them instantly. */
+.dock {
+  transition: opacity 240ms var(--ease), transform 380ms var(--ease),
+              display 240ms allow-discrete;
+}
+.dock.is-resizing { transition: none; } /* resizing tracks the pointer 1:1, no lag */
+body[data-dock="hidden"] .dock {
+  opacity: 0;
+  transform: scale(calc(var(--dock-scale, 1) * 0.94));
+}
+@starting-style {
+  .dock { opacity: 0; transform: scale(calc(var(--dock-scale, 1) * 0.94)); }
+}
+
+.dock-restore { transition: transform 280ms var(--ease), opacity 240ms var(--ease), display 240ms allow-discrete; }
+@starting-style {
+  body[data-dock="hidden"] .dock-restore { opacity: 0; transform: scale(0.6); }
+}
+
+.sheet {
+  transition: opacity 220ms var(--ease), transform 340ms var(--ease),
+              overlay 340ms allow-discrete, display 340ms allow-discrete;
+}
+.sheet:not([open]) { opacity: 0; transform: translateY(14px) scale(0.97); }
+@starting-style {
+  .sheet[open] { opacity: 0; transform: translateY(14px) scale(0.97); }
+}
+.sheet::backdrop {
+  transition: opacity 220ms var(--ease), overlay 340ms allow-discrete, display 340ms allow-discrete;
+}
+.sheet:not([open])::backdrop { opacity: 0; }
+@starting-style {
+  .sheet[open]::backdrop { opacity: 0; }
+}
+
+.song-video {
+  transform-origin: top right;
+  transition: opacity 240ms var(--ease), transform 340ms var(--ease);
+}
+@starting-style {
+  .song-video:not([hidden]) { opacity: 0; transform: scale(0.94); }
+  .video-pill:not([hidden]) { opacity: 0; transform: scale(0.8); }
+  .radio-btn:not([hidden]) { opacity: 0; transform: scale(0.6); }
+  .song-info:not([hidden]) { opacity: 0; }
+}
+.song-info { transition: opacity 240ms var(--ease); }
+
+/* Reduced motion: keep the feedback, drop the movement. Presses tint and dim instead of scaling. */
+@media (prefers-reduced-motion: reduce) {
+  :is(button, a, .song-row):active { transform: none !important; }
+  .dock, body[data-dock="hidden"] .dock { transform: scale(var(--dock-scale, 1)); }
+  .sheet:not([open]) { transform: none; }
+}

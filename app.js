@@ -1277,6 +1277,7 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
     e.preventDefault();
     var p = pointerPos(e);
     resizing = true;
+    dock.classList.add('is-resizing');
     resizeStartX = p.x;
     resizeStartY = p.y;
     var sc = parseFloat(localStorage.getItem(DOCK_SCALE_KEY));
@@ -1297,7 +1298,7 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
     applyScale(newScale);
   }
 
-  function onResizeEnd() { resizing = false; }
+  function onResizeEnd() { resizing = false; dock.classList.remove('is-resizing'); }
 
   refs.dockResize.addEventListener('mousedown', onResizeStart);
   refs.dockResize.addEventListener('touchstart', onResizeStart, { passive: false });
@@ -1570,6 +1571,8 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
 
   window.addEventListener('pagehide', saveNow);
   window.addEventListener('hashchange', route);
+  // iOS Safari only applies :active (press feedback) when a touch listener exists.
+  document.addEventListener('touchstart', function () {}, { passive: true });
 
   if (window.matchMedia) {
     var scheme = window.matchMedia('(prefers-color-scheme: dark)');
