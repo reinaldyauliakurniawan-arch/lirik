@@ -536,7 +536,7 @@ window.LirikSeed = [
     "id": "seed-imagine-john-lennon",
     "title": "Imagine",
     "artist": "John Lennon",
-    "video": "WCc6Q5rFrxE",
+    "video": "YkgkThdzX-8",
     "text": "Imagine - John Lennon\n\nTuning: E A D G B E Key: C Capo: No capo\n\n C  Cmaj7 F  x2\n\n C        Cmaj7      F\n Imagine there's no heaven\n C          Cmaj7  F\n It's easy if you try\n C   Cmaj7  F\n No hell below us\n C         Cmaj7 F\n Above us only  sky\n F       Am      Dm\nImagine all the people\n G             G7\n Living for today,  ah-ha\n\n C        Cmaj7      F\n Imagine there's no countries\n C         Cmaj7   F\n It isn't hard to do\n C           Cmaj7   F\n Nothing to kill or die for\n C         Cmaj7  F\n And no religion too\n F       Am      Dm\nImagine all the people\n G               G7\n Living life in peace , you - oo\n\n F         G         C       E7\n You  may say I'm a dreamer\n F        G            C   E7\n But I'm not the only one\n F           G          C      E7\n I hope someday you'll join us\n F        G          C\n And the world will be as one\n\n C       Cmaj7 F\nImagine no possessions\n C         Cmaj7  F\n I wonder if you can?\n C            Cmaj7    F\n No need for greed or hunger\n C         Cmaj7   F\n A brotherhood of man\n F       Am      Dm\nImagine all the people\n G                G7\n Sharing all the world , you - oo\n\n F         G         C      E7\n You  may say I'm a dreamer\n F        G            C   E7\n But I'm not the only one\n F           G          C      E7\n I hope someday you'll join us\n F        G          C\n And the world will live as one"
   },
   {
