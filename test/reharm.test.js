@@ -11,8 +11,11 @@ test('detects the key of a plain progression', () => {
   assert.equal(RH.reharmonize(['G', 'D', 'Em', 'C', 'G']).keyName, 'G');
 });
 
-test('a minor song falls back to its relative major', () => {
-  assert.equal(RH.reharmonize(['Am', 'F', 'C', 'G', 'Am']).keyName, 'C');
+test('a minor song is named by its minor tonic, analysed on its relative major', () => {
+  const r = RH.reharmonize(['Am', 'F', 'C', 'G', 'Am']);
+  assert.equal(r.keyName, 'Am');
+  assert.equal(r.key, 0);
+  assert.equal(r.minor, true);
 });
 
 test('level 1: triads become seventh chords by function', () => {
@@ -87,4 +90,64 @@ test('level 4: I over the fifth walks up to vi through a passing G#dim7', () => 
   const r = RH.reharmonize(['C', 'Am', 'F', 'C', 'F', 'C', 'Am', 'G', 'C'], { key: 0 });
   assert.deepEqual(added(r, 5), ['G#dim7']);
   assert.deepEqual(added(r, 6), []);
+});
+
+const count = (result) => result.groups.reduce((n, g) => n + g.length, 0);
+const mainOf = (result, i) => result.groups[i].find((x) => x.tag !== 'add').chord;
+
+test('levels 1 and 2 never add chords, so the song keeps its rhythm', () => {
+  const song = ['C', 'Am', 'Dm', 'G', 'C', 'F', 'C', 'Em', 'Am', 'F', 'G', 'C'];
+  for (const level of [1, 2]) assert.equal(count(RH.reharmonize(song, { key: 0, level })), song.length);
+  assert.ok(count(RH.reharmonize(song, { key: 0, level: 3 })) > song.length);
+});
+
+test('level 1 only turns triads into sevenths', () => {
+  const r = RH.reharmonize(['C', 'Am', 'Dm', 'G', 'C'], { key: 0, level: 1 });
+  assert.deepEqual(names(r), ['Cmaj7', 'Am7', 'Dm7', 'G7', 'Cmaj7']);
+});
+
+test('level 2: a diatonic chord falling a fifth to ii, iii or vi becomes its secondary dominant', () => {
+  const r = RH.reharmonize(['C', 'Am', 'Dm', 'G', 'C'], { key: 0, level: 2 });
+  assert.equal(mainOf(r, 1), 'A7');
+  assert.equal(mainOf(r, 2), 'Dm7'); /* ii into V stays a ii */
+});
+
+test('level 2: dominants resolving down a fifth cycle tritone, original, vii dim7', () => {
+  const r = RH.reharmonize(['C', 'G', 'C', 'G', 'C', 'G', 'C'], { key: 0, level: 2 });
+  assert.deepEqual([1, 3, 5].map((i) => mainOf(r, i)), ['Db7#11', 'G7', 'Bdim7']);
+});
+
+test('level 2: IV to I becomes the minor plagal iv, IV to V becomes #IVdim7', () => {
+  assert.equal(mainOf(RH.reharmonize(['C', 'F', 'C'], { key: 0, level: 2 }), 1), 'Fm6');
+  assert.equal(mainOf(RH.reharmonize(['C', 'F', 'G', 'C'], { key: 0, level: 2 }), 1), 'F#dim7');
+});
+
+test('a chromatic triad sliding down a semitone is a dominant, not maj7', () => {
+  assert.equal(mainOf(RH.reharmonize(['F', 'Gm', 'F#', 'F'], { key: 5, level: 1 }), 2), 'Gb7');
+});
+
+test('no ii-V is inserted after a bII7 that already leads in', () => {
+  const r = RH.reharmonize(['Fmaj7', 'G7', 'Gm7', 'F#7', 'Fmaj7', 'Bb'], { key: 5, level: 3 });
+  assert.deepEqual(added(r, 4), []);
+});
+
+test('a section that modulates gets its own key', () => {
+  const tokens = ['D', 'G', 'A', 'D', 'Bm', 'G', 'A', 'D', 'E', 'A', 'B', 'E', 'C#m', 'A', 'B', 'E'];
+  const sections = tokens.map((_, i) => (i < 8 ? 1 : 2));
+  const r = RH.reharmonize(tokens, { sections, level: 1 });
+  assert.deepEqual(r.keyPath, ['D', 'E']);
+  assert.equal(mainOf(r, 11), 'Emaj7'); /* tonic of the new key, not E7 */
+  assert.equal(mainOf(r, 9), 'Amaj7');
+});
+
+test('a manual key shifts every section by the same amount', () => {
+  const tokens = ['D', 'G', 'A', 'D', 'E', 'A', 'B', 'E'];
+  const sections = [1, 1, 1, 1, 2, 2, 2, 2];
+  const r = RH.reharmonize(tokens, { sections, key: 2 });
+  assert.equal(r.keyName, 'D');
+});
+
+test('collectSections numbers chords by section header', () => {
+  const text = ['[Verse]', 'C G', '[Chorus]', 'F C'].join('\n');
+  assert.deepEqual(RH.collectSections(text, CH), { tokens: ['C', 'G', 'F', 'C'], sections: [1, 1, 2, 2] });
 });

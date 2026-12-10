@@ -74,8 +74,9 @@
     songs: [],
     settings: { speed: SPEED_DEFAULT * SPEED_STEP, theme: null, chordless: false }
   };
-  var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '', page: 1, reharmKey: null, videoMinimized: false };
+  var ui = { view: 'home', songId: null, mode: 'read', semitones: 0, query: '', page: 1, reharmKey: null, reharmLevel: 2, videoMinimized: false };
 try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; } catch (e) {}
+try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; } catch (e) {}
 
   /* State tombol "Lagu acak": daftar id lagu yang belum pernah keluar, supaya
      tidak mengulang sampai semua lagu di daftar terlihat sudah pernah keluar. */
@@ -589,17 +590,24 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
 
   function reharmBar() {
     var bar = make('div', 'reharm-bar');
-    var label = make('span');
-    label.textContent = 'Reharm level 4';
+    var level = make('button', 'reharm-key');
+    level.type = 'button';
+    level.textContent = 'Level ' + plan.level + ' \u00b7 ' + plan.levelName;
+    level.title = 'Ketuk untuk ganti level: 1 Warna, 2 Substitusi (jumlah akor tetap), 3 + ii\u2013V, 4 Jazz penuh';
+    level.addEventListener('click', function () {
+      ui.reharmLevel = plan.level % 4 + 1;
+      try { localStorage.setItem('lirik:reharmLevel', String(ui.reharmLevel)); } catch (e) {}
+      buildReader(false);
+    });
     var key = make('button', 'reharm-key');
     key.type = 'button';
-    key.textContent = 'Kunci ' + plan.keyName + (ui.reharmKey === null ? ' \u00b7 otomatis' : '');
+    key.textContent = 'Kunci ' + plan.keyPath.join(' \u2192 ') + (ui.reharmKey === null ? ' \u00b7 otomatis' : '');
     key.title = 'Ketuk untuk geser kunci satu semitone';
     key.addEventListener('click', function () {
       ui.reharmKey = ((ui.reharmKey === null ? plan.key : ui.reharmKey) + 1) % 12;
       buildReader(false);
     });
-    bar.append(label, key);
+    bar.append(level, key);
     if (ui.reharmKey !== null) {
       var auto = make('button', 'reharm-auto');
       auto.type = 'button';
@@ -649,9 +657,10 @@ try { ui.videoMinimized = localStorage.getItem('lirik:videoMinimized') === '1'; 
     plan = null;
     planAt = 0;
     if (ui.mode === 'reharm' && transposed.trim()) {
-      var tokens = RH.collect(transposed, CH);
-      var result = RH.reharmonize(tokens, { key: ui.reharmKey });
-      plan = { tokens: tokens, groups: result.groups, key: result.key, keyName: result.keyName };
+      var found = RH.collectSections(transposed, CH);
+      var tokens = found.tokens;
+      var result = RH.reharmonize(tokens, { key: ui.reharmKey, level: ui.reharmLevel, sections: found.sections });
+      plan = { tokens: tokens, groups: result.groups, key: result.key, keyName: result.keyName, keyPath: result.keyPath, level: result.level, levelName: result.levelName };
     }
 
     if (!transposed.trim()) {
