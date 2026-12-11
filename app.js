@@ -13,6 +13,7 @@
     segmented: document.getElementById('segmented'),
     tabRead: document.getElementById('tab-read'),
     tabReharm: document.getElementById('tab-reharm'),
+    tabMine: document.getElementById('tab-mine'),
     tabEdit: document.getElementById('tab-edit'),
     chordless: document.getElementById('chordless'),
     home: document.getElementById('home'),
@@ -624,6 +625,28 @@ try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; }
     return bar;
   }
 
+  var NOTE = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
+  function noteIndex(name) {
+    var m = /^([A-G])([#b]?)/.exec(String(name || '').trim());
+    return m ? (NOTE[m[1]] + (m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0) + 12) % 12 : null;
+  }
+
+  /* Rei's Key for a song: { capo, key, shift } from mykey.js, or null when the song has
+     no entry or its chart key is unknown (then it stays in Original).
+     shortcut: compares roots only, so key and chart key must share major/minor. */
+  function myKeyOf(song) {
+    var mk = song && (window.LirikMyKey || {})[song.id];
+    if (!mk || noteIndex(mk.key) === null) return null;
+    var from = mk.from || (/\bKey:\s*([A-G][#b]?)/i.exec(String(song.text || '').slice(0, 400)) || [])[1];
+    if (noteIndex(from) === null) return null;
+    return { capo: Number(mk.capo) || 0, key: String(mk.key), shift: noteIndex(mk.key) - noteIndex(from) };
+  }
+
+  function defaultMode(song) {
+    if (!String(song.text || '').trim()) return 'edit';
+    return myKeyOf(song) ? 'mykey' : 'read';
+  }
+
   /* Leading "Title - Artist" / "Title Chords by Artist" and Tuning/Key/Capo lines
      are song info, not lyrics: show them in the header instead of the reader. */
   function splitInfo(text, title) {
@@ -647,14 +670,21 @@ try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; }
     var song = currentSong();
     var split = splitInfo(song ? song.text : '', song && song.title);
     var source = split.rest;
+    var mine = ui.mode === 'mykey' ? myKeyOf(song) : null;
+    var info = split.info.map(function (part) { return { text: part }; });
+    if (mine) {
+      info = info.filter(function (part) { return !/^(key|capo)\s*:/i.test(part.text); });
+      info.push({ text: 'Key: ' + mine.key, mine: true });
+      info.push({ text: 'Capo: ' + (mine.capo ? 'fret ' + mine.capo : 'tanpa capo'), mine: true });
+    }
     refs.songInfo.textContent = '';
-    split.info.forEach(function (part) {
-      var item = make('span');
-      item.textContent = part;
+    info.forEach(function (part) {
+      var item = make('span', part.mine ? 'is-mine' : '');
+      item.textContent = part.text;
       refs.songInfo.appendChild(item);
     });
-    refs.songInfo.hidden = !split.info.length;
-    var transposed = CH.transpose(source, ui.semitones);
+    refs.songInfo.hidden = !info.length;
+    var transposed = CH.transpose(source, mine ? mine.shift : ui.semitones);
     var frag = document.createDocumentFragment();
 
     plan = null;
@@ -827,7 +857,7 @@ try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; }
 
   function setSemitones(next) {
     var clamped = clampSemitones(next);
-    if (clamped === ui.semitones) return;
+    if (ui.mode === 'mykey' || clamped === ui.semitones) return;
 
     ui.semitones = clamped;
     var song = currentSong();
@@ -849,9 +879,11 @@ try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; }
     refs.segmented.dataset.mode = mode;
     refs.tabRead.setAttribute('aria-selected', String(mode === 'read'));
     refs.tabReharm.setAttribute('aria-selected', String(mode === 'reharm'));
+    refs.tabMine.setAttribute('aria-selected', String(mode === 'mykey'));
     refs.tabEdit.setAttribute('aria-selected', String(!readMode));
     refs.tabRead.tabIndex = mode === 'read' ? 0 : -1;
     refs.tabReharm.tabIndex = mode === 'reharm' ? 0 : -1;
+    refs.tabMine.tabIndex = mode === 'mykey' ? 0 : -1;
     refs.tabEdit.tabIndex = readMode ? -1 : 0;
     refs.reader.hidden = !readMode;
     refs.editor.hidden = readMode;
@@ -970,7 +1002,9 @@ try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; }
     ui.songId = id;
     ui.semitones = clampSemitones(song.semitones);
     ui.reharmKey = null;
-    ui.mode = String(song.text || '').trim() ? 'read' : 'edit';
+    ui.mode = defaultMode(song);
+    refs.tabMine.disabled = !myKeyOf(song);
+    refs.tabMine.title = refs.tabMine.disabled ? 'Kunci Rei untuk lagu ini belum ada' : '';
     ui.page = pageOfSong(id);
 
     refs.title.value = song.title || '';
@@ -1444,6 +1478,7 @@ try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; }
 
   refs.tabRead.addEventListener('click', function () { setMode('read'); });
   refs.tabReharm.addEventListener('click', function () { setMode('reharm'); });
+  refs.tabMine.addEventListener('click', function () { setMode('mykey'); });
   refs.tabEdit.addEventListener('click', function () {
     setMode('edit', { focus: true });
   });
@@ -1544,7 +1579,8 @@ try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; }
 
     if (ui.mode === 'edit' && event.key === 'Escape') {
       event.preventDefault();
-      setMode('read');
+      var back = defaultMode(currentSong());
+      setMode(back === 'edit' ? 'read' : back);
       return;
     }
     if (ui.mode === 'edit') return;

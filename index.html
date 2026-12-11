@@ -28,7 +28,8 @@
       <div class="bar-right">
         <div class="segmented" id="segmented" role="tablist" aria-label="Mode tampilan" data-mode="read">
           <span class="segmented-thumb" aria-hidden="true"></span>
-          <button class="segment" id="tab-read" role="tab" aria-selected="true" aria-controls="reader" data-mode="read">Baca</button>
+          <button class="segment" id="tab-read" role="tab" aria-selected="true" aria-controls="reader" data-mode="read" data-short="Asli" aria-label="Original">Original</button>
+          <button class="segment" id="tab-mine" role="tab" aria-selected="false" aria-controls="reader" data-mode="mykey" data-short="Rei" aria-label="Rei's Key">Rei's Key</button>
           <button class="segment" id="tab-reharm" role="tab" aria-selected="false" aria-controls="reader" data-mode="reharm">Reharm</button>
           <button class="segment" id="tab-edit" role="tab" aria-selected="false" aria-controls="editor" data-mode="edit">Editor</button>
           <button class="segment" id="chordless" type="button" aria-pressed="false">Chordless</button>
@@ -194,6 +195,7 @@ Am7  Dm7  G7  Cmaj7
   <script src="library.js"></script>
   <script src="reharm.js"></script>
   <script src="seed.js"></script>
+  <script src="mykey.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
