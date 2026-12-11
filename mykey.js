@@ -8,6 +8,8 @@ window.LirikMyKey = {
   'seed-talking-to-the-moon-bruno-mars': { key: 'G', capo: 2, from: 'C' },
   'seed-making-love-out-of-nothing-at-all-air-supply': { key: 'A', capo: 4, from: 'G' },
   'seed-i-m-not-the-only-one-sam-smith': { key: 'A', capo: 2, from: 'F' },
+  // Wild World: listed twice (C/G, capo 3); G picked from Rei's usual range, chart is Mr. Big's Dm version.
+  'seed-wild-world-cat-stevens': { key: 'G', capo: 3, from: 'F' },
   'seed-viva-la-vida-coldplay': { key: 'D', capo: 4, from: 'G' },
   'seed-somewhere-only-we-know-keane': { key: 'D', capo: 4, from: 'A' },
   'seed-somewhere-over-the-rainbow-judy-garland': { key: 'C', capo: 3, from: 'G' },
