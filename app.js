@@ -59,7 +59,7 @@
     tpUp: document.getElementById('transpose-up')
   };
 
-  var SEED_VERSION = 25;
+  var SEED_VERSION = 26;
   var PER_PAGE = 20;
 
   /* Gulir: satu level = 7 px/s, 20 level (0-140 px/s). Nilai yang disimpan tetap
@@ -280,8 +280,11 @@ try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; }
       if (frame.dataset.id !== id) {
         frame.innerHTML = '';
         var iframe = document.createElement('iframe');
+        // A "t=45" / "start=45" in the saved link skips a spoken intro.
+        var start = (String(song.video).match(/[?&#](?:t|start)=(\d+)/) || [])[1];
         iframe.src = 'https://www.youtube-nocookie.com/embed/' + id +
           '?enablejsapi=1&origin=' + encodeURIComponent(window.location.origin || '') +
+          (start ? '&start=' + start : '') +
           '&rel=0&modestbranding=1' + (radio.on ? '&autoplay=1' : '');
         // Ask the player to post state changes back, so radio mode knows when a song ends.
         iframe.addEventListener('load', function () {
