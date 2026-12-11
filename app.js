@@ -631,15 +631,25 @@ try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; }
     return m ? (NOTE[m[1]] + (m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0) + 12) % 12 : null;
   }
 
+  /* Shape key the chart's chords are written in: "from" in mykey.js, else the header's
+     Key minus its Capo (charts give Key as the sounding key, e.g. "Key: E Capo: 2nd fret" = D shapes). */
+  function chartShape(mk, text) {
+    if (mk.from) return noteIndex(mk.from);
+    var head = String(text || '').slice(0, 400);
+    var key = noteIndex((/\bKey:\s*([A-G][#b]?)/i.exec(head) || [])[1]);
+    var capo = Number((/\bCapo:\s*(\d+)/i.exec(head) || [])[1]) || 0;
+    return key === null ? null : key - capo;
+  }
+
   /* Rei's Key for a song: { capo, key, shift } from mykey.js, or null when the song has
      no entry or its chart key is unknown (then it stays in Original).
      shortcut: compares roots only, so key and chart key must share major/minor. */
   function myKeyOf(song) {
     var mk = song && (window.LirikMyKey || {})[song.id];
     if (!mk || noteIndex(mk.key) === null) return null;
-    var from = mk.from || (/\bKey:\s*([A-G][#b]?)/i.exec(String(song.text || '').slice(0, 400)) || [])[1];
-    if (noteIndex(from) === null) return null;
-    return { capo: Number(mk.capo) || 0, key: String(mk.key), shift: noteIndex(mk.key) - noteIndex(from) };
+    var from = chartShape(mk, song.text);
+    if (from === null) return null;
+    return { capo: Number(mk.capo) || 0, key: String(mk.key), shift: noteIndex(mk.key) - from };
   }
 
   function defaultMode(song) {
