@@ -11402,120 +11402,117 @@ Dm  Dm
 Am  Am
    No no no no
 
-## It's My Life - Bon Jovi
+## Polka Dots and Moonbeams - Frank Sinatra
 
-It's My Life - Bon Jovi
+Polka Dots and Moonbeams Chords by Frank Sinatra
 
-Tuning: E A D G B E Capo: No capo
+Tuning: E A D G B E Key: D Capo: No capo
+
+[Chords]
+A6      5x465x
+A7      5x565x
+Ab6     4x354x
+Abm7    4x444x
+B6      7x687x
+B7      7x787x
+Bm7     7X777X
+D6      x5443x
+D6add9  554455
+Db7     x4342x
+Dbm7b5  9x998x
+Dmaj7   x5767x
+Dmaj7/A 55767x
+Ebm7    6x464x
+Em7     7x575x
+G6      3x243x
+Gb7     2x232x
+Gbm7    2x222x
+Gbmaj7  2x332x
+Gdim    3x232x
+Gm6     3x2333
 
 [Intro]
-| C5    | Ab5 G5 |
-| C5    | Ab5 G5 |
+e|------------------5--------|
+B|-------2h3--5--7--7--6--6--|
+G|--2h4--2----6--6-----7--6--|
+D|--4------------------6--5--|
+A|---------------------------|
+E|---------------------6--5--|
 
-[Verse 1]
- C5           N.C.                       C5   Ab5 G5
-This ain't a song for the broken hearted
-  C5                C5            C5   Ab5 G5
-A silent prayer for faith departed
- C5                      C5
-I ain't gonna be just a face in the crowd
-             F5                   F5                F5
-You're gonna hear my voice when I shout it out loud
+[Verse]
+Dmaj7     Bm7             G6        A7
+A country dance was being held in a garden
+Dmaj7    Bm7                Em7          Dbm7b5 Gb7
+I felt a bump and heard an "Oh, beg your par    don"
+Bm7        Gm6
+Suddenly I saw
+Dmaj7/A        A6   Ab6
+polka dots and moon beams
+G6          A7        Gbm7   Bm7 Em7 A7
+All around a pug-nosed dream
 
-[Chorus]
-        C5         Ab5
-It's my life, it's now or never
- Eb5              Bb/D
-   I ain't gonna live forever
- C5              Ab5             Bb5
-   I just wanna live while I'm alive
- Bb5 Bdim    C5
-    It's my life
-                    Ab5
-My heart is like an open highway
- Eb5                    Bb/D
-   Like Frankie said I did it my way
- C5              Ab5             Bb5
-   I just wanna live while I'm alive
- Bb5  Bdim C5
-It's  my  life
-
-[Link]
-|( C5 )   | Ab5 G5 |
-| C5    | Ab5 G5 |
-
-[Verse 2]
- C5                   C5                C5   Ab5 G5
-This is for ones who stood their ground
-    C5                  C5               C5   Ab5 G5
-for Tommy and Gina, who never backed down
-  C5                            C5
-Tomorrow's getting harder, make no mistake
-  F5                          F5                  F5
-Luck ain't even lucky, got to make your own breaks
-
-[Chorus]
-        C5            Ab5
-It's my life and it's now or never
- Eb5              Bb/D
-   I ain't gonna live forever
- C5              Ab5             Bb5
-   I just wanna live while I'm alive
- Bb5 Bdim    C5
-    It's my life
-                    Ab5
-My heart is like an open highway
- Eb5                    Bb/D
-   Like Frankie said I did it my way
- C5              Ab5             Bb5
-   I just wanna live while I'm alive
- Bb5  Bdim Ab5
-It's  my  life
-
-[Solo]
-|( Ab5 ) | Ab5  | Bb5  | Bb5  |
-| C5   | C5   | F5   | F5   |
+[Verse]
+Dmaj7     Bm7             G6        A7
+The music started and was I the perplexed one
+Dmaj7     Bm7                  Em7        Dbm7b5 Gb7
+I held my breath and said "May I have the next   one?"
+Bm7              Gm6
+In my frightened arms,
+Dmaj7/A        A6   Ab6
+polka dots and moon beams
+G6            A7        Gbm7   Bm7 Em7 A7
+Sparkled on a pug-nosed dream
 
 [Bridge]
-    C5
-You better stand tall when they're calling you out
-                                              C5
-Don't bend, don't break, baby don't back down
+Db7        Gbmaj7    Gdim   Abm7          Db7
+There were questions in the eyes of other dancers
+Gbmaj7        Ebm7     B6
+As we floated over the floor
+Db7        Gbmaj7    Gdim   Abm7               Db7
+There were questions but my heart knew all the answers
+Gb7    B7     Em7        A7
+And perhaps a few things more
 
-[Chorus]
-        C5            Ab5
-It's my life and it's now or never
- Eb5              Bb/D
-   I ain't gonna live forever
- C5              Ab5             Bb5
-   I just wanna live while I'm alive
- Bb5 Bdim    C5
-    It's my life
-                    Ab5
-My heart is like an open highway
- Eb5                    Bb/D
-   Like Frankie said I did it my way
- C5              Ab5             Bb5
-   I just wanna live while I'm alive
- Bb5  Bdim C5
-It's  my  life
+[Verse]
+Dmaj7     Bm7             G6          A7
+Now in a cottage built of lilacs and laughter
+Dmaj7      Bm7            Em7         Dbm7b5 Gb7
+I know the meaning of the words "Ever af     ter"
+Bm7             Gm6
+And I'll always see
+Dmaj7/A        A6   Ab6
+polka dots and moon beams
+G6              A7  Gbm7  Bm7 Em7 A7
+When I kiss the pug-nosed dream
 
-             Ab5
-... and it's now or never
-Eb5              Bb/D
-   I ain't gonna live forever
-C5              Ab5             Bb5
-   I just wanna live while I'm alive
-Bb5 Bdim    C5
-    It's my life
-                    Ab5
-My heart is like an open highway
-Eb5                    Bb/D
-   Like Frankie said I did it my way
-C5              Ab5             Bb5
-   I just wanna live while I'm alive
-Bb5  Bdim C5
-It's  my  life
+[Instrumental]
+Dmaj7 Bm7  G6 A7
+Dmaj7 Bm7  Em7  Dbm7b5 Gb7
+Bm7 Gm6
+Dmaj7/A A6 Ab6
+G6  A7 Gbm7 Bm7 Em7 A7
+
+[Bridge]
+Db7        Gbmaj7    Gdim   Abm7          Db7
+There were questions in the eyes of other dancers
+Gbmaj7        Ebm7     B6
+As we floated over the floor
+Db7        Gbmaj7    Gdim   Abm7               Db7
+There were questions but my heart knew all the answers
+Gb7    B7     Em7        A7
+And perhaps a few things more
+
+[Verse]
+Dmaj7     Bm7             G6          A7
+Now in a cottage built of lilacs and laughter
+Dmaj7      Bm7            Em7         Dbm7b5 Gb7
+I know the meaning of the words "Ever af     ter"
+Bm7             Gm6
+And I'll always see
+Dmaj7/A        A6   Ab6
+polka dots and moon beams
+G6    Em7             A7        D6     Em7  A7  D6add9
+When, When I kiss the pug-nosed dream
 
 ## You'll Be in My Heart - Phil Collins
 
