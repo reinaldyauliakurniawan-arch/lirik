@@ -4551,196 +4551,83 @@ Am                     D
 
 (fade out over last lines)
 
-## Always - Bon Jovi
+## That's What Friends Are For - Dionne Warwick
 
-Always Chords by Bon Jovi
+That's What Friends Are For Chords by Dionne Warwick
 
-Tuning: E A D G B E Key: E Capo: No capo
-
-[Intro]
-
-| E      | A     |
-| C#m B  | A     | A     |
-
+Tuning: E A D G B E Capo: 1st fret
 
 [Verse 1]
 
- C#m
-   This Romeo is bleeding
- B
-   but you can't see his blood
- A
-   It's nothing but some feelings
-          G#m               B
-that this old dog kicked up
-
- C#m
-   It's been raining since you left me
-        B
-now I'm drowning in the flood
- A
-   You see I've always been a fighter
-        G#m            A B
-but without you I give up
-
-
-[Pre-chorus 1]
-
- C#m
-   Now I can't sing a love song
-         B
-like the way it's meant to be
-        A
-Well, I guess I'm not that good anymore
-    B                 A B
-but baby, that's just me
+    D         F#m       Bm       Em
+And I never thought I'd feel this way
+                      C#m7
+And as far as I'm concerned
+      F#7                     Bm
+I'm glad I got the chance to say
+     G               A
+That I do believe I love you
+    D           F#m  Bm   Em
+And if I should ever go away
+           Em7                 C#m7
+Well then close your eyes and try
+             F#7          Bm
+To feel the way we  do today
+         G             A
+and then if you can remember
 
 
 [Chorus]
 
-      E       B          A
-Yeah, I will love you, baby
- C#m  B
-Al - ways
-    E                B           A
-And I'll be there forever and a day
- C#m  B
-Al - ways
- E
-I'll be there till the stars don't shine
-         B
-till the heavens burst and the words don't rhyme
-       A
-I know when I die, you'll be on my mind
-         B
-and I'll love you
- A  B  C#m
-Al - ways
+D             F#m
+Keep smiling, keep shining
+ G                              F#m    Bm
+Knowing you can always count on me, for sure
+  G                     A
+That's what friends are for
+D               F#m
+For good times, and bad times
+D7               B7          Em
+I'll be on your side forever more
+A
+That's what friends are for
+
+
+[Instrumental]
+D         F#m       Bm       Em
 
 
 [Verse 2]
-
-         C#m
-Now your pictures that you left behind
-         B
-are just memories of a different life
-          A
-Some that made us laugh, some that made us cry
-         G#m                       B
-One that made you have to say goodbye
-
-         C#m
-What I'd give to run my fingers through your hair,
-   B
-to touch your lips, to hold you near
-         A
-When you say your prayers try to understand
-     G#m                A      B
-I've made mistakes, I'm just a man
-
-
-[Pre-chorus 2]
-
-        C#m
-When he holds you close, when he pulls you near
-        B
-when he says the words you've been needing to hear
-          A
-I'll wish I was him 'cause those words are mine
-   B                   A      B
-to say to you till the end of time
+         Em             C#m7
+Well you came and opened me
+               F#m             Bm
+And now there's so much more I see
+       G                A
+And so by the way I thank you
+    D            F#m         Bm     Em
+And then for the times when we're apart
+                                C#m7
+Well then close your eyes and know
+             F#7        Bm
+These words are coming from my heart
+G                        A
+And then if you can remember
 
 
 [Chorus]
 
-    E       B          A
-And I will love you, baby
-C#m  B
-Al - ways
-    E                B           A
-And I'll be there forever and a day
-C#m  B
-Al - ways
-
-
-[Bridge]
-
-D                    G
-  If you told me to cry for you
-A
-  I could
-D                    G          A
-  If you told me to die for you
-    Bm
-I would
-       A           G
-Take a look at my face
-                         A
-There's no price I won't pay
-   A
-to say these words to you
-
-
-[Solo]
-
-| E      | B      | F#m    | C#m B   |
-| E      | B/F#   | A      | B   A B
-
-
-[Pre-chorus]
-
-            A
-Well, there ain't no luck in these loaded dice
-    B
-But baby if you give me just one more try
-       A
-we can pack up our old dreams and our old lives
-      B
-We'll find a place where the sun still shines
-
-
-[Chorus]
-
-      E       B          A
-Yeah, I will love you, baby
-C#m  B
-Al - ways
-    E                B           A
-And I'll be there forever and a day
-C#m  B
-Al - ways
-E
-I'll be there till the stars don't shine
-         B
-till the heavens burst and the words don't rhyme
-       A
-I know when I die, you'll be on my mind
-         B
-and I'll love you
-A  B  E
-Al - ways
-
-
-[Outro/Solo]
-
-(E)    B
-
-  C#m B  A
-Always
-
-E     B
-
-C#m B  A
-
-E     B
-
-C#m B  A
-
-E     B
-
-C#m B  A
-
-(fade out)
+D                F#m
+Keep smiling, keep shining
+ G              Em              F#m    Bm
+Knowing you can always count on me for sure
+  G                      A
+That's what friends are for
+D                  F#m
+For good times, and bad times
+D7               B7          Bb6   Bbmaj7 Bb6
+I'll be on your side forever more
+D                       A7sus   A7
+That's what friends are for
 
 ## Wild World - Cat Stevens
 
