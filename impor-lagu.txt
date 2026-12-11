@@ -9796,98 +9796,55 @@ Because I'm free, nothing's worryin' me
  F  Eb  F  Eb
 (fade)
 
-## Everything - Michael Buble
+## Pennies From Heaven - Louis Prima
 
-Everything - Michael Buble
+Pennies From Heaven Chords by Louis Prima
 
-Tuning: E A D G B E Key: D Capo: No capo
-
-[Intro]
- D  E  G  A   x2
-
-[Verse 1]
-            D                         E
-You're a falling star, You're the get away car.
-           G           A           D
-You're the line in the sand when I go too far.
-           D                    E
-You're the swimming pool, on an August day.
-               G       A        D
-And You're the perfect thing to say.
-
-[Pre-Chorus]
-         D                    E
-And you play it coy, but it's kinda cute.
-        G                A            D
-Ah, When you smile at me you know exactly what you do.
-     D                             E
-Baby don't pretend, that you don't know it's true.
-      G              A              D
-Cause you can see it when I look at you.
+Tuning: E A D G B E Key: A Capo: No capo
 
 [Chorus]
-             G  A  D                       G   A D
-And in this crazy life, and through these crazy times
-                E    G   A       D
-It's you, it's you, You make me sing.
-             E                  G            A    D
-You're every line, you're every word, you're everything.
+A             C#m    Cm       Bm           E7
+Every time it rains, it rains pennies from heaven
+A               C#m    Cm       Bm           E7
+Don't you know each cloud contains pennies from heaven?
 
-[Verse 2]
-         D                          E
-You're a carousel, you're a wishing well,
-        G            A        D
-And you light me up, when you ring my bell.
-         D                    E
-You're a mystery, you're from outer space,
-             G            A    D
-You're every minute of my everyday.
+A7                                  Dm              C#m Cm Bm
+You'll find your fortune's fallin' all over the town
+                  B7          E7     E9
+Be sure that your umbrella is upside down
 
-[Pre-Chorus]
-      D                      E
-And I can't believe, uh that I'm your man,
-      G               A           D
-And I get to kiss you baby just because I can.
-         D                       E
-Whatever comes our way, ah we'll see it through,
-        G                    A        D
-And you know that's what our love can do.
+[Verse]
+A7               C#m     Cm   Bm         E7
+Trade them for a package of sunshine and flowers
+A9               A9            D               Bm
+If you want the things you love, you must have showers
+             Dmaj7   Dm       A                 F#9
+So, when you hear it thunder, don't run under a tree
+            Bm                      B7  E7     A
+There'll be pennies from heaven for you and me
 
 [Chorus]
-            G  A  D                       G   A D
-And in this crazy life, and through these crazy times
-                E    G   A       D
-It's you, it's you, You make me sing.
-             E                  G            A    D
-You're every line, you're every word, you're everything.
+A             C#m    Cm       Bm           E7
+Every time it rains, it rains pennies from heaven
+A               C#m    Cm       Bm           E7
+Don't you know each cloud contains pennies from heaven?
+A7                                  Dm              C#m Cm Bm
+You'll find your fortune's fallin' all over the town
+                  B7          E7     E9
+Be sure that your umbrella is upside down
 
-[Solo]
- D  E  G  A
-
-[Bridge]
-  D       E       G   A   D
-So, La, La, La, La, La, La, La
-    D       E       G   A   D
-So, La, La, La, La, La, La, La
-
-[Chorus]
-     G  A  D                       G   A D
-And in this crazy life, and through these crazy times
-                E    G   A       D
-It's you, it's you, You make me sing.
-             E                  G            A    D
-You're every line, you're every word, you're everything.
-
-[Post-Chorus]
-You're every song, and I sing along
-'Cause you're my everything
-Yeah, yeah
+[Verse]
+A7               C#m     Cm   Bm         E7
+Trade them for a package of sunshine and flowers
+A9               A9            D               Bm
+If you want the things you love, you must have showers
+             Dmaj7   Dm       A                 F#9
+So, when you hear it thunder, don't run under a tree
+            Bm                      B7  E7     A
+There'll be pennies from heaven for you and me
 
 [Outro]
-So, la, la, la, la, la, la, la
-So, la, la, la, la, la, la-la, la
-La-la, la
-
+F#m Bm E7 A
 
 ## Saving All My Love for You - Whitney Houston
 
