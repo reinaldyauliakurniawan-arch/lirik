@@ -278,11 +278,18 @@ try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; }
         panel.hidden = false;
         if (refs.videoPill) refs.videoPill.hidden = true;
       }
+      // A "t=45" / "start=45" in the saved link skips a spoken intro.
+      var start = (String(song.video).match(/[?&#](?:t|start)=(\d+)/) || [])[1];
+      var current = frame.querySelector('iframe');
+      if (frame.dataset.id !== id && radio.on && current) {
+        // Reuse the playing player: a new iframe won't start while the tab is hidden or minimized.
+        delete current.dataset.ended;
+        videoCommand('loadVideoById', [{ videoId: id, startSeconds: Number(start) || 0 }]);
+        frame.dataset.id = id;
+      }
       if (frame.dataset.id !== id) {
         frame.innerHTML = '';
         var iframe = document.createElement('iframe');
-        // A "t=45" / "start=45" in the saved link skips a spoken intro.
-        var start = (String(song.video).match(/[?&#](?:t|start)=(\d+)/) || [])[1];
         iframe.src = 'https://www.youtube-nocookie.com/embed/' + id +
           '?enablejsapi=1&origin=' + encodeURIComponent(window.location.origin || '') +
           (start ? '&start=' + start : '') +
@@ -307,14 +314,14 @@ try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; }
     }
   }
 
-  function videoCommand(command) {
+  function videoCommand(command, args) {
     var frame = refs.videoFrame;
     if (!frame) return;
     var iframe = frame.querySelector('iframe');
     if (!iframe || !iframe.contentWindow) return;
     try {
       iframe.contentWindow.postMessage(
-        JSON.stringify({ event: 'command', func: command, args: '' }),
+        JSON.stringify({ event: 'command', func: command, args: args || '' }),
         '*'
       );
     } catch (err) { /* ignore */ }
