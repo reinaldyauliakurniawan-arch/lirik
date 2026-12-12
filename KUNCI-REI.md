@@ -1,6 +1,6 @@
 # Rumus kunci Rei
 
-Catatan cara mencari kunci gitar yang pas untuk suara Rei. Rumusnya diturunkan dari 32 lagu
+Catatan cara mencari kunci gitar yang pas untuk suara Rei. Rumusnya diturunkan dari 41 lagu
 yang kuncinya Rei temukan sendiri (Desember 2026). Datanya ada di `mykey.js`.
 
 ## Istilah
@@ -24,17 +24,21 @@ Jangan percaya baris `Key:` di chart. Isinya tidak konsisten:
 Beberapa rekaman ditala turun setengah nada, jadi chart-nya 1 semitone lebih tinggi dari
 rekamannya (More Than Words, I'm Yours).
 
-### 2. Geser sesuai tipe penyanyi
+### 2. Geser 6 semitone
 
-| Penyanyi asli | Geser | Contoh dari lagu yang Rei temukan |
-| --- | --- | --- |
-| Pria suara tinggi (Bruno Mars, Westlife, Air Supply, Maroon 5, Bryan Adams, Sam Smith, Ne-Yo) | turun 6 | Grenade Dm → Abm, Uptown Girl E → Bb |
-| Pria suara biasa (Ed Sheeran, Beatles, Queen, Backstreet Boys, MLTR, Keane) | turun 4 | Photograph E → C, Somebody to Love Ab → E |
-| Crooner atau bariton (Sinatra, Bublé, Lennon, Coldplay, Armstrong) | turun 2 | Imagine C → Bb, Viva La Vida Ab → Gb |
-| Wanita | naik 2 (sekitar satu oktaf di bawahnya) | Reflection Ab → Bb, I Will Survive Am → Bm |
+Kunci yang Rei nyanyikan = kunci rekaman + 6 semitone (sama dengan turun 6, gitar tidak membedakan).
 
-Kunci yang Rei nyanyikan paling sering jatuh di sekitar **G sampai B**, terutama A dan Bb.
-Kemungkinan besar suaranya bariton.
+Rumus lama menggeser sesuai tipe penyanyi (pria tinggi −6, pria biasa −4, crooner −2, wanita +2).
+Waktu diuji ke 9 lagu yang Rei temukan setelahnya, cuma 2 yang kena atau beda 1 fret. Lagu Ed Sheeran,
+Oasis, Keane, dan Queen ternyata Rei nyanyikan jauh lebih tinggi dari tebakan "pria biasa −4".
+
+Geser tetap 6 semitone lebih cocok: di 41 lagu Rei, 9 tepat dan 22 kena atau beda 1 fret. Di 9 lagu baru
+tadi, 4 kena atau beda 1 fret.
+
+Sudah dicoba juga menebak dari **nada tertinggi lagu** (rentang melodi dari Hooktheory, 111 dari 145 lagu
+ada datanya): anggap Rei selalu menaruh nada puncaknya di nada yang sama. Hasilnya lebih buruk (14 dari
+35 kena atau beda 1 fret), jadi tidak dipakai. Kemungkinan karena data Hooktheory sering beda kunci atau
+oktaf dari rekaman, dan Rei tidak selalu menyanyi di batas atas suaranya.
 
 ### 3. Pilih bentuk chord, lalu hitung capo
 
@@ -66,26 +70,21 @@ Bentuk chord di aplikasi tidak berubah kalau capo digeser, jadi cukup pindah cap
 
 ## Seberapa tepat
 
-Rumus ini diuji balik ke 32 lagu yang kuncinya Rei temukan sendiri:
+Geser 6 semitone, diuji ke 41 lagu yang kuncinya Rei temukan sendiri:
 
 | Selisih dari pilihan Rei | Jumlah lagu |
 | --- | --- |
-| tepat | 16 |
-| 1 semitone (1 fret) | 12 |
-| 3 semitone | 2 (When I Was Your Man, In My Life) |
-| 4 semitone | 1 (Careless Whisper) |
-| 5 semitone | 1 (Somewhere Over the Rainbow) |
+| tepat | 9 |
+| 1 semitone (1 fret) | 13 |
+| 2 semitone atau lebih | 19 |
 
-Jadi 28 dari 32 lagu kena atau cuma beda satu fret.
+Jadi sekitar separuh tebakan kena atau cuma beda satu fret. Sisanya perlu dicoba Rei sendiri.
 
 Batasannya:
 
-- **Lagu penyanyi wanita paling lemah datanya.** Contohnya baru 4, dan Over the Rainbow
-  justru turun 5, bukan naik.
-- **Tipe penyanyi itu penilaian, bukan ukuran.** Salah tipe bisa membuat tebakan meleset
-  sekitar 2 semitone.
+- **Pilihan Rei memang menyebar.** Geser dari kunci rekaman ke kunci Rei berkisar 1 sampai 11 semitone.
+  Tidak ada satu angka yang cocok untuk semua lagu.
 - **Oktaf tidak kelihatan dari nama kunci.** Turun 6 dan naik 6 hasilnya sama di gitar.
-  Rumus ini menganggap Rei selalu menyanyi di bawah penyanyi tenor.
 - **Chart belum tentu di kunci rekaman.** Contohnya Wild World di aplikasi ini versi Mr. Big,
   bukan versi Cat Stevens.
 
@@ -103,5 +102,5 @@ Mode **Rei's Key** membaca `mykey.js`. Tiap lagu punya satu baris:
   Aplikasi menggeser chord sebanyak `key − from`.
 
 `mykey.js` punya dua blok: lagu yang kuncinya Rei temukan sendiri, dan blok **Tebakan** yang
-dihitung dengan rumus ini untuk 113 lagu lainnya. Kalau Rei sudah mencoba sebuah lagu dan
+dihitung dengan rumus ini untuk 104 lagu lainnya. Kalau Rei sudah mencoba sebuah lagu dan
 menemukan kuncinya, pindahkan barisnya dari blok Tebakan ke blok atas.
