@@ -104,3 +104,19 @@ Mode **Rei's Key** membaca `mykey.js`. Tiap lagu punya satu baris:
 `mykey.js` punya dua blok: lagu yang kuncinya Rei temukan sendiri, dan blok **Tebakan** yang
 dihitung dengan rumus ini untuk 104 lagu lainnya. Kalau Rei sudah mencoba sebuah lagu dan
 menemukan kuncinya, pindahkan barisnya dari blok Tebakan ke blok atas.
+
+## Cara memasukkan kunci dari Rei (untuk orang atau AI agent)
+
+Rei biasanya mengirim tabel `Judul  Bentuk  Capo`. Untuk tiap baris:
+
+1. Cari id lagunya di `seed.js` lewat judulnya (contoh: "Clock" → `seed-clocks-coldplay`).
+2. Ubah **hanya** `key` dan `capo`. Jangan ubah `from`, karena itu milik chart, bukan milik Rei.
+3. Capo `-` atau kosong artinya `0`.
+4. `key` harus **sama mayor/minornya dengan `from`**. Aplikasi cuma membandingkan nada dasarnya.
+   Kalau chart-nya minor (`from: 'Em'`) tapi Rei menulis bentuk mayor, pakai relatif minornya:
+   E → C#m, G → Em, C → Am, D → Bm, A → F#m. Contoh: Rei menulis Clocks "E capo 2",
+   dan yang disimpan `{ key: 'C#m', capo: 2, from: 'Em' }`. Begitu juga sebaliknya.
+5. Pindahkan barisnya dari blok **Tebakan** ke blok atas (kunci dari Rei), lalu cek ulang
+   dengan `node -e "global.window={};require('./mykey.js')"`.
+6. Kalau satu lagu muncul dua kali dengan kunci berbeda (Wild World), tanyakan ke Rei, atau
+   tulis pilihannya di komentar.

@@ -52,3 +52,8 @@ lives in `.ecc-src/` (git-ignored). Update with:
 cd .ecc-src && git pull
 cd .. && node .ecc-src/scripts/install-apply.js --target antigravity --profile full --enable-hooks
 ```
+
+## Lirik: Rei's Key
+
+Untuk memasukkan atau mengubah kunci gitar Rei (`mykey.js`), ikuti bagian
+"Cara memasukkan kunci dari Rei" di `KUNCI-REI.md`.
