@@ -44,7 +44,7 @@ window.LirikMyKey = {
   'seed-dont-stop-me-now-queen': { key: 'G', capo: 3, from: 'F' },
   'seed-yellow-coldplay': { key: 'D', capo: 4, from: 'B' },
   'seed-beauty-and-the-beast-celine-dion-peabo-bryson': { key: 'G', capo: 3, from: 'D' },
-  'seed-clocks-coldplay': { key: 'E', capo: 2, from: 'Em' },
+  'seed-clocks-coldplay': { key: 'C#m', capo: 2, from: 'Em' },
 
   /* Tebakan dari pola Rei (bukan dari Rei langsung): kunci rekaman digeser sesuai penyanyinya
      (pria tinggi -6, pria biasa -4, crooner/bariton -2, wanita +2), lalu bentuk G/C/D (Em/Am/Bm)
