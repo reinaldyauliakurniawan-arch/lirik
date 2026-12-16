@@ -196,5 +196,8 @@ window.LirikMyKey = {
   'seed-don-t-go-away-oasis': { key: 'D', capo: 4, from: 'C' },
   'seed-perfect-simple-plan': { key: 'G', capo: 2, from: 'D' },
   'seed-always-be-my-baby-david-cook': { key: 'C', capo: 1, from: 'G' },
-  'seed-leaving-on-a-jet-plane-john-denver': { key: 'C', capo: 1, from: 'G' }
+  'seed-leaving-on-a-jet-plane-john-denver': { key: 'C', capo: 1, from: 'G' },
+  'seed-one-last-cry-brian-mcknight': { key: 'C', capo: 0, from: 'C' },
+  'seed-i-believe-i-can-fly-r-kelly': { key: 'D', capo: 4, from: 'C' },
+  'seed-i-wanna-grow-old-with-you-westlife': { key: 'C', capo: 4, from: 'G' }
 };
