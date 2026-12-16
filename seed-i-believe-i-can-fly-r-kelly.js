@@ -1,0 +1,150 @@
+window.LirikSeed = window.LirikSeed || [];
+window.LirikSeed.push({
+  "id": "seed-i-believe-i-can-fly-r-kelly",
+  "title": "I Believe I Can Fly",
+  "artist": "R. Kelly",
+  "video": "G4YF_bUrmf8",
+  "text": `I Believe I Can Fly - R. Kelly
+
+[Verse]
+
+C                                  Fm
+I used to think that I could not go on
+C                                  Fm
+And life was nothing but an awful song
+C                                  Fm
+But now I know the meaning of true love
+C                              Fm
+I'm leaning on the everlasting arms
+
+
+[Pre-Chorus]
+
+         Am
+If I can see it
+           Fm
+Then I can do it
+            C
+If I just believe it
+                 Gsus4
+There's nothing to it
+
+
+[Chorus]
+
+                C
+I believe I can fly
+                 Am7
+I believe I can touch the sky
+                        Dm
+I think about it every night and day
+                    Gsus4
+Spread my wings and fly away
+                  Am
+I believe I can soar
+                             Fm
+I see me running through that open door
+               C
+I believe I can fly
+                Fm
+I believe I can fly
+                 Am
+I believe I can fly 
+
+Oh...
+
+
+[Verse]
+
+      C                        Fm
+See I was on the verge of breaking down
+       C                      Fm
+Sometimes silence can seem so loud
+       C                        Fm
+There are miracles in life I must achieve
+      C                       Fm
+But first I know it starts inside of me oh oh
+
+
+[Pre-chorus]
+
+         Am
+If I can see it
+           Fm
+Then I can do it
+            C
+If I just believe it
+                 Gsus4
+There's nothing to it
+
+
+[Chorus]
+
+                C
+I believe I can fly
+                 Am7
+I believe I can touch the sky
+                        Dm
+I think about it every night and day
+                    Gsus4
+Spread my wings and fly away
+                  Am
+I believe I can soar
+                             Fm
+I see me running through that open door
+               C
+I believe I can fly
+                Fm
+I believe I can fly
+                 Am
+I believe I can fly
+Fm
+Oh...
+                   C   Gsus4
+Cause I believe in you
+
+
+[Pre-Chorus]
+
+         Am
+If I can see it
+           Fm
+Then I can do it
+            C
+If I just believe it
+                 Gsus4
+There's nothing to it
+
+
+[Chorus]
+
+                C
+I believe I can fly
+                 Am7
+I believe I can touch the sky
+                        Dm
+I think about it every night and day
+                    Gsus4
+Spread my wings and fly away
+                  Am
+I believe I can soar
+                             Fm
+I see me running through that open door
+               C
+I believe I can fly
+                Fm
+I believe I can fly
+                 Am
+I believe I can fly`
+});
+
+try {
+  var raw = localStorage.getItem('lirik:v2');
+  if (raw) {
+    var saved = JSON.parse(raw);
+    if (saved && Array.isArray(saved.songs) && !saved.songs.some(function (s) { return s && s.id === 'seed-i-believe-i-can-fly-r-kelly'; })) {
+      saved.seedVersion = 0;
+      localStorage.setItem('lirik:v2', JSON.stringify(saved));
+    }
+  }
+} catch (e) {}
