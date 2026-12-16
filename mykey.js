@@ -155,5 +155,6 @@ window.LirikMyKey = {
   'seed-when-you-wish-upon-a-star-cliff-edwards': { key: 'D', capo: 4, from: 'C' },
   'seed-remember-me-miguel-benjamin-bratt': { key: 'D', capo: 4, from: 'C' },
   'seed-reality-richard-sanderson': { key: 'C', capo: 1, from: 'G' },
-  'seed-when-i-see-you-smile-bad-english': { key: 'C', capo: 1, from: 'G' }
+  'seed-when-i-see-you-smile-bad-english': { key: 'C', capo: 1, from: 'G' },
+  'seed-marry-your-daughter-brian-mcknight-jr': { key: 'D', capo: 4, from: 'B' }
 };
