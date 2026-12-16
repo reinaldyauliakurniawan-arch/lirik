@@ -1,0 +1,20 @@
+window.LirikSeed = window.LirikSeed || [];
+window.LirikSeed.push({
+  "id": "seed-rude-magic",
+  "title": "Rude",
+  "artist": "MAGIC!",
+  "video": "PIh2xe4jnpk",
+  "text": "Rude - MAGIC!\n\n[Verse 1]\nC          D                    Em       Em\nSaturday morning jumped out of bed and put on my best suit\nC           D                    Em   Em\nGot in my car and raced like a jet, all the way to you\nC                 D                     G       Em\nKnocked on your door with heart in my hand to ask you a question\nC                   D                       G   Em\nCause I know that you're an old fashioned man yeah yeah\n\n[Pre-Chorus]\nC                                D\nCan I have your daughter for the rest of my life?\n    G/B                   Em\nSay yes, say yes, cause I need to know\n             C                                 D\nYou say I'll never get your blessings till the day I die\n      G                     Em\nTough luck my friend but the answer is no!\n\n[Chorus]\nC               D          G                   Em\nWhy you gotta be so rude? Don't you know I'm human too\nC               D         G          Em\nWhy you gotta be so rude I'm gonna marry her anyway\nC                D\nMarry that girl (marry her anyway)\nG                     Em\nMarry that girl (yeah no matter what you say)\nC                    D\nMarry that girl (and we'll be a family)\nG               Em    C   D   G   Em\nWhy you gotta be so rude\n\n[Verse 2]\nC           D                     G               Em\nI hate to do this, you leave no choice  I can't live without her\nC            D                  G             Em\nLove me or hate me we will be both standing at that altar\nC            D       G           Em\nor we will run away to another galaxy you know\nC                   D           G            Em\nYou know she's in love with me She will go anywhere I go\n\n[Pre-Chorus]\nC                                D\nCan I have your daughter for the rest of my life?\n    G/B                   Em\nSay yes, say yes, cause I need to know\n             C                                 D\nYou say I'll never get your blessings till the day I die\n      G                         Em\nTough luck my friend 'cause the answer's still no!\n\n[Chorus]\nC               D          G                   Em\nWhy you gotta be so rude? Don't you know I'm human too\nC               D         G          Em\nWhy you gotta be so rude I'm gonna marry her anyway\nC                D\nMarry that girl (marry her anyway)\nG                     Em\nMarry that girl (yeah no matter what you say)\nC                    D\nMarry that girl (and we'll be a family)\nG               Em      C    D    G     Em\nWhy you gotta be so   ru-u-u-ude\nC    D    G     Em\nru-u-u-ude\n\n[Pre-Chorus]\nC                                D\nCan I have your daughter for the rest of my life?\n    G/B                   Em\nsay yes, say yes, cause I need to know\n             C                                 D\nYou say I'll never get your blessings till the day I die\n      G                  Em\nTough luck my friend but no still means no!\n\n[Chorus]\nC               D          G                   Em\nWhy you gotta be so rude? Don't you know I'm human too\nC               D         G          Em\nWhy you gotta be so rude I'm gonna marry her anyway\nC                D\nMarry that girl (marry her anyway)\nG                     Em\nMarry that girl (yeah no matter what you say)\nC                    D\nMarry that girl (and we'll be a family)\nG               Em      C    D    G\nWhy you gotta be so   ru-u-u-ude\n              Em      C    D    G\nWhy you gotta be so   ru-u-u-ude\n               Em\nWhy you gotta be so rude"
+});
+
+// Force a one-time re-merge for existing users so the new bundled song is picked up.
+try {
+  var raw = localStorage.getItem('lirik:v2');
+  if (raw) {
+    var saved = JSON.parse(raw);
+    if (saved && Array.isArray(saved.songs) && !saved.songs.some(function (s) { return s && s.id === 'seed-rude-magic'; })) {
+      saved.seedVersion = 0;
+      localStorage.setItem('lirik:v2', JSON.stringify(saved));
+    }
+  }
+} catch (e) {}
