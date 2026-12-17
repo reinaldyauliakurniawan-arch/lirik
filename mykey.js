@@ -82,6 +82,7 @@ window.LirikMyKey = {
   'seed-endless-love-diana-ross-lionel-richie': { key: 'C', capo: 2, from: 'Bb' },
   'seed-you-re-still-the-one-shania-twain': { key: 'G', capo: 2, from: 'D' },
   'seed-put-your-head-on-my-shoulder-paul-anka': { key: 'C', capo: 4, from: 'G' },
+  'seed-that-s-what-friends-are-for-dionne-warwick': { key: 'G', capo: 1, from: 'D' },
 
   /* Tebakan dari pola Rei (bukan dari Rei langsung): kunci rekaman digeser 6 semitone (tritone),
      lalu bentuk G/C/D (Em/Am/Bm) dengan capo 0-4. Lihat KUNCI-REI.md.
@@ -102,7 +103,6 @@ window.LirikMyKey = {
   'seed-yesterday-the-beatles': { key: 'C', capo: 2, from: 'F' },
   'seed-dancing-queen-abba': { key: 'G', capo: 2, from: 'C' },
   'seed-lay-all-your-love-on-me-abba': { key: 'Em', capo: 4, from: 'Dm' },
-  'seed-always-bon-jovi': { key: 'G', capo: 2, from: 'D' },
   'seed-to-be-with-you-mr-big': { key: 'G', capo: 3, from: 'E' },
   'seed-creep-radiohead': { key: 'C', capo: 1, from: 'G' },
   'seed-linger-the-cranberries': { key: 'G', capo: 1, from: 'D' },
