@@ -177,6 +177,8 @@ Parroopap, parroopap, parroopap, parroopap, paroopappa, papperoopap, pap..`;
       ["you'll know he's the one", "you'll know she's the one"]
     ]
   };
+  /* Dipakai app.js untuk menampilkan lirik versi cowok-ke-cewek hanya di mode Rei's Key. */
+  window.LirikPrio = LIRIK_PRIO;
   function perbaikiLirik(song) {
     if (!song || typeof song.text !== 'string') return false;
     var daftar = LIRIK_PRIO[song.id];
@@ -209,7 +211,6 @@ Parroopap, parroopap, parroopap, parroopap, paroopappa, papperoopap, pap..`;
       if (song && RENAME[song.id]) song.id = RENAME[song.id];
       perbaikiVideo(song);
       perbaikiAkor(song);
-      perbaikiLirik(song);
     });
   }
 
@@ -223,7 +224,6 @@ Parroopap, parroopap, parroopap, parroopap, paroopappa, papperoopap, pap..`;
           if (song && RENAME[song.id]) { song.id = RENAME[song.id]; changed = true; }
           if (perbaikiVideo(song)) changed = true;
           if (perbaikiAkor(song)) changed = true;
-          if (perbaikiLirik(song)) changed = true;
         });
         if (changed) localStorage.setItem('lirik:v2', JSON.stringify(saved));
       }

@@ -18,9 +18,9 @@ Why you playing games, what's this all about
        Amaj7
 And I can't believe you're hurting me
   A7
-I met your boy, what a difference
+I met your girl, what a difference
          Bm
-What you see in him you ain't seen in me
+What you see in her you ain't seen in me
       D
 But I guess it was all just make-believe
 

@@ -27,7 +27,7 @@ Oh, the burning pain
 Dbmaj7                              Ebm7    Ab7
 Listening to you harp on 'bout some new soulmate
 Dbmaj7
-"He's so perfect", blah, blah, blah
+"She's so perfect", blah, blah, blah
     Ebm7      Ab          Fm7     Bb7
 Oh, how I wish you'll wake up one day
   Ebm7                              Ab
@@ -63,7 +63,7 @@ Ya-ba-bi, ya-da, da-da
 
 [Verse 3]
          Gbmaj7  Ab7
-What's a boy to do
+What's a girl to do
  Dbmaj7                    Ebm7    Ab7
 Lying on my bed, staring into the bluе?
   Dbmaj7
