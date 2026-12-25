@@ -204,5 +204,6 @@ window.LirikMyKey = {
   'seed-the-way-you-look-at-me-christian-bautista': { key: 'G', capo: 0, from: 'C' },
   'seed-cancer-my-chemical-romance': { key: 'G', capo: 3, from: 'E' },
   'seed-four-strong-winds-neil-young': { key: 'D', capo: 4, from: 'C' },
-  'seed-space-oddity-david-bowie': { key: 'D', capo: 4, from: 'C' }
+  'seed-space-oddity-david-bowie': { key: 'D', capo: 4, from: 'C' },
+  'seed-weak-swv': { key: 'Em', capo: 4, from: 'Dm' }
 };
