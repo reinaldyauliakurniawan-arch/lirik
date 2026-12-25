@@ -205,5 +205,9 @@ window.LirikMyKey = {
   'seed-cancer-my-chemical-romance': { key: 'G', capo: 3, from: 'E' },
   'seed-four-strong-winds-neil-young': { key: 'D', capo: 4, from: 'C' },
   'seed-space-oddity-david-bowie': { key: 'D', capo: 4, from: 'C' },
-  'seed-weak-swv': { key: 'Em', capo: 4, from: 'Dm' }
+  'seed-weak-swv': { key: 'Em', capo: 4, from: 'Dm' },
+  'seed-rivers-and-roads-the-head-and-the-heart': { key: 'D', capo: 4, from: 'C' },
+  'seed-moonshadow-cat-stevens': { key: 'G', capo: 2, from: 'D' },
+  'seed-like-i-m-gonna-lose-you-meghan-trainor-feat-john-legend': { key: 'D', capo: 4, from: 'C' },
+  'seed-emotion-destiny-s-child': { key: 'D', capo: 4, from: 'C' }
 };
