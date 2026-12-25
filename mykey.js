@@ -201,5 +201,8 @@ window.LirikMyKey = {
   'seed-i-believe-i-can-fly-r-kelly': { key: 'D', capo: 4, from: 'C' },
   'seed-i-wanna-grow-old-with-you-westlife': { key: 'C', capo: 4, from: 'G' },
   'seed-now-i-know-sarah-kang': { key: 'G', capo: 0, from: 'C#' },
-  'seed-the-way-you-look-at-me-christian-bautista': { key: 'G', capo: 0, from: 'C' }
+  'seed-the-way-you-look-at-me-christian-bautista': { key: 'G', capo: 0, from: 'C' },
+  'seed-cancer-my-chemical-romance': { key: 'G', capo: 3, from: 'E' },
+  'seed-four-strong-winds-neil-young': { key: 'D', capo: 4, from: 'C' },
+  'seed-space-oddity-david-bowie': { key: 'D', capo: 4, from: 'C' }
 };
