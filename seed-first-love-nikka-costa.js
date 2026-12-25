@@ -48,9 +48,9 @@ My first love
 B
 Thinks that I'm too young
  Em
-He doesn't even know
+She doesn't even know
  Dm                     G     
-Wish that I could show him
+Wish that I could show her
          C         
 What I'm feelin'
 Am         D             G
@@ -67,11 +67,11 @@ G Cm
  G            Am
 Mirror on the wall
 D                G
-Does he care at all
+Does she care at all
 Em             Am
-Will he ever notice me
+Will she ever notice me
 A                D
-Could he ever fall
+Could she ever fall
 G              Am
 Tell me teddy bear
 D               G
@@ -99,9 +99,9 @@ My first love
 B
 Thinks that I'm to young
 Em
-He doesn't even know
+She doesn't even know
 Dm                           G           C
-Wish that I could show him what I'm feelin'
+Wish that I could show her what I'm feelin'
 Am                 D          G
 'cause I'm feelin' my first love
 Cm          G

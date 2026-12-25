@@ -31,7 +31,7 @@ Of how it would take just one timely look
     F#M7     G#7       Fm7       Bbm7
 To dance and fall your way into love
            F#M7       G#7           C#M7    C#M7 D#m7 Fm7
-And that’s how you'll know he's the one
+And that’s how you'll know she's the one
 
 
 [Chorus 1]
