@@ -115,6 +115,82 @@ Parroopap, parroopap, parroopap, parroopap, paroopappa, papperoopap, pap..`;
     return true;
   }
 
+
+  /* Lirik disesuaikan untuk Rei yang nyanyi sebagai cowok ke cewek: sebutan
+     untuk pasangan di balik. Contoh: "he/him" jadi "she/her", "girl" jadi
+     "boy". Konteks tiap lagu sudah dicek, termasuk yang "he/she" bukan
+     pasangan (mis. "he" untuk pohon willow di Lullaby of Birdland). */
+  var LIRIK_PRIO = {
+    'seed-saving-all-my-love-for-you-whitney-houston': [
+      ["But no other man's gonna do.", "But no other girl's gonna do."],
+      ["Find a man of my own.", "Find a girl of my own."],
+      ["No other woman is gonna love you more.", "No other man is gonna love you more."]
+    ],
+    'seed-the-winner-takes-it-all-abba': [
+      ["That's her destiny", "That's his destiny"],
+      ["But tell me does she kiss", "But tell me does he kiss"],
+      ["When she calls your name?", "When he calls your name?"]
+    ],
+    'seed-linger-the-cranberries': [
+      ["So why were you holding her hand", "So why were you holding his hand"]
+    ],
+    'seed-someone-like-you-adele': [
+      ["found a girl and you're   married now", "found a boy and you're   married now"],
+      ["Guess she gave you things I didn't give to you", "Guess he gave you things I didn't give to you"]
+    ],
+    'seed-they-long-to-be-close-to-you-carpenters': [
+      ["all the girls in town", "all the boys in town"]
+    ],
+    'seed-lucky-jason-mraz-colbie-caillat': [
+      ["Boy I hear you in my dreams", "Girl I hear you in my dreams"]
+    ],
+    'seed-lay-all-your-love-on-me-abba': [
+      ["Now every woman I see is a potential threat", "Now every man I see is a potential threat"],
+      ["A grown-up woman should never fall so easily", "A grown-up man should never fall so easily"]
+    ],
+    'seed-mr-sandman-the-chordettes': [
+      ["make him the cutest that I've ever seen.", "make her the cutest that I've ever seen."],
+      ["Give him two lips like roses and clover,", "Give her two lips like roses and clover,"],
+      ["then tell him that his lonesome nights are over.", "then tell her that her lonesome nights are over."],
+      ["Make him the cutest that I've ever seen.", "Make her the cutest that I've ever seen."],
+      ["Give him the word that I'm not a rover,", "Give her the word that I'm not a rover,"],
+      ["then tell him that his lonely nights are over.", "then tell her that her lonely nights are over."],
+      ["Give him a pair of eyes with a come-hither gleam.", "Give her a pair of eyes with a come-hither gleam."],
+      ["Give him a lonely heart like Pagliacci,", "Give her a lonely heart like Pagliacci,"]
+    ],
+    'seed-first-love-nikka-costa': [
+      ["He doesn't even know", "She doesn't even know"],
+      ["Wish that I could show him", "Wish that I could show her"],
+      ["Does he care at all", "Does she care at all"],
+      ["Will he ever notice me", "Will she ever notice me"],
+      ["Could he ever fall", "Could she ever fall"]
+    ],
+    'seed-love-keyshia-cole': [
+      ["I met your girl, what a difference", "I met your boy, what a difference"],
+      ["What you see in her you ain't seen in me", "What you see in him you ain't seen in me"]
+    ],
+    'seed-from-the-start-laufey': [
+      ['"She\'s so perfect", blah, blah, blah', '"He\'s so perfect", blah, blah, blah'],
+      ["What's a girl to do", "What's a boy to do"]
+    ],
+    'seed-now-i-know-sarah-kang': [
+      ["you'll know he's the one", "you'll know she's the one"]
+    ]
+  };
+  function perbaikiLirik(song) {
+    if (!song || typeof song.text !== 'string') return false;
+    var daftar = LIRIK_PRIO[song.id];
+    if (!daftar) return false;
+    var ubah = false;
+    daftar.forEach(function (p) {
+      if (song.text.indexOf(p[0]) !== -1) {
+        song.text = song.text.split(p[0]).join(p[1]);
+        ubah = true;
+      }
+    });
+    return ubah;
+  }
+
   function perbaikiAkor(song) {
     if (!song || typeof song.text !== 'string') return false;
     if (song.id === 'seed-in-a-rush-blackstreet') {
@@ -133,6 +209,7 @@ Parroopap, parroopap, parroopap, parroopap, paroopappa, papperoopap, pap..`;
       if (song && RENAME[song.id]) song.id = RENAME[song.id];
       perbaikiVideo(song);
       perbaikiAkor(song);
+      perbaikiLirik(song);
     });
   }
 
@@ -146,6 +223,7 @@ Parroopap, parroopap, parroopap, parroopap, paroopappa, papperoopap, pap..`;
           if (song && RENAME[song.id]) { song.id = RENAME[song.id]; changed = true; }
           if (perbaikiVideo(song)) changed = true;
           if (perbaikiAkor(song)) changed = true;
+          if (perbaikiLirik(song)) changed = true;
         });
         if (changed) localStorage.setItem('lirik:v2', JSON.stringify(saved));
       }
