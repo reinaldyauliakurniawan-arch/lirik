@@ -60,7 +60,7 @@
     tpUp: document.getElementById('transpose-up')
   };
 
-  var SEED_VERSION = 27;
+  var SEED_VERSION = 28;
   var PER_PAGE = 20;
 
   /* Gulir: satu level = 7 px/s, 20 level (0-140 px/s). Nilai yang disimpan tetap
@@ -685,7 +685,12 @@ try { ui.reharmLevel = Number(localStorage.getItem('lirik:reharmLevel')) || 2; }
 
   function buildReader(animate) {
     var song = currentSong();
-    var split = splitInfo(song ? song.text : '', song && song.title);
+    var text = song ? song.text : '';
+    /* Lirik yang dibalik (cowok ke cewek) hanya tampil di mode Rei's Key. */
+    if (song && ui.mode === 'mykey' && window.LirikPrio && window.LirikPrio[song.id]) {
+      window.LirikPrio[song.id].forEach(function (p) { text = text.split(p[0]).join(p[1]); });
+    }
+    var split = splitInfo(text, song && song.title);
     var source = split.rest;
     var mine = ui.mode === 'mykey' ? myKeyOf(song) : null;
     var info = split.info.map(function (part) { return { text: part }; });
