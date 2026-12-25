@@ -106,6 +106,15 @@ Out together dancing cheek to cheek...
 | C | Dm7 G7 | C |
 Parroopap, parroopap, parroopap, parroopap, paroopappa, papperoopap, pap..`;
 
+  /* Link video "Iris" (Goo Goo Dolls) diganti ke video resmi 4K remaster. */
+  var VIDEO_FIX = { 'seed-iris-goo-goo-dolls': 'NdYWuo9OFAw' };
+  function perbaikiVideo(song) {
+    if (!song || !VIDEO_FIX[song.id]) return false;
+    if (song.video === VIDEO_FIX[song.id]) return false;
+    song.video = VIDEO_FIX[song.id];
+    return true;
+  }
+
   function perbaikiAkor(song) {
     if (!song || typeof song.text !== 'string') return false;
     if (song.id === 'seed-in-a-rush-blackstreet') {
@@ -122,6 +131,7 @@ Parroopap, parroopap, parroopap, parroopap, paroopappa, papperoopap, pap..`;
   if (Array.isArray(window.LirikSeed)) {
     window.LirikSeed.forEach(function (song) {
       if (song && RENAME[song.id]) song.id = RENAME[song.id];
+      perbaikiVideo(song);
       perbaikiAkor(song);
     });
   }
@@ -134,6 +144,7 @@ Parroopap, parroopap, parroopap, parroopap, paroopappa, papperoopap, pap..`;
         var changed = false;
         saved.songs.forEach(function (song) {
           if (song && RENAME[song.id]) { song.id = RENAME[song.id]; changed = true; }
+          if (perbaikiVideo(song)) changed = true;
           if (perbaikiAkor(song)) changed = true;
         });
         if (changed) localStorage.setItem('lirik:v2', JSON.stringify(saved));
