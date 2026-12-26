@@ -158,7 +158,6 @@ window.LirikMyKey = {
   'seed-when-i-see-you-smile-bad-english': { key: 'C', capo: 3, from: 'G' },
   'seed-marry-your-daughter-brian-mcknight-jr': { key: 'D', capo: 3, from: 'G' },
   'seed-breakeven-the-script': { key: 'Bm', capo: 0, from: 'Em' },
-  'seed-rude-magic': { key: 'G', capo: 0, from: 'C' },
   'seed-love-never-felt-so-good-duet-michael-jackson': { key: 'Em', capo: 1, from: 'Gm' },
   'seed-gone-gone-gone-phillip-phillips': { key: 'C', capo: 0, from: 'G' },
   'seed-fall-for-you-secondhand-serenade': { key: 'G', capo: 2, from: 'D' },
@@ -189,7 +188,6 @@ window.LirikMyKey = {
   'seed-i-wish-you-love-laufey': { key: 'Em', capo: 4, from: 'Dm' },
   'seed-first-love-nikka-costa': { key: 'C', capo: 1, from: 'G' },
   'seed-from-the-start-laufey': { key: 'G', capo: 0, from: 'Db' },
-  'seed-save-the-last-dance-for-me-michael-buble': { key: 'G', capo: 2, from: 'D' },
   'seed-starlight-muse': { key: 'D', capo: 3, from: 'B' },
   'seed-the-second-you-sleep-saybia': { key: 'G', capo: 3, from: 'E' },
   'seed-look-what-you-ve-done-jet': { key: 'D', capo: 4, from: 'C' },
@@ -209,5 +207,7 @@ window.LirikMyKey = {
   'seed-rivers-and-roads-the-head-and-the-heart': { key: 'D', capo: 4, from: 'C' },
   'seed-moonshadow-cat-stevens': { key: 'G', capo: 2, from: 'D' },
   'seed-like-i-m-gonna-lose-you-meghan-trainor-feat-john-legend': { key: 'D', capo: 4, from: 'C' },
-  'seed-emotion-destiny-s-child': { key: 'D', capo: 4, from: 'C' }
+  'seed-emotion-destiny-s-child': { key: 'D', capo: 4, from: 'C' },
+  'seed-butterfly-jason-mraz': { key: 'Am', capo: 2, from: 'Fm' },
+  'seed-live-high-jason-mraz': { key: 'C', capo: 3, from: 'A' }
 };
