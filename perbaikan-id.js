@@ -106,8 +106,12 @@ Out together dancing cheek to cheek...
 | C | Dm7 G7 | C |
 Parroopap, parroopap, parroopap, parroopap, paroopappa, papperoopap, pap..`;
 
-  /* Link video "Iris" (Goo Goo Dolls) diganti ke video resmi 4K remaster. */
-  var VIDEO_FIX = { 'seed-iris-goo-goo-dolls': 'NdYWuo9OFAw' };
+  /* Link video "Iris" (Goo Goo Dolls) diganti ke video resmi 4K remaster,
+     dan "I Want to Break Free" (Queen) ke video resmi (bukan versi live). */
+  var VIDEO_FIX = {
+    'seed-iris-goo-goo-dolls': 'NdYWuo9OFAw',
+    'seed-i-want-to-break-free-queen': 'f4Mc-NYPHaQ'
+  };
   function perbaikiVideo(song) {
     if (!song || !VIDEO_FIX[song.id]) return false;
     if (song.video === VIDEO_FIX[song.id]) return false;
