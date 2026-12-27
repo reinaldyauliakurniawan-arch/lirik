@@ -209,5 +209,6 @@ window.LirikMyKey = {
   'seed-like-i-m-gonna-lose-you-meghan-trainor-feat-john-legend': { key: 'D', capo: 4, from: 'C' },
   'seed-emotion-destiny-s-child': { key: 'D', capo: 4, from: 'C' },
   'seed-butterfly-jason-mraz': { key: 'Am', capo: 2, from: 'Fm' },
-  'seed-live-high-jason-mraz': { key: 'C', capo: 3, from: 'A' }
+  'seed-live-high-jason-mraz': { key: 'C', capo: 3, from: 'A' },
+  'seed-i-will-fly-ten2five': { key: 'D', capo: 4, from: 'C' }
 };
