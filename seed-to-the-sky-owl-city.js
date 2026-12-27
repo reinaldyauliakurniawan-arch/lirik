@@ -1,7 +1,12 @@
-/* "To The Sky" (Owl City) dihapus dari aplikasi 2026-12-27.
-   Skrip ini membuangnya dari seed dan dari pustaka yang sudah tersimpan. */
+/* Lagu yang sudah dihapus dari aplikasi dibuang juga dari pustaka yang tersimpan:
+   "Rude" (MAGIC!), "Save The Last Dance For Me" (Michael Bublé) dihapus 2026-12-26,
+   "To The Sky" (Owl City) dihapus 2026-12-27. */
 (function () {
-  var HAPUS = { 'seed-to-the-sky-owl-city': true };
+  var HAPUS = {
+    'seed-rude-magic': true,
+    'seed-save-the-last-dance-for-me-michael-buble': true,
+    'seed-to-the-sky-owl-city': true
+  };
   if (Array.isArray(window.LirikSeed)) {
     window.LirikSeed = window.LirikSeed.filter(function (song) { return !(song && HAPUS[song.id]); });
   }
