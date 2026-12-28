@@ -210,5 +210,6 @@ window.LirikMyKey = {
   'seed-emotion-destiny-s-child': { key: 'D', capo: 4, from: 'C' },
   'seed-butterfly-jason-mraz': { key: 'Am', capo: 2, from: 'Fm' },
   'seed-live-high-jason-mraz': { key: 'C', capo: 3, from: 'A' },
-  'seed-i-will-fly-ten2five': { key: 'D', capo: 4, from: 'C' }
+  'seed-i-will-fly-ten2five': { key: 'D', capo: 4, from: 'C' },
+  'seed-my-favorite-things-julie-andrews': { key: 'Am', capo: 1, from: 'Em' }
 };
