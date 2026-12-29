@@ -107,10 +107,12 @@ Out together dancing cheek to cheek...
 Parroopap, parroopap, parroopap, parroopap, paroopappa, papperoopap, pap..`;
 
   /* Link video "Iris" (Goo Goo Dolls) diganti ke video resmi 4K remaster,
-     dan "I Want to Break Free" (Queen) ke video resmi (bukan versi live). */
+     "I Want to Break Free" (Queen) ke video resmi (bukan versi live),
+     dan "Do You Remember" (Jack Johnson) ke video lirik yang bisa diputar di app. */
   var VIDEO_FIX = {
     'seed-iris-goo-goo-dolls': 'NdYWuo9OFAw',
-    'seed-i-want-to-break-free-queen': 'f4Mc-NYPHaQ'
+    'seed-i-want-to-break-free-queen': 'f4Mc-NYPHaQ',
+    'seed-do-you-remember-jack-johnson': '9HEGXRqaod8'
   };
   function perbaikiVideo(song) {
     if (!song || !VIDEO_FIX[song.id]) return false;
