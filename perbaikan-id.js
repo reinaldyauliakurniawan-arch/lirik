@@ -113,7 +113,8 @@ Parroopap, parroopap, parroopap, parroopap, paroopappa, papperoopap, pap..`;
     'seed-i-want-to-break-free-queen': 'f4Mc-NYPHaQ',
     'seed-do-you-remember-jack-johnson': '9HEGXRqaod8',
     'seed-winter-song-the-head-and-the-heart': '3gqzrVguqoY',
-    'seed-better-together-jack-johnson': 'seZMOTGCDag'
+    'seed-better-together-jack-johnson': 'seZMOTGCDag',
+    'seed-put-your-head-on-my-shoulder-paul-anka': 'DatedxFzjrs'
   };
   function perbaikiVideo(song) {
     if (!song || !VIDEO_FIX[song.id]) return false;
